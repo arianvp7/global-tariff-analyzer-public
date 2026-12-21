@@ -40,4 +40,4 @@ jobs:
           npx playwright install --with-deps chromium
           python3 -m http.server 8765 --bind 127.0.0.1 -d web &
           sleep 2
-          node web/e2e/smoke.mjs http://127.0.0.1:8765/ --public
+          node web/e2e/smoke.mjs http://127.0.0.1:8765/ --public && node web/e2e/smoke.mjs http://127.0.0.1:8765/ --public --slow

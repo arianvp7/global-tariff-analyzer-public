@@ -5,7 +5,9 @@ import { pct, pp, num, signif, toCSV, filterRows, buildIndex, search, exposureFo
 const SEARCH_MIN_COVERAGE = 0.5;
 
 const d3 = window.d3;
-const $main = document.getElementById('main');
+const $host = document.getElementById('main');
+// Each navigation renders into a fresh view; a page that finishes loading after the user left writes into a detached view and is discarded.
+let $main = $host;
 const tip = document.getElementById('tip');
 const cache = new Map();
 let manifest = null;
@@ -295,10 +297,10 @@ const pages = {
 
   async whatif() {
     const [sens, expo, chapters] = await Promise.all([load('scenario_sensitivity'), load('scenario_exposure'), load('hs_chapters')]);
+    if (!sens || !expo) return pricesWhatif();
     $main.innerHTML = `<h1>What-if simulator</h1><div class="note"><b>Hypothetical scenario — not a forecast.</b> It scales how industry returns reacted to past
       US–China tariff announcements by each industry's import exposure to the partner and products you choose. The range is a 95% prediction range for one more announcement
       like the past ones; it says nothing about prices beyond two trading days or about any single stock.</div><div id="wiBody"></div>`;
-    if (!sens || !expo) return pricesWhatif();
     const S = { ...sens.data };
     const partnersList = [...new Map(expo.data.rows.map((r) => [r.partner_code, r.iso3])).entries()];
     const chs = chapters.data;
@@ -523,10 +525,11 @@ async function route() {
   const fn = pages[name] || pages.overview;
   document.querySelectorAll('.side a').forEach((a) => (a.dataset.route === name ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   document.getElementById('nav').classList.remove('open'); document.getElementById('menuBtn').setAttribute('aria-expanded', 'false');
+  const view = document.createElement('div'); $host.replaceChildren(view); $main = view;
   $main.innerHTML = '<div class="state loading" role="status">Loading…</div>'; hideTip();
-  try { await fn(); document.title = `${document.querySelector('main h1')?.textContent || 'Overview'} · Global Tariff Analyzer`; }
-  catch (e) { console.error(e); $main.innerHTML = `<div class="state error" role="alert">This page could not load its data: ${esc(e.message)}. <a href="#/methodology">Data status</a></div>`; }
-  $main.focus({ preventScroll: true });
+  try { await fn(); if (view !== $main) return; document.title = `${document.querySelector('main h1')?.textContent || 'Overview'} · Global Tariff Analyzer`; }
+  catch (e) { if (view !== $main) return; console.error(e); $main.innerHTML = `<div class="state error" role="alert">This page could not load its data: ${esc(e.message)}. <a href="#/methodology">Data status</a></div>`; }
+  $host.focus({ preventScroll: true });
 }
 document.getElementById('themeBtn').addEventListener('click', () => {
   const t = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';

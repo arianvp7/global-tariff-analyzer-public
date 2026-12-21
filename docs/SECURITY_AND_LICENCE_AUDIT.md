@@ -82,7 +82,7 @@ itself is excluded from the public repository.
 |---|---|---|
 | Python | 635 passed, 20 skipped, 0 failed | see the public repository's GitHub Actions run (tests that need restricted data or a private-study document are skipped with the reason) |
 | JavaScript unit | 11/11 (full build); 10 passed, 1 skipped (public build: the stock-model golden test needs the full build) | 10 passed, 1 skipped |
-| Browser (Playwright) | full build 30/30, public build 34/34 (desktop and mobile, including a no-horizontal-scroll check on every page) | public build 34/34, plus the anonymous check of the live site |
+| Browser (Playwright) | full build 30/30, public build 34/34 (desktop and mobile, including a no-horizontal-scroll check on every page), both also with every data file delayed (`--slow`) | public build 34/34 normal and slow, plus the anonymous check of the live site |
 | Search quality (`web/tests/eval_search.mjs`) | 53/59 answerable answered, 36/50 unanswerable declined | same |
 | Licence register check | passes (restricted files allowed only because of the private marker) | passes strictly |
 

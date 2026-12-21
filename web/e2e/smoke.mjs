@@ -5,7 +5,8 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 
 const BASE = (process.argv[2] || 'http://127.0.0.1:8765/').replace(/\/?$/, '/');
-const PUBLIC = process.argv.includes('--public');   // public licence profile: restricted features must show a withheld notice
+const PUBLIC = process.argv.includes('--public');
+const SLOW = process.argv.includes('--slow');         // delay every data file, as on a slow network (catches renders racing navigation)   // public licence profile: restricted features must show a withheld notice
 const results = [];
 const check = async (name, fn) => { try { await fn(); results.push(['ok', name]); } catch (e) { results.push(['FAIL', name, String(e.message).split('\n')[0]]); } };
 const expect = (c, m) => { if (!c) throw new Error(m); };
@@ -13,6 +14,7 @@ const expect = (c, m) => { if (!c) throw new Error(m); };
 const browser = await chromium.launch();
 for (const vp of [{ width: 1366, height: 900, label: 'desktop' }, { width: 390, height: 844, label: 'mobile' }]) {
   const page = await browser.newPage({ viewport: vp });
+  if (SLOW) await page.route('**/data/*.json', async (r) => { await new Promise((ok) => setTimeout(ok, 700)); await r.continue(); });
   const errors = [];
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('pageerror', (e) => errors.push(String(e)));
