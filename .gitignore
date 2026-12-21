@@ -1,0 +1,50 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.scratch/
+# Full raw downloads are fetched at build time and never committed (licence terms).
+data/raw/
+# Sources whose terms forbid redistribution (docs/LICENSING.md): never in data/extract, even if an old version writes them there.
+data/extract/company_daily_returns.csv
+data/extract/comtrade_*.csv
+data/warehouse.duckdb
+site/
+.jobmax_issues.json
+# Job-search tooling metadata about this repository, not part of the study (issue #68)
+jobmax_project.json
+*.egg-info/
+bench-quick.json
+
+# Quarto project and rendered website (tariffstudy site)
+site_quarto/
+pytest-results.xml
+
+# Credentials and local-only files that must never be committed (docs/SECURITY_AUDIT.md)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ecdsa*
+id_ed25519*
+.netrc
+credentials.json
+.jobmax_pr.json
+.DS_Store
+
+# global-tariff-analyzer
+.venv/
+data/raw/
+CODEX_TASK.md
+CODEX_REPORT.md
+node_modules/
+.filelist
+
+# Restricted sources (data/licences.csv): never commit these files to this public repository.
+data/extract/ff49_*
+data/extract/ff_factors_*
+data/extract/fred_dtwexbgs.csv
+data/extract/wits_*

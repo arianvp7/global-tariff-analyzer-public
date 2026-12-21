@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tariff-event-study"
+version = "1.0.0"
+description = "Event study of US industry stock returns around dated US tariff announcements, using public data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "duckdb>=1.0",
+    "statsmodels>=0.14",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+# the Quarto website: `tariffstudy site` (quarto-cli installs the quarto executable)
+site = ["plotly>=5.20", "quarto-cli>=1.5"]
+
+[project.scripts]
+tariffstudy = "tariffstudy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

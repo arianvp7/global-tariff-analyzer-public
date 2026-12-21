@@ -1,0 +1,560 @@
+{
+  "company_daily_returns": {
+    "bytes": 173069,
+    "file": "company_daily_returns.csv",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "fa8fe6ccc123140b8db844999278738a17a5b8b07b70bff421593ce6a8a7bd4d",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
+  },
+  "comtrade_hs_chapters": {
+    "bytes": 7136,
+    "file": "comtrade_hs_chapters.csv",
+    "licence": "UN Comtrade Database, United Nations Statistics Division; public preview API. Licence agreement section 5 prohibits redistribution without the UN's prior written permission: kept in data/raw/comtrade, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-20",
+    "sha256": "7e03342e56a529e46a2b3049d0219c861d764589c8012d8f3eeeb4fa60932073",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS"
+  },
+  "comtrade_us_hs2_by_partner": {
+    "bytes": 118238,
+    "file": "comtrade_us_hs2_by_partner.csv",
+    "licence": "UN Comtrade Database, United Nations Statistics Division; public preview API. Licence agreement section 5 prohibits redistribution without the UN's prior written permission: kept in data/raw/comtrade, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-20",
+    "sha256": "dd2169ed9e8b9d8b973562097bd992e51495d6670dd59b88d028eca6a87f70a7",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS"
+  },
+  "comtrade_us_totals_by_partner": {
+    "bytes": 32079,
+    "file": "comtrade_us_totals_by_partner.csv",
+    "licence": "UN Comtrade Database, United Nations Statistics Division; public preview API. Licence agreement section 5 prohibits redistribution without the UN's prior written permission: kept in data/raw/comtrade, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-20",
+    "sha256": "87416bdc166970454cc2a45e61bb2e6922d62ed0b558f140433400c55a85a277",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS"
+  },
+  "federal_register_documents": {
+    "bytes": 15779,
+    "file": "federal_register_documents.json",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-03",
+    "sha256": "e93e26133855b812abe57da52561f6e6fbb1a45c2d8863c5c63632f9841d2eb0",
+    "url": "https://www.federalregister.gov/api/v1/documents/{number}.json"
+  },
+  "federal_register_text_2018-05477": {
+    "bytes": 4484,
+    "file": "2018-05477.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "19abcfb3a4434229f89bfc8484870f4bf9124a84ac0882804ae35b9546b4ebbc",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/03/15/2018-05477.txt"
+  },
+  "federal_register_text_2018-05478": {
+    "bytes": 4501,
+    "file": "2018-05478.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "b1e4a618343bf37ffd3fa927cfda11ee4f2baa27ba85b012b8f8d16186fe677d",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/03/15/2018-05478.txt"
+  },
+  "federal_register_text_2018-07119": {
+    "bytes": 6627,
+    "file": "2018-07119.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "10916380304c486355f543a44a94845365363a7800dbd8ba7834ddbec436b388",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/04/06/2018-07119.txt"
+  },
+  "federal_register_text_2018-13248": {
+    "bytes": 5769,
+    "file": "2018-13248.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "a04b8ca8bd49c8f5fc942215ea4aa9a0b2a21255bb52b6f0b62db64dc7f64aa1",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/06/20/2018-13248.txt"
+  },
+  "federal_register_text_2018-15090": {
+    "bytes": 54102,
+    "file": "2018-15090.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "54a37c391875bc406556dbe8dd8513fe39b69409b715be2367135a527ca6814f",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/07/17/2018-15090.txt"
+  },
+  "federal_register_text_2018-20610": {
+    "bytes": 4872,
+    "file": "2018-20610.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "410d70b754105ce7082fe373b3da6323a7681dc5aa514676b343ffff698f18e7",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2018/09/21/2018-20610.txt"
+  },
+  "federal_register_text_2019-09681": {
+    "bytes": 2920,
+    "file": "2019-09681.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "c8035e830c008aae8b29e47bad87c4f46acb0a782aed09c73b3e7c47057565af",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2019/05/09/2019-09681.txt"
+  },
+  "federal_register_text_2019-17865": {
+    "bytes": 4736,
+    "file": "2019-17865.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "b56bce2127fcaa34ab7996014d6fde7667d7c3777a4ca05a3e16e61204f8bb5b",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2019/08/20/2019-17865.txt"
+  },
+  "federal_register_text_2025-02406": {
+    "bytes": 4647,
+    "file": "2025-02406.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "d1829ebe40d73559ff849865df4b80a30df94e5dee83f8ec4069eb7338ffe542",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/02/07/2025-02406.txt"
+  },
+  "federal_register_text_2025-02407": {
+    "bytes": 4260,
+    "file": "2025-02407.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "7eddac0c542877c1081a7c0d39563c3ec183fdcfd7302530c926ec586fa8914a",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/02/07/2025-02407.txt"
+  },
+  "federal_register_text_2025-02408": {
+    "bytes": 4681,
+    "file": "2025-02408.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "4e82708cd9e92a0d66ff8b8bc571ad765f0adc199713ca686e62191ddb8bad96",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/02/07/2025-02408.txt"
+  },
+  "federal_register_text_2025-02832": {
+    "bytes": 7393,
+    "file": "2025-02832.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "80b394a5c74d3a9ad6ffac7f3dd53ce3f3c265b3f48dc5bf255a3ddb6bbc2709",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/02/18/2025-02832.txt"
+  },
+  "federal_register_text_2025-02833": {
+    "bytes": 9087,
+    "file": "2025-02833.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "dcf44f4b75ee2627a4c3935aee4e319087b1588f64bb94be13d49c14ee4e129c",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/02/18/2025-02833.txt"
+  },
+  "federal_register_text_2025-05930": {
+    "bytes": 4405,
+    "file": "2025-05930.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "0ada64d78c32c414051e1971b48797d152cce7ee54f754c9661067eb12a942f0",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/04/03/2025-05930.txt"
+  },
+  "federal_register_text_2025-06063": {
+    "bytes": 10244,
+    "file": "2025-06063.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "c6364f494ce4684bad73695c6659bf03f3b08295b0730f9ce56f15862ad28b7a",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/04/07/2025-06063.txt"
+  },
+  "federal_register_text_2025-06462": {
+    "bytes": 3545,
+    "file": "2025-06462.txt.gz",
+    "licence": "Federal Register API; US government work, public domain.",
+    "retrieved": "2026-12-04",
+    "sha256": "08518c3a3f73f3d358bbe957107ed85a2f62ab081f9bc19e4b7558eb9257fc3b",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2025/04/15/2025-06462.txt"
+  },
+  "fred_dtwexbgs": {
+    "bytes": 102377,
+    "file": "fred_dtwexbgs.csv",
+    "licence": "Board of Governors of the Federal Reserve System (US), Nominal Broad U.S. Dollar Index [DTWEXBGS], H.10 release, retrieved from FRED, Federal Reserve Bank of St. Louis; US government data, cited.",
+    "retrieved": "2026-12-04",
+    "sha256": "4bb05b7a49a40712d7837075549e4476d2fdbe2e32eb5932f7228a0e829dc403",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
+  },
+  "french_49_daily": {
+    "bytes": 4177116,
+    "file": "49_Industry_Portfolios_daily_CSV.zip",
+    "licence": "Kenneth R. French Data Library; free to download, copyright Eugene F. Fama and Kenneth R. French. Cited; raw files are fetched at build time and not redistributed.",
+    "retrieved": "2026-12-03",
+    "sha256": "b9d36d571e968d71f7b03207e7fed6398554f953719b8c1bf3ee3ad8d00e7520",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip"
+  },
+  "french_factors_daily": {
+    "bytes": 178326,
+    "file": "F-F_Research_Data_Factors_daily_CSV.zip",
+    "licence": "Kenneth R. French Data Library; free to download, copyright Eugene F. Fama and Kenneth R. French. Cited; raw files are fetched at build time and not redistributed.",
+    "retrieved": "2026-12-03",
+    "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+  },
+  "french_siccodes49": {
+    "bytes": 9587,
+    "file": "Siccodes49.zip",
+    "licence": "Kenneth R. French Data Library; free to download, copyright Eugene F. Fama and Kenneth R. French. Cited; raw files are fetched at build time and not redistributed.",
+    "retrieved": "2026-12-03",
+    "sha256": "36761b4009107e11cd15cff0eb75f8837ef49f024524b7378634629bf90905d5",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Siccodes49.zip"
+  },
+  "naturalearth_110m_countries": {
+    "bytes": 174767,
+    "file": "naturalearth_110m_countries.json",
+    "licence": "Natural Earth, Admin 0 countries 1:110m; public domain, cited.",
+    "retrieved": "2026-12-04",
+    "sha256": "0d85d85e70a66cf6753a9d5d13c9e6bbafa70df37d1f6d66ac62384efd605547",
+    "url": "https://naciscdn.org/naturalearth/110m/cultural/ne_110m_admin_0_countries.zip"
+  },
+  "sec_10k_AA": {
+    "bytes": 8927920,
+    "file": "AA_0001193125-26-077167_aa-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "7ffa8cd5c55d000e95a0878145e22d464a15ba949ad73f6e61dd37e9841c1684",
+    "text_file": "sec_10k_text/AA_0001193125-26-077167.txt.gz",
+    "text_sha256": "7a91d3756146df2c034739accdb07a1ae5f792f47a2a7ad5dc43b9e0c4f334f9",
+    "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm"
+  },
+  "sec_10k_AAPL": {
+    "bytes": 1520320,
+    "file": "AAPL_0000320193-25-000079_aapl-20250927.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "e5e9cf7c4c7f395b236a7db1f8fe6264628e7e9f11409016aae38a7e7cfa2bbd",
+    "text_file": "sec_10k_text/AAPL_0000320193-25-000079.txt.gz",
+    "text_sha256": "26c16fa52d7845e5b51b593ff2ff42417c1cd6abc2100813eee2bac44fe33476",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+  },
+  "sec_10k_BA": {
+    "bytes": 3439586,
+    "file": "BA_0001628280-26-004357_ba-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "1ee286b15b5d5f6037d060fd02f8c34e372e95964c2db6d280c31b2800f04d38",
+    "text_file": "sec_10k_text/BA_0001628280-26-004357.txt.gz",
+    "text_sha256": "a456a34f50ae841915aa5ec2b1b3be520faee6ee203f699bcd357d4653383907",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
+  },
+  "sec_10k_BBY": {
+    "bytes": 2090428,
+    "file": "BBY_0000764478-26-000009_bby-20260131.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "32131452b8c6764c19790a0d4bf4c2e6b9550f58fb5b12b5c2490d013962dde6",
+    "text_file": "sec_10k_text/BBY_0000764478-26-000009.txt.gz",
+    "text_sha256": "702e87838c5ee6d61bb0183b06c0e91a987fa916a521e38f8c73fc9a2007868d",
+    "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+  },
+  "sec_10k_CAT": {
+    "bytes": 6100581,
+    "file": "CAT_0000018230-26-000008_cat-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "6fa3ff164ea0db982e0f65151cc905214ba7c6f8585ccd2f973d0e2bae5d662d",
+    "text_file": "sec_10k_text/CAT_0000018230-26-000008.txt.gz",
+    "text_sha256": "49d26ef7c6601f69a043621db6aa70b1f8366705a8d795ddfcea6d617e57597e",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+  },
+  "sec_10k_DE": {
+    "bytes": 10743916,
+    "file": "DE_0001104659-25-122321_de-20251102x10k.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "62e043c3ad97a707aab3faa57b8ea9461d1f277fe073a8c43c8cda91a32aaa17",
+    "text_file": "sec_10k_text/DE_0001104659-25-122321.txt.gz",
+    "text_sha256": "4e3e2f20a28f0d955065e23526249dcf1daaaa81fe3602dc25f9bbb03ad4cec9",
+    "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm"
+  },
+  "sec_10k_F": {
+    "bytes": 5281614,
+    "file": "F_0000037996-26-000015_f-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "da1e918544e13b82755b8ce2f5bbbd43e91e9fd85cf3c0024c5a45ed9de2adcf",
+    "text_file": "sec_10k_text/F_0000037996-26-000015.txt.gz",
+    "text_sha256": "f96cc5723b205f51f1a1c7f747eae722d51f0b0e1663b5d405a5e71637bed7f2",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm"
+  },
+  "sec_10k_GM": {
+    "bytes": 4119843,
+    "file": "GM_0001467858-26-000013_gm-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "d1d71da5b5d51193d1db428ed93c21275f4041b5801533f7902daaf0940dff96",
+    "text_file": "sec_10k_text/GM_0001467858-26-000013.txt.gz",
+    "text_sha256": "b0f1a1c09ca784defd464bebdde9b67429e9911356658f8e12774d9725cf0fbe",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+  },
+  "sec_10k_HAS": {
+    "bytes": 2576756,
+    "file": "HAS_0000046080-26-000011_has-20251228.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "fd7a74b44b1a8ad9ecd051cd80d384097532f254cbcbcd0cfd321ee774cec47b",
+    "text_file": "sec_10k_text/HAS_0000046080-26-000011.txt.gz",
+    "text_sha256": "863bbe5999446b51015b7eae91996c8a14a3909736f7e2b2f2f66ddb27eb82ad",
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000011/has-20251228.htm"
+  },
+  "sec_10k_HOG": {
+    "bytes": 5128888,
+    "file": "HOG_0000793952-26-000011_hog-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "ffce62fd413de328789ac2f040f286fee926af1a1d854c41a3da79167c873a90",
+    "text_file": "sec_10k_text/HOG_0000793952-26-000011.txt.gz",
+    "text_sha256": "15acbcafc22aed8f82ed0d16323fddb81e5f11edfffcf54ee59713a7cf8c30e3",
+    "url": "https://www.sec.gov/Archives/edgar/data/793952/000079395226000011/hog-20251231.htm"
+  },
+  "sec_10k_MAT": {
+    "bytes": 2735546,
+    "file": "MAT_0001628280-26-010716_mat-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "11c7078f82b8a9c7906fb6a3fe7c227e015f34373b6bfc79685b3a2a491780d1",
+    "text_file": "sec_10k_text/MAT_0001628280-26-010716.txt.gz",
+    "text_sha256": "9f2d4d8ff65353c4389d0a9a5fbdfe951e2de0143768ba93bfb037eec8190248",
+    "url": "https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/mat-20251231.htm"
+  },
+  "sec_10k_NKE": {
+    "bytes": 2824472,
+    "file": "NKE_0000320187-26-000088_nke-20260531.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "a789035d6d48ad86ca3c411113b7ce5c28861141c0ddb189b8352c7e5542ec65",
+    "text_file": "sec_10k_text/NKE_0000320187-26-000088.txt.gz",
+    "text_sha256": "85e07fcb2a582c905e52e86c9d9bd1d75336b233d40b934d7315fee1e241fabb",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+  },
+  "sec_10k_NUE": {
+    "bytes": 5474032,
+    "file": "NUE_0001193125-26-071575_nue-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "dadc05b0f50023da752899ac2ff75af2655c1f5bfd29b26ae998d833ada44664",
+    "text_file": "sec_10k_text/NUE_0001193125-26-071575.txt.gz",
+    "text_sha256": "eb5b7b6f7ca82dc75a606cb8a84971ec94f638576fd6bf6ac1991ead37ca66d0",
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm"
+  },
+  "sec_10k_TSN": {
+    "bytes": 3290191,
+    "file": "TSN_0000100493-25-000095_tsn-20250927.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "bcdb929097ec7d8d932334570cf5161a5f6e65210b1112c4a3396d6255c9398c",
+    "text_file": "sec_10k_text/TSN_0000100493-25-000095.txt.gz",
+    "text_sha256": "3db4da7e559b0c2eb363dbc9a1414f3e41cbfd818bdfec2d6d5178483f600ebf",
+    "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049325000095/tsn-20250927.htm"
+  },
+  "sec_10k_WHR": {
+    "bytes": 3167387,
+    "file": "WHR_0000106640-26-000009_whr-20251231.htm",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "df4c940e3664499a90dd9c8c79f5e38621e720a4aa91e9d5025f0ee8cb78fc06",
+    "text_file": "sec_10k_text/WHR_0000106640-26-000009.txt.gz",
+    "text_sha256": "8af4e90d9fa11f2afa90cd115d663dba2f83b61ee34b45a7d2b73ec8cab89923",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm"
+  },
+  "sec_companies": {
+    "bytes": 3930,
+    "file": "sec_companies.csv",
+    "licence": "SEC EDGAR filings; public US government records, used under the SEC fair access rules.",
+    "retrieved": "2026-12-04",
+    "sha256": "0d29e9612f541d0b9401027b5ceed1fabdc452d25d9ee81643dba2f320153ada",
+    "url": "https://data.sec.gov/submissions/CIK{cik}.json"
+  },
+  "sec_geographic_revenue": {
+    "bytes": 6722,
+    "file": "sec_geographic_revenue.csv",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "cf06c02f0479ff781da45ca5f24d52b068becacf98495e4089ef3d57e08a7b20",
+    "url": "https://www.sec.gov/data-research/sec-markets-data/financial-statement-notes-data-sets"
+  },
+  "sec_notes_2025_10": {
+    "bytes": 97554203,
+    "file": "2025_10_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "023d5ea5fd4ccd8626447dfb7d9fa036e0fca8a7b8bf39159ac4163d041faef7",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2025_10_notes.zip"
+  },
+  "sec_notes_2025_11": {
+    "bytes": 291956067,
+    "file": "2025_11_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "a58753e3ad42fbb38bc154beb34c74c211e4b3649c7bd4b1b9faabf1f4ca1094",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2025_11_notes.zip"
+  },
+  "sec_notes_2025_12": {
+    "bytes": 56910813,
+    "file": "2025_12_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "b8204dd58360c782da4d15c88a4c5b9f737baefc886c8a265601535caee39030",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2025_12_notes.zip"
+  },
+  "sec_notes_2026_01": {
+    "bytes": 43055315,
+    "file": "2026_01_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "ca33a8f8f60a0be26793c143094a45ed9f6829ce767d59ab390fd0c27ea7d9a9",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_01_notes.zip"
+  },
+  "sec_notes_2026_02": {
+    "bytes": 329381774,
+    "file": "2026_02_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "b136c03e65d09cae85317daf76c6f368e7331add69cd41f970ca9cb0070506b8",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_02_notes.zip"
+  },
+  "sec_notes_2026_03": {
+    "bytes": 307533198,
+    "file": "2026_03_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "d1c1711e6cee2f197fb91879521da178329d1c1ed369f9086aa501aff45f83d4",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_03_notes.zip"
+  },
+  "sec_notes_2026_07": {
+    "bytes": 107907905,
+    "file": "2026_07_notes.zip",
+    "licence": "SEC Financial Statement and Notes data sets (Division of Economic and Risk Analysis); US government publication, free to use; only the rows of the chosen 10-Ks are kept.",
+    "retrieved": "2026-12-04",
+    "sha256": "e3dddc51764c4b8932b0444690648f42775c9569b7d257cc41bcbccd19c8443b",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-notes-data-sets/2026_07_notes.zip"
+  },
+  "wits_us_tariff_by_chapter": {
+    "bytes": 298605,
+    "file": "wits_us_tariff_by_chapter.csv",
+    "licence": "World Bank WITS, UNCTAD TRAINS tariff data; used under the World Bank WITS terms with attribution to WITS and UNCTAD TRAINS; only chapter averages are redistributed.",
+    "retrieved": "2026-12-04",
+    "sha256": "149afcfbe6dc0489a977eb77e492d298e6c62a41829de0be7efd9be327b95b67",
+    "url": "https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/840/partner/{partner}/product/all/year/{year}/datatype/reported"
+  },
+  "yahoo_chart_AA": {
+    "bytes": 61060,
+    "file": "AA.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "7d6f289cc6feda499f8c4681b9b8eca5a74923410c7c8e709e3ec1781d6a86bf",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AA?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_AAPL": {
+    "bytes": 65721,
+    "file": "AAPL.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "3b8ffb76ff23ab8239259bf951a7eca209b901eb4c974d19b3e517dea7d6fd8e",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_BA": {
+    "bytes": 56049,
+    "file": "BA.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "233ff4bf56ffa3dcbeb943df26bf69265287def58d4397171a9fc02c2a3d6e6b",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BA?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_BBY": {
+    "bytes": 58851,
+    "file": "BBY.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "9f52436841acb0c82034dd3e8719ac3495e082c8e73ae4680f7a66bd773b697a",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BBY?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_CAT": {
+    "bytes": 61351,
+    "file": "CAT.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "cdc8e57fa008b5213114584eac7c58f3d7382109e92de0b0aa0ab9b719f44ad8",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_DE": {
+    "bytes": 60710,
+    "file": "DE.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "fd9cde219a19c714b409db8dbb0d07c99e3e6528d4ed7b6c5eef37c5345a1edf",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DE?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_F": {
+    "bytes": 56104,
+    "file": "F.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "4b52c1ca0847f47bdb30230a192fa150ddad50354fffcabcadc882a56481b3e8",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/F?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_GM": {
+    "bytes": 57424,
+    "file": "GM.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "2f4a8a7087e9c2053694eab3deaa3a7502cdc6186ccb213e1997105da987e948",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GM?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_HAS": {
+    "bytes": 57913,
+    "file": "HAS.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "ba59a63490d747f6808f640de864f57e094cb04c38da80ca513fe76d09181893",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/HAS?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_HOG": {
+    "bytes": 57089,
+    "file": "HOG.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "82c4cbeab572aea4dd031ffa22134032ba25ec5ab9153a30f350943a11f813ae",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/HOG?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_MAT": {
+    "bytes": 45570,
+    "file": "MAT.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "362dfe5a1f746a2d455cc017ed96f6f60ecfe9afde19c8b782cf32aae5cb5732",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MAT?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_NKE": {
+    "bytes": 60238,
+    "file": "NKE.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "8602df8136afab3a8cba3341dc360853d4850f7397a557a248129066f7755bfa",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NKE?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_NUE": {
+    "bytes": 60321,
+    "file": "NUE.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "1b8261c21a00d3b5011f07da38ee00d5763eeb6168b2170396ccfb03b8ef7bb0",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NUE?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_TSN": {
+    "bytes": 57489,
+    "file": "TSN.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "f6e4eda0d20ee9af4c1a93d97aef39c96551aad9539473560fd16237aa516d7c",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSN?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  },
+  "yahoo_chart_WHR": {
+    "bytes": 59392,
+    "file": "WHR.json.gz",
+    "licence": "Yahoo Finance chart endpoint (query1.finance.yahoo.com/v8/finance/chart), unofficial and undocumented; split-adjusted closes and dividends turned into daily total returns here. Yahoo Terms of Service 2(h) forbid distributing it without written permission: kept in data/raw/stocks, never committed (docs/LICENSING.md).",
+    "retrieved": "2026-12-05",
+    "sha256": "8d8d19851db23d51d2093b56d23eb0a7558b97dda8e46357e8a6c4b7765dbbc3",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/WHR?period1=1480550400&period2=1751328000&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+  }
+}

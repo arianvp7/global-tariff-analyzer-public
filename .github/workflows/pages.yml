@@ -1,0 +1,29 @@
+name: pages
+# Publishes web/ (static files and the public-profile data in web/data) to GitHub Pages. Free for public repositories.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse to publish a non-public build
+        run: python3 -c "import json,sys; m=json.load(open('web/data/manifest.json')); sys.exit(0 if m['profile']=='public' else 'web/data is not a public build')"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deployment
+        uses: actions/deploy-pages@v4

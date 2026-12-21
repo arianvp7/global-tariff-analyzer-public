@@ -1,0 +1,73 @@
+# Hold-out questions for the research assistant (issue #46): 25 answerable and 36 not, none of them in
+#   data/assistant_questions.csv and none used to choose any setting. Same columns and rules as that file.
+# Who wrote the labels: the questions and labels were drafted on 2026-12-05 by an AI coding assistant working
+#   in this repository, from the cached texts in data/extract/, and were not reviewed by a second person.
+#   They were committed before any retrieval change of issue #46 and before the assistant was run on any of
+#   them. The author had seen the assistant's mistakes on data/assistant_questions.csv before writing them.
+# How the labels were checked: every answer_contains phrase was searched for in all 31 cached texts and each
+#   document stating the fact is listed in expect. For each "refuse" question, the names, places and numbers
+#   it asks about were searched for in all 31 texts; where they occur (Brazil, Vietnam, Indonesia, Turkey, lumber,
+#   soybeans, Deere's tariff cost) the passages were read and none answers the question as asked.
+#   Seven "refuse" questions are off topic; the other 29 are about tariffs, trade or the 15 companies.
+qid,split,question,expect,answer_contains
+H01,holdout,What global tariff on aluminum did the Commerce Secretary recommend in his 2018 report?,FR 2018-05477,7.7 percent
+H02,holdout,Which countries were left out of the 10 percent aluminum tariff when it was first imposed in 2018?,FR 2018-05477,except Canada and Mexico
+H03,holdout,How soon after the March 2018 memorandum did the Trade Representative have to publish a proposed list of Chinese products?,FR 2018-07119,within 15 days
+H04,holdout,To what date did the December 2018 notice postpone the increase in the additional duty to 25 percent?,FR 2019-09681,"March 2, 2019"
+H05,holdout,What was the approximate annual trade value of the first tranche of Section 301 duties on China?,FR 2018-13248;FR 2018-15090;FR 2018-20610;FR 2019-17865,$34 billion
+H06,holdout,What share of US imports coming from China put a product on list 2 of the August 2019 action?,FR 2019-17865,75 percent or greater
+H07,holdout,On how much Chinese trade did USTR adopt 10 percent tariffs in August 2019?,FR 2019-17865,approximately $300 billion
+H08,holdout,What duty did the February 2025 order put on goods from Mexico?,FR 2025-02407,additional 25 percent ad valorem rate of duty
+H09,holdout,How large was the US goods trade deficit in 2024 according to the reciprocal tariff order?,FR 2025-06063,$1.2 trillion
+H10,holdout,What was the US share of global manufacturing output according to the April 2025 reciprocal tariff order?,FR 2025-06063,17.4 percent
+H11,holdout,How many days does the Secretary have to set up a process for adding auto parts to the 2025 automobile tariffs?,FR 2025-05930,within 90 days
+H12,holdout,What happens if an importer overstates the US content of an automobile that qualifies under the USMCA?,FR 2025-05930,full value of the automobile
+H13,holdout,Is duty-free de minimis treatment available for Mexican goods under the February 2025 order?,FR 2025-02407,de minimis treatment
+H14,holdout,How much tariff cost did Hasbro recognize in cost of sales in 2025?,10-K HAS,$44.9 million
+H15,holdout,What tariff impact does Caterpillar expect in the first quarter of 2026?,10-K CAT,$800 million in the first quarter
+H16,holdout,Which Caterpillar segment is expected to carry half of the incremental tariff costs?,10-K CAT,50 percent of the incremental tariff costs
+H17,holdout,How much of its assortment does Best Buy import directly?,10-K BBY,1% to 3%
+H18,holdout,By how much did the Midwest aluminum premium increase in 2025 according to Alcoa?,10-K AA,211 percent
+H19,holdout,Why did Mattel's inventories rise at the end of 2025?,10-K MAT,tariff related impacts
+H20,holdout,What was Whirlpool's consolidated gross margin percentage in 2025?,10-K WHR,15.4%
+H21,holdout,What tariff rate did Harley-Davidson want to keep relying on for motorcycles produced in Thailand?,10-K HOG,6% tariff rate
+H22,holdout,How did tariffs affect Apple's products gross margin percentage in 2025?,10-K AAPL,tariff costs
+H23,holdout,By how much did imports of finished steel fall in 2025 according to Nucor?,10-K NUE,17.4%
+H24,holdout,What did the Supreme Court decide about IEEPA tariffs in February 2026?,10-K BBY;10-K NKE;10-K HAS;10-K MAT;10-K HOG,Supreme Court
+H25,holdout,Why did some customers in China stop accepting Boeing aircraft in 2025?,10-K BA,paused accepting
+H26,holdout,What tariff did India impose on US almonds in 2019?,refuse,
+H27,holdout,What retaliatory tariff did Canada put on US orange juice in March 2025?,refuse,
+H28,holdout,To what rate did the Section 301 tariff on Chinese electric vehicles rise in 2024?,refuse,
+H29,holdout,What safeguard tariff did the US put on imported solar cells under Section 201 in 2018?,refuse,
+H30,holdout,How much did tariffs cost Walmart in fiscal 2026?,refuse,
+H31,holdout,What tariff did the US agree on Japanese automobiles in the July 2025 trade deal?,refuse,
+H32,holdout,What additional tariff did the US place on Brazilian goods in August 2025?,refuse,
+H33,holdout,How many tons of soybeans did China buy from the US in 2024?,refuse,
+H34,holdout,What countervailing duties did the European Union set on electric cars from China?,refuse,
+H35,holdout,What were Toyota's tariff costs in fiscal 2025?,refuse,
+H36,holdout,What duty applies to softwood lumber from Canada?,refuse,
+H37,holdout,What purchases did China commit to in the Phase One trade agreement?,refuse,
+H38,holdout,How much revenue did US customs duties raise in fiscal 2025?,refuse,
+H39,holdout,What tariff does the US charge on coffee from Colombia?,refuse,
+H40,holdout,What tariff did Mexico put on US pork in 2018?,refuse,
+H41,holdout,How did the Smoot-Hawley Tariff Act affect world trade in the 1930s?,refuse,
+H42,holdout,What tariff did Turkey impose on US passenger cars in 2018?,refuse,
+H43,holdout,What was the yuan to dollar exchange rate after the August 2019 tariff announcement?,refuse,
+H44,holdout,What tariff did China impose on US soybeans in July 2018?,refuse,
+H45,holdout,How much did tariffs raise the average price of a new car in the US in 2025?,refuse,
+H46,holdout,What reciprocal tariff rate did the April 2025 order set for Vietnam?,refuse,
+H47,holdout,What tariff did the US put on steel from the United Kingdom in June 2025?,refuse,
+H48,holdout,What did the WTO decide in the dispute over China's retaliatory tariffs in 2023?,refuse,
+H49,holdout,How many jobs did the 2018 steel tariffs create in the US steel industry?,refuse,
+H50,holdout,What tariff applies to pharmaceuticals imported from Ireland?,refuse,
+H51,holdout,What was Deere's tariff cost in fiscal 2024?,refuse,
+H52,holdout,What export controls did the US put on Nvidia chips sold to China?,refuse,
+H53,holdout,What tariff does the US charge on footwear made in Indonesia?,refuse,
+H54,holdout,What is the tallest mountain in Africa?,refuse,
+H55,holdout,How many players does a basketball team have on the court?,refuse,
+H56,holdout,In what year did the Berlin Wall fall?,refuse,
+H57,holdout,Who painted the Mona Lisa?,refuse,
+H58,holdout,How do I bake sourdough bread?,refuse,
+H59,holdout,What is the speed of light in a vacuum?,refuse,
+H60,holdout,What is the best way to learn to play the guitar?,refuse,
+H61,holdout,What tariff did the US impose on Chinese drones in 2025?,refuse,

@@ -1,0 +1,106 @@
+hs_chapter,sic_lo,sic_hi,weight,industry,note
+01,200,299,1,Agric,Live animals are livestock production (SIC 02)
+02,2010,2019,1,Food,Meat packing and processing (SIC 2011-2015)
+03,910,919,1,Agric,"Commercial fishing (SIC 091); frozen fillets and shrimp processed on shore would be SIC 2092 (Food), not separable at HS2"
+04,2020,2029,1,Food,"Dairy products (SIC 202); eggs and honey are small farm items"
+05,200,299,1,Agric,"Animal products n.e.s. (guts, bristles, feathers) treated as livestock by-products"
+06,100,199,1,Agric,Live plants and cut flowers: ornamental nursery crops (SIC 0181)
+07,100,199,1,Agric,Vegetables are crop production
+08,100,199,1,Agric,Fruit and nuts are crop production
+09,100,199,1,Agric,"Mostly green coffee, tea and spices, which are crops; roasted coffee (SIC 2095, Food) is a minority"
+10,100,199,1,Agric,Cereals are crop production
+11,2040,2046,1,Food,Flour and grain mill products (SIC 204)
+12,100,199,1,Agric,"Oil seeds, soybeans above all, are crop production (SIC 0116)"
+13,2860,2869,1,Chems,Gums and resins: gum and wood chemicals (SIC 2861)
+14,100,199,1,Agric,Vegetable plaiting materials are crops
+15,2070,2079,1,Food,Fats and oils (SIC 207)
+16,2010,2019,1,Food,Prepared meat and fish; canned fish (SIC 2091) is also Food
+17,2060,2063,1,Food,"Sugar (SIC 2061-2063) is Food; sugar confectionery (SIC 2064) is Candy & Soda, a minority of the chapter"
+18,2064,2068,1,Soda,"Chocolate and cocoa products are SIC 2066, which French puts in Candy & Soda"
+19,2050,2059,1,Food,Bakery products and cereal preparations (SIC 205)
+20,2030,2039,1,Food,Canned and frozen fruit and vegetables (SIC 203)
+21,2098,2099,1,Food,Food preparations n.e.c. (SIC 2099)
+22,2080,2085,1,Beer,"Beer, wine and spirits (SIC 2082-2085); soft drinks and bottled water (SIC 2086, Candy & Soda) are a smaller part"
+23,2048,2048,1,Agric,"Animal feed is SIC 2048, which French puts in Agriculture; pet food (SIC 2047, Consumer Goods) is a smaller part"
+24,2100,2199,1,Smoke,Tobacco products (SIC 21); raw leaf is also mapped here
+25,1400,1499,1,Mines,"Salt, sulphur, stone and earths are non-metallic mineral mining (SIC 14); cement (SIC 3241) is also in this chapter"
+26,1000,1009,1,Mines,Metal ores and concentrates (SIC 10 excluding gold and silver ores)
+27,1310,1319,1,Oil,"Crude oil, gas and refined products (SIC 1311, 2911) are all Petroleum and Natural Gas; coal (SIC 1220, Coal) and electricity are a minority"
+28,2810,2819,1,Chems,Industrial inorganic chemicals (SIC 281)
+29,2860,2869,1,Chems,"Industrial organic chemicals (SIC 286); bulk drug substances (SIC 2833, Drugs) are also in this chapter"
+30,2830,2836,1,Drugs,Pharmaceutical preparations (SIC 2834)
+31,2870,2879,1,Chems,Fertilizers (SIC 287)
+32,2850,2859,1,Chems,"Paints (SIC 2851), dyes and inks are all Chemicals"
+33,2844,2844,1,Hshld,"Perfumes and cosmetics are SIC 2844, which French puts in Consumer Goods, not Chemicals"
+34,2840,2843,1,Hshld,Soap and detergents (SIC 2841) are Consumer Goods in French's definition
+35,2890,2899,1,Chems,Adhesives and glues (SIC 2891); modified starch (SIC 2046) is a smaller part
+36,2890,2899,1,Chems,Explosives (SIC 2892)
+37,3860,3861,1,Hshld,"Photographic film and supplies (SIC 3861), which French puts in Consumer Goods"
+38,2890,2899,1,Chems,Chemical preparations n.e.c. (SIC 2899)
+39,2820,2829,0.5,Chems,"SPLIT: plastics in primary forms (HS 3901-3914) are resins (SIC 2821, Chemicals)"
+39,3080,3089,0.5,Rubbr,"SPLIT: articles of plastics (HS 3915-3926) are plastics products (SIC 308)"
+40,3010,3011,0.5,Autos,"SPLIT: tyres (HS 4011-4013) are SIC 3011, which French puts in Automobiles and Trucks"
+40,3060,3069,0.5,Rubbr,"SPLIT: natural rubber, other rubber goods and belts (SIC 306)"
+41,3100,3111,1,Clths,Leather tanning (SIC 3111) is in French's Apparel industry
+42,3170,3172,1,Hshld,"Handbags, luggage and small leather goods (SIC 3161, 3171, 3172) are Consumer Goods"
+43,2300,2390,1,Clths,Fur goods (SIC 2371)
+44,2400,2439,1,BldMt,"Sawmills, millwork and plywood (SIC 242-243); wood pallets (SIC 2448, Shipping Containers) are a minority"
+45,2490,2499,1,BldMt,Cork products fall in wood products n.e.c. (SIC 2499)
+46,2490,2499,1,BldMt,Basketwork and straw products fall in wood products n.e.c. (SIC 2499)
+47,2600,2639,1,Paper,Pulp mills (SIC 2611)
+48,2600,2639,1,Paper,"Paper and paperboard mills (SIC 262-263); corrugated boxes (SIC 265, Shipping Containers) are a minority"
+49,2730,2739,1,Books,"Books, newspapers and printed matter (SIC 27); commercial printing (SIC 275) is Business Services but printed goods are mostly publishers' output"
+50,2200,2269,1,Txtls,Silk yarn and fabric: textile mills (SIC 22)
+51,2200,2269,1,Txtls,Wool yarn and fabric: textile mills (SIC 22)
+52,100,199,0.5,Agric,"SPLIT: raw cotton (HS 5201) is a crop (SIC 0131) and most of US cotton exports"
+52,2200,2269,0.5,Txtls,"SPLIT: cotton yarn and woven fabric (SIC 221, 228) and most of US cotton imports"
+53,2200,2269,1,Txtls,Other vegetable fibre yarns and fabric
+54,2200,2269,1,Txtls,Man-made filament yarn and fabric (SIC 2221)
+55,2200,2269,1,Txtls,Man-made staple fibre yarn and fabric
+56,2297,2299,1,Txtls,"Nonwovens (SIC 2297), cordage and twine (SIC 2298)"
+57,2270,2279,1,Txtls,Carpets and rugs (SIC 227)
+58,2200,2269,1,Txtls,Narrow and special woven fabrics (SIC 2241)
+59,2290,2295,1,Txtls,Coated and impregnated fabrics (SIC 2295)
+60,2250,2259,1,Txtls,Knit fabric mills (SIC 2257-2258)
+61,2300,2390,1,Clths,"Knitted apparel; SIC puts apparel made in knitting mills (SIC 2253-2254) under Textiles, but cut-and-sew apparel (SIC 23) is the larger source and French's Apparel portfolio holds the clothing brands"
+62,2300,2390,1,Clths,Woven apparel (SIC 23)
+63,2391,2392,1,Hshld,"Curtains, bed linen and house furnishings (SIC 2391-2392) are Consumer Goods; textile bags (SIC 2393) are Textiles"
+64,3140,3149,1,Clths,Footwear (SIC 314) is in French's Apparel industry
+65,2300,2390,1,Clths,Hats and caps (SIC 2353)
+66,,,,,"UNMAPPED: umbrellas and walking sticks are SIC 3999 (manufacturing n.e.c.), which is in none of French's 49 industries"
+67,,,,,"UNMAPPED: feathers, artificial flowers and wigs are SIC 3999 (manufacturing n.e.c.), which is in none of French's 49 industries"
+68,3270,3299,1,BldMt,"Concrete, cut stone and abrasives (SIC 327-329)"
+69,3250,3259,0.5,BldMt,"SPLIT: ceramic tiles, bricks and sanitary ware (SIC 3253, 3261) are Construction Materials"
+69,3262,3263,0.5,Hshld,"SPLIT: ceramic tableware and kitchenware (SIC 3262-3263) are Consumer Goods"
+70,3229,3231,1,Hshld,"Pressed and blown glass and glass fibre (SIC 3229) are Consumer Goods in French's definition; flat glass (SIC 3211, Construction Materials) and glass containers (SIC 3221, Shipping Containers) are minorities"
+71,1040,1049,0.5,Gold,"SPLIT: gold and silver (HS 7106-7108), linked to the Precious Metals miners whose revenue tracks these prices; much of this trade is refining and dealer flows, not mine output"
+71,3910,3911,0.5,Hshld,"SPLIT: jewellery and diamonds (SIC 3911, 3915), which French puts in Consumer Goods"
+72,3310,3317,1,Steel,Blast furnaces and steel mills (SIC 331)
+73,3490,3499,1,BldMt,"Iron and steel articles: structures, fasteners and misc fabricated metal (SIC 3441, 3452, 3499) are Construction Materials in French's definition; Fabricated Products holds only plate work, sheet metal and stampings (SIC 3443-3444, 346-347)"
+74,3330,3339,1,Steel,Copper smelting and rolling (SIC 3331 and 3351) are in French's Steel Works Etc
+75,3330,3339,1,Steel,Nickel smelting (SIC 3339) is in Steel Works Etc
+76,3350,3357,1,Steel,Aluminium sheet and extrusions (SIC 3353-3355) are in Steel Works Etc
+78,3330,3339,1,Steel,Lead smelting (SIC 3339) is in Steel Works Etc
+79,3330,3339,1,Steel,Zinc smelting (SIC 3339) is in Steel Works Etc
+80,3330,3339,1,Steel,Tin smelting (SIC 3339) is in Steel Works Etc
+81,3330,3339,1,Steel,Other base metals (SIC 3339) are in Steel Works Etc
+82,3420,3429,1,BldMt,"Cutlery, hand tools and hardware (SIC 342) are Construction Materials in French's definition"
+83,3420,3429,1,BldMt,"Locks, mountings and hardware (SIC 3429)"
+84,3560,3569,0.5,Mach,"SPLIT: engines, pumps, industrial and farm machinery (SIC 351-356); household appliances (SIC 363, Consumer Goods) and jet engines (SIC 3724, Aircraft) are also in this chapter"
+84,3570,3579,0.5,Hardw,"SPLIT: computers and office machines (HS 8471-8473, SIC 357)"
+85,3620,3621,0.5,ElcEq,"SPLIT: motors and generators (SIC 3621), with transformers, switchgear and batteries (SIC 361, 369); SIC 3622 controls is Electronic Equipment in French's definition"
+85,3670,3679,0.5,Chips,"SPLIT: semiconductors and telephones (HS 8517, 8541-8542; SIC 3661-3674), which French puts in Electronic Equipment; TVs (SIC 3651) are Recreation"
+86,3740,3743,1,Ships,Railroad equipment (SIC 3743) is in Shipbuilding and Railroad Equipment
+87,3710,3716,1,Autos,"Cars, trucks, parts and trailers (SIC 3711-3716); motorcycles and bicycles (SIC 3751, Consumer Goods) and tanks (SIC 3795, Defense) are minorities"
+88,3720,3729,1,Aero,Aircraft and parts (SIC 372)
+89,3730,3731,1,Ships,"Ship building (SIC 3731); pleasure boats (SIC 3732) are Recreation in French's definition"
+90,3840,3849,0.5,MedEq,"SPLIT: medical instruments and apparatus (SIC 384)"
+90,3820,3829,0.5,LabEq,"SPLIT: measuring, testing and optical instruments (SIC 382, 3827)"
+91,3870,3873,1,Hshld,Watches and clocks (SIC 3873) are Consumer Goods
+92,3930,3931,1,Toys,Musical instruments (SIC 3931) are Recreation
+93,3480,3489,1,Guns,Small arms and ammunition (SIC 348)
+94,2510,2519,1,Hshld,"Household furniture and mattresses (SIC 251); office furniture (SIC 252, Business Supplies) and lamps (SIC 3645-3648) are also in this chapter"
+95,3940,3949,1,Toys,"Toys, games and sporting goods (SIC 394)"
+96,3991,3991,1,Hshld,"Brooms and brushes (SIC 3991) as the representative code; pens (SIC 395, Business Supplies) and buttons and zippers (SIC 3965, Apparel) are also in this chapter"
+97,,,,,"UNMAPPED: works of art and antiques are not produced by any industry"
+99,,,,,"UNMAPPED: commodities not specified according to kind (low-value shipments, returned goods, confidential items)"

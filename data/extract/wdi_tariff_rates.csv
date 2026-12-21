@@ -1,0 +1,3860 @@
+The World Bank: World Development Indicators: Tariff rate, applied, all products (%), TM.TAX.MRCH.SM.AR.ZS and TM.TAX.MRCH.WM.AR.ZS, downloaded from api.worldbank.org on 2026-12-20. Licence CC BY 4.0 (indicator metadata License_Type).
+iso3,country,year,measure,rate_pct
+ABW,Aruba,2011,simple_mean,10.2
+ABW,Aruba,2011,weighted_mean,9.97
+ABW,Aruba,2012,simple_mean,10.13
+ABW,Aruba,2012,weighted_mean,9.52
+ABW,Aruba,2013,simple_mean,10.16
+ABW,Aruba,2013,weighted_mean,9.69
+ABW,Aruba,2015,simple_mean,9.77
+ABW,Aruba,2015,weighted_mean,10.02
+ABW,Aruba,2016,simple_mean,10.27
+ABW,Aruba,2016,weighted_mean,10.16
+ABW,Aruba,2017,simple_mean,9.99
+ABW,Aruba,2017,weighted_mean,10.3
+ABW,Aruba,2018,simple_mean,10.01
+ABW,Aruba,2018,weighted_mean,10.15
+ABW,Aruba,2019,simple_mean,10.92
+ABW,Aruba,2019,weighted_mean,12.12
+ABW,Aruba,2021,simple_mean,9.98
+ABW,Aruba,2021,weighted_mean,9.66
+AFG,Afghanistan,2012,simple_mean,6.95
+AFG,Afghanistan,2012,weighted_mean,5.47
+AFG,Afghanistan,2013,simple_mean,6.95
+AFG,Afghanistan,2013,weighted_mean,5.47
+AFG,Afghanistan,2018,simple_mean,8.38
+AFG,Afghanistan,2018,weighted_mean,5.63
+AGO,Angola,2010,simple_mean,7.91
+AGO,Angola,2010,weighted_mean,9.23
+AGO,Angola,2011,simple_mean,7.84
+AGO,Angola,2011,weighted_mean,8.36
+AGO,Angola,2012,simple_mean,7.73
+AGO,Angola,2012,weighted_mean,7.61
+AGO,Angola,2013,simple_mean,7.7
+AGO,Angola,2013,weighted_mean,7.52
+AGO,Angola,2014,simple_mean,11.19
+AGO,Angola,2014,weighted_mean,10.3
+AGO,Angola,2015,simple_mean,10.91
+AGO,Angola,2015,weighted_mean,9.38
+AGO,Angola,2016,simple_mean,10.9
+AGO,Angola,2016,weighted_mean,9.38
+AGO,Angola,2018,simple_mean,8.54
+AGO,Angola,2018,weighted_mean,7.68
+AGO,Angola,2019,simple_mean,8.65
+AGO,Angola,2019,weighted_mean,6.52
+AGO,Angola,2020,simple_mean,10.51
+AGO,Angola,2020,weighted_mean,9.23
+AGO,Angola,2021,simple_mean,12.03
+AGO,Angola,2021,weighted_mean,11.33
+AGO,Angola,2022,simple_mean,11.59
+AGO,Angola,2022,weighted_mean,8.85
+ALB,Albania,2010,simple_mean,5.78
+ALB,Albania,2010,weighted_mean,4.87
+ALB,Albania,2011,simple_mean,2.15
+ALB,Albania,2011,weighted_mean,1.24
+ALB,Albania,2012,simple_mean,1.65
+ALB,Albania,2012,weighted_mean,1.1
+ALB,Albania,2013,simple_mean,1.67
+ALB,Albania,2013,weighted_mean,1.17
+ALB,Albania,2014,simple_mean,1.25
+ALB,Albania,2014,weighted_mean,1.14
+ALB,Albania,2015,simple_mean,1.24
+ALB,Albania,2015,weighted_mean,1.11
+ALB,Albania,2016,simple_mean,1.44
+ALB,Albania,2016,weighted_mean,1.06
+ALB,Albania,2017,simple_mean,1.22
+ALB,Albania,2017,weighted_mean,0.85
+ALB,Albania,2018,simple_mean,1.47
+ALB,Albania,2018,weighted_mean,1.02
+ALB,Albania,2019,simple_mean,1.47
+ALB,Albania,2019,weighted_mean,1.02
+ALB,Albania,2020,simple_mean,1.45
+ALB,Albania,2020,weighted_mean,1.1
+ALB,Albania,2021,simple_mean,1.61
+ALB,Albania,2021,weighted_mean,1.13
+ALB,Albania,2022,simple_mean,0.57
+ALB,Albania,2022,weighted_mean,0.26
+ARE,United Arab Emirates,2011,simple_mean,4.76
+ARE,United Arab Emirates,2011,weighted_mean,3.87
+ARE,United Arab Emirates,2012,simple_mean,4.35
+ARE,United Arab Emirates,2012,weighted_mean,3.53
+ARE,United Arab Emirates,2013,simple_mean,4.35
+ARE,United Arab Emirates,2013,weighted_mean,3.61
+ARE,United Arab Emirates,2014,simple_mean,4.06
+ARE,United Arab Emirates,2014,weighted_mean,3.21
+ARE,United Arab Emirates,2015,simple_mean,4.03
+ARE,United Arab Emirates,2015,weighted_mean,2.99
+ARE,United Arab Emirates,2016,simple_mean,3.99
+ARE,United Arab Emirates,2016,weighted_mean,2.82
+ARE,United Arab Emirates,2017,simple_mean,4.56
+ARE,United Arab Emirates,2017,weighted_mean,4.75
+ARE,United Arab Emirates,2018,simple_mean,4.24
+ARE,United Arab Emirates,2018,weighted_mean,4.4
+ARE,United Arab Emirates,2019,simple_mean,4.24
+ARE,United Arab Emirates,2019,weighted_mean,3.94
+ARE,United Arab Emirates,2020,simple_mean,4.19
+ARE,United Arab Emirates,2020,weighted_mean,3.28
+ARE,United Arab Emirates,2021,simple_mean,4.11
+ARE,United Arab Emirates,2021,weighted_mean,2.63
+ARG,Argentina,2010,simple_mean,11.47
+ARG,Argentina,2010,weighted_mean,5.99
+ARG,Argentina,2011,simple_mean,11.35
+ARG,Argentina,2011,weighted_mean,5.68
+ARG,Argentina,2012,simple_mean,11.17
+ARG,Argentina,2012,weighted_mean,6.02
+ARG,Argentina,2013,simple_mean,12.17
+ARG,Argentina,2013,weighted_mean,6.27
+ARG,Argentina,2014,simple_mean,12.58
+ARG,Argentina,2014,weighted_mean,6.63
+ARG,Argentina,2015,simple_mean,12.48
+ARG,Argentina,2015,weighted_mean,7.35
+ARG,Argentina,2016,simple_mean,12.58
+ARG,Argentina,2016,weighted_mean,7.53
+ARG,Argentina,2017,simple_mean,12.73
+ARG,Argentina,2017,weighted_mean,7.93
+ARG,Argentina,2018,simple_mean,12.47
+ARG,Argentina,2018,weighted_mean,7.42
+ARG,Argentina,2019,simple_mean,12.18
+ARG,Argentina,2019,weighted_mean,7.26
+ARG,Argentina,2020,simple_mean,12.19
+ARG,Argentina,2020,weighted_mean,6.88
+ARG,Argentina,2021,simple_mean,11.9
+ARG,Argentina,2021,weighted_mean,6.51
+ARG,Argentina,2022,simple_mean,11.95
+ARG,Argentina,2022,weighted_mean,6.45
+ARM,Armenia,2010,simple_mean,4.21
+ARM,Armenia,2010,weighted_mean,2.8
+ARM,Armenia,2011,simple_mean,4.27
+ARM,Armenia,2011,weighted_mean,3.08
+ARM,Armenia,2012,simple_mean,4.69
+ARM,Armenia,2012,weighted_mean,2.41
+ARM,Armenia,2013,simple_mean,4.63
+ARM,Armenia,2013,weighted_mean,2.23
+ARM,Armenia,2014,simple_mean,4.6
+ARM,Armenia,2014,weighted_mean,2.39
+ARM,Armenia,2015,simple_mean,6.36
+ARM,Armenia,2015,weighted_mean,2.93
+ARM,Armenia,2016,simple_mean,4.92
+ARM,Armenia,2016,weighted_mean,2.13
+ARM,Armenia,2017,simple_mean,4.6
+ARM,Armenia,2017,weighted_mean,2.22
+ARM,Armenia,2019,simple_mean,6.3
+ARM,Armenia,2019,weighted_mean,4.09
+ARM,Armenia,2020,simple_mean,4.81
+ARM,Armenia,2020,weighted_mean,3.11
+ARM,Armenia,2021,simple_mean,5.7
+ARM,Armenia,2021,weighted_mean,3.61
+ATG,Antigua and Barbuda,2010,simple_mean,14.47
+ATG,Antigua and Barbuda,2010,weighted_mean,11.56
+ATG,Antigua and Barbuda,2011,simple_mean,14.47
+ATG,Antigua and Barbuda,2011,weighted_mean,11.56
+ATG,Antigua and Barbuda,2012,simple_mean,12.71
+ATG,Antigua and Barbuda,2012,weighted_mean,12.0
+ATG,Antigua and Barbuda,2013,simple_mean,12.51
+ATG,Antigua and Barbuda,2013,weighted_mean,14.51
+ATG,Antigua and Barbuda,2014,simple_mean,12.32
+ATG,Antigua and Barbuda,2014,weighted_mean,9.95
+ATG,Antigua and Barbuda,2015,simple_mean,12.38
+ATG,Antigua and Barbuda,2015,weighted_mean,12.03
+ATG,Antigua and Barbuda,2016,simple_mean,12.3
+ATG,Antigua and Barbuda,2016,weighted_mean,11.88
+ATG,Antigua and Barbuda,2017,simple_mean,11.64
+ATG,Antigua and Barbuda,2017,weighted_mean,12.72
+ATG,Antigua and Barbuda,2018,simple_mean,12.23
+ATG,Antigua and Barbuda,2018,weighted_mean,14.89
+ATG,Antigua and Barbuda,2019,simple_mean,12.39
+ATG,Antigua and Barbuda,2019,weighted_mean,13.07
+ATG,Antigua and Barbuda,2020,simple_mean,12.39
+ATG,Antigua and Barbuda,2020,weighted_mean,13.07
+ATG,Antigua and Barbuda,2021,simple_mean,12.39
+ATG,Antigua and Barbuda,2021,weighted_mean,13.07
+AUS,Australia,2010,simple_mean,2.85
+AUS,Australia,2010,weighted_mean,2.8
+AUS,Australia,2011,simple_mean,2.8
+AUS,Australia,2011,weighted_mean,1.77
+AUS,Australia,2012,simple_mean,2.76
+AUS,Australia,2012,weighted_mean,1.81
+AUS,Australia,2013,simple_mean,2.77
+AUS,Australia,2013,weighted_mean,1.84
+AUS,Australia,2014,simple_mean,2.84
+AUS,Australia,2014,weighted_mean,1.91
+AUS,Australia,2015,simple_mean,2.5
+AUS,Australia,2015,weighted_mean,1.9
+AUS,Australia,2016,simple_mean,2.3
+AUS,Australia,2016,weighted_mean,1.18
+AUS,Australia,2017,simple_mean,2.23
+AUS,Australia,2017,weighted_mean,0.89
+AUS,Australia,2018,simple_mean,2.22
+AUS,Australia,2018,weighted_mean,0.86
+AUS,Australia,2019,simple_mean,2.03
+AUS,Australia,2019,weighted_mean,0.77
+AUS,Australia,2020,simple_mean,1.97
+AUS,Australia,2020,weighted_mean,0.71
+AUS,Australia,2021,simple_mean,1.93
+AUS,Australia,2021,weighted_mean,0.81
+AUS,Australia,2022,simple_mean,2.01
+AUS,Australia,2022,weighted_mean,0.99
+AUT,Austria,2010,simple_mean,2.78
+AUT,Austria,2010,weighted_mean,2.13
+AUT,Austria,2011,simple_mean,2.3
+AUT,Austria,2011,weighted_mean,1.59
+AUT,Austria,2012,simple_mean,2.28
+AUT,Austria,2012,weighted_mean,1.46
+AUT,Austria,2013,simple_mean,2.21
+AUT,Austria,2013,weighted_mean,1.49
+AUT,Austria,2014,simple_mean,2.76
+AUT,Austria,2014,weighted_mean,2.03
+AUT,Austria,2015,simple_mean,2.73
+AUT,Austria,2015,weighted_mean,2.02
+AUT,Austria,2016,simple_mean,2.48
+AUT,Austria,2016,weighted_mean,2.09
+AUT,Austria,2017,simple_mean,2.48
+AUT,Austria,2017,weighted_mean,1.96
+AUT,Austria,2018,simple_mean,2.46
+AUT,Austria,2018,weighted_mean,1.83
+AUT,Austria,2019,simple_mean,2.55
+AUT,Austria,2019,weighted_mean,1.84
+AUT,Austria,2020,simple_mean,1.71
+AUT,Austria,2020,weighted_mean,1.48
+AUT,Austria,2021,simple_mean,2.24
+AUT,Austria,2021,weighted_mean,1.39
+AUT,Austria,2022,simple_mean,1.95
+AUT,Austria,2022,weighted_mean,1.33
+AZE,Azerbaijan,2011,simple_mean,8.78
+AZE,Azerbaijan,2011,weighted_mean,4.06
+AZE,Azerbaijan,2012,simple_mean,9.21
+AZE,Azerbaijan,2012,weighted_mean,4.76
+AZE,Azerbaijan,2013,simple_mean,9.05
+AZE,Azerbaijan,2013,weighted_mean,4.74
+AZE,Azerbaijan,2014,simple_mean,9.46
+AZE,Azerbaijan,2014,weighted_mean,5.23
+AZE,Azerbaijan,2015,simple_mean,8.52
+AZE,Azerbaijan,2015,weighted_mean,5.19
+AZE,Azerbaijan,2019,simple_mean,15.32
+AZE,Azerbaijan,2019,weighted_mean,11.98
+AZE,Azerbaijan,2020,simple_mean,9.11
+AZE,Azerbaijan,2020,weighted_mean,5.93
+AZE,Azerbaijan,2021,simple_mean,9.26
+AZE,Azerbaijan,2021,weighted_mean,6.01
+AZE,Azerbaijan,2022,simple_mean,8.89
+AZE,Azerbaijan,2022,weighted_mean,5.45
+BDI,Burundi,2010,simple_mean,10.41
+BDI,Burundi,2010,weighted_mean,8.0
+BDI,Burundi,2011,simple_mean,10.26
+BDI,Burundi,2011,weighted_mean,6.83
+BDI,Burundi,2012,simple_mean,11.2
+BDI,Burundi,2012,weighted_mean,6.99
+BDI,Burundi,2013,simple_mean,9.99
+BDI,Burundi,2013,weighted_mean,5.39
+BDI,Burundi,2014,simple_mean,10.1
+BDI,Burundi,2014,weighted_mean,5.99
+BDI,Burundi,2015,simple_mean,10.42
+BDI,Burundi,2015,weighted_mean,6.13
+BDI,Burundi,2016,simple_mean,10.43
+BDI,Burundi,2016,weighted_mean,5.91
+BDI,Burundi,2018,simple_mean,11.24
+BDI,Burundi,2018,weighted_mean,7.89
+BDI,Burundi,2019,simple_mean,11.78
+BDI,Burundi,2019,weighted_mean,8.52
+BDI,Burundi,2020,simple_mean,11.78
+BDI,Burundi,2020,weighted_mean,11.31
+BDI,Burundi,2021,simple_mean,11.29
+BDI,Burundi,2021,weighted_mean,8.53
+BDI,Burundi,2022,simple_mean,12.63
+BDI,Burundi,2022,weighted_mean,8.96
+BEL,Belgium,2010,simple_mean,2.78
+BEL,Belgium,2010,weighted_mean,2.13
+BEL,Belgium,2011,simple_mean,2.3
+BEL,Belgium,2011,weighted_mean,1.59
+BEL,Belgium,2012,simple_mean,2.28
+BEL,Belgium,2012,weighted_mean,1.46
+BEL,Belgium,2013,simple_mean,2.21
+BEL,Belgium,2013,weighted_mean,1.49
+BEL,Belgium,2014,simple_mean,2.76
+BEL,Belgium,2014,weighted_mean,2.03
+BEL,Belgium,2015,simple_mean,2.73
+BEL,Belgium,2015,weighted_mean,2.02
+BEL,Belgium,2016,simple_mean,2.48
+BEL,Belgium,2016,weighted_mean,2.09
+BEL,Belgium,2017,simple_mean,2.48
+BEL,Belgium,2017,weighted_mean,1.96
+BEL,Belgium,2018,simple_mean,2.46
+BEL,Belgium,2018,weighted_mean,1.83
+BEL,Belgium,2019,simple_mean,2.55
+BEL,Belgium,2019,weighted_mean,1.84
+BEL,Belgium,2020,simple_mean,1.71
+BEL,Belgium,2020,weighted_mean,1.48
+BEL,Belgium,2021,simple_mean,2.24
+BEL,Belgium,2021,weighted_mean,1.39
+BEL,Belgium,2022,simple_mean,1.95
+BEL,Belgium,2022,weighted_mean,1.33
+BEN,Benin,2010,simple_mean,12.83
+BEN,Benin,2010,weighted_mean,11.03
+BEN,Benin,2011,simple_mean,13.09
+BEN,Benin,2011,weighted_mean,11.15
+BEN,Benin,2012,simple_mean,13.09
+BEN,Benin,2012,weighted_mean,11.15
+BEN,Benin,2013,simple_mean,13.1
+BEN,Benin,2013,weighted_mean,11.15
+BEN,Benin,2014,simple_mean,12.96
+BEN,Benin,2014,weighted_mean,10.64
+BEN,Benin,2015,simple_mean,10.91
+BEN,Benin,2015,weighted_mean,11.81
+BEN,Benin,2016,simple_mean,10.58
+BEN,Benin,2016,weighted_mean,11.2
+BEN,Benin,2017,simple_mean,13.63
+BEN,Benin,2017,weighted_mean,17.84
+BEN,Benin,2018,simple_mean,13.42
+BEN,Benin,2018,weighted_mean,15.25
+BEN,Benin,2019,simple_mean,11.67
+BEN,Benin,2019,weighted_mean,9.86
+BEN,Benin,2020,simple_mean,11.67
+BEN,Benin,2020,weighted_mean,9.86
+BEN,Benin,2021,simple_mean,11.32
+BEN,Benin,2021,weighted_mean,10.89
+BEN,Benin,2022,simple_mean,11.3
+BEN,Benin,2022,weighted_mean,10.16
+BFA,Burkina Faso,2010,simple_mean,12.29
+BFA,Burkina Faso,2010,weighted_mean,8.7
+BFA,Burkina Faso,2011,simple_mean,12.32
+BFA,Burkina Faso,2011,weighted_mean,8.48
+BFA,Burkina Faso,2012,simple_mean,12.33
+BFA,Burkina Faso,2012,weighted_mean,8.42
+BFA,Burkina Faso,2013,simple_mean,12.33
+BFA,Burkina Faso,2013,weighted_mean,8.42
+BFA,Burkina Faso,2014,simple_mean,12.25
+BFA,Burkina Faso,2014,weighted_mean,7.92
+BFA,Burkina Faso,2015,simple_mean,10.43
+BFA,Burkina Faso,2015,weighted_mean,6.86
+BFA,Burkina Faso,2016,simple_mean,10.88
+BFA,Burkina Faso,2016,weighted_mean,6.93
+BFA,Burkina Faso,2017,simple_mean,12.41
+BFA,Burkina Faso,2017,weighted_mean,9.08
+BFA,Burkina Faso,2018,simple_mean,12.17
+BFA,Burkina Faso,2018,weighted_mean,7.79
+BFA,Burkina Faso,2019,simple_mean,11.41
+BFA,Burkina Faso,2019,weighted_mean,5.84
+BFA,Burkina Faso,2020,simple_mean,11.0
+BFA,Burkina Faso,2020,weighted_mean,7.15
+BFA,Burkina Faso,2021,simple_mean,11.33
+BFA,Burkina Faso,2021,weighted_mean,7.3
+BFA,Burkina Faso,2022,simple_mean,11.44
+BFA,Burkina Faso,2022,weighted_mean,7.25
+BGD,Bangladesh,2010,simple_mean,13.88
+BGD,Bangladesh,2010,weighted_mean,9.94
+BGD,Bangladesh,2011,simple_mean,13.8
+BGD,Bangladesh,2011,weighted_mean,9.63
+BGD,Bangladesh,2012,simple_mean,13.53
+BGD,Bangladesh,2012,weighted_mean,12.84
+BGD,Bangladesh,2013,simple_mean,12.86
+BGD,Bangladesh,2013,weighted_mean,12.09
+BGD,Bangladesh,2015,simple_mean,11.97
+BGD,Bangladesh,2015,weighted_mean,11.82
+BGD,Bangladesh,2016,simple_mean,12.96
+BGD,Bangladesh,2016,weighted_mean,10.72
+BGD,Bangladesh,2019,simple_mean,12.19
+BGD,Bangladesh,2019,weighted_mean,8.64
+BGD,Bangladesh,2020,simple_mean,12.53
+BGD,Bangladesh,2020,weighted_mean,10.99
+BGD,Bangladesh,2021,simple_mean,12.57
+BGD,Bangladesh,2021,weighted_mean,10.95
+BGD,Bangladesh,2022,simple_mean,12.89
+BGD,Bangladesh,2022,weighted_mean,10.56
+BGR,Bulgaria,2010,simple_mean,2.78
+BGR,Bulgaria,2010,weighted_mean,2.13
+BGR,Bulgaria,2011,simple_mean,2.3
+BGR,Bulgaria,2011,weighted_mean,1.59
+BGR,Bulgaria,2012,simple_mean,2.28
+BGR,Bulgaria,2012,weighted_mean,1.46
+BGR,Bulgaria,2013,simple_mean,2.21
+BGR,Bulgaria,2013,weighted_mean,1.49
+BGR,Bulgaria,2014,simple_mean,2.76
+BGR,Bulgaria,2014,weighted_mean,2.03
+BGR,Bulgaria,2015,simple_mean,2.73
+BGR,Bulgaria,2015,weighted_mean,2.02
+BGR,Bulgaria,2016,simple_mean,2.48
+BGR,Bulgaria,2016,weighted_mean,2.09
+BGR,Bulgaria,2017,simple_mean,2.48
+BGR,Bulgaria,2017,weighted_mean,1.96
+BGR,Bulgaria,2018,simple_mean,2.46
+BGR,Bulgaria,2018,weighted_mean,1.83
+BGR,Bulgaria,2019,simple_mean,2.55
+BGR,Bulgaria,2019,weighted_mean,1.84
+BGR,Bulgaria,2021,simple_mean,2.24
+BGR,Bulgaria,2021,weighted_mean,1.39
+BGR,Bulgaria,2022,simple_mean,1.95
+BGR,Bulgaria,2022,weighted_mean,1.33
+BHR,Bahrain,2010,simple_mean,5.22
+BHR,Bahrain,2010,weighted_mean,5.15
+BHR,Bahrain,2011,simple_mean,4.27
+BHR,Bahrain,2011,weighted_mean,3.15
+BHR,Bahrain,2012,simple_mean,4.27
+BHR,Bahrain,2012,weighted_mean,3.15
+BHR,Bahrain,2013,simple_mean,4.06
+BHR,Bahrain,2013,weighted_mean,3.76
+BHR,Bahrain,2014,simple_mean,3.75
+BHR,Bahrain,2014,weighted_mean,2.93
+BHR,Bahrain,2015,simple_mean,3.59
+BHR,Bahrain,2015,weighted_mean,3.3
+BHR,Bahrain,2016,simple_mean,3.6
+BHR,Bahrain,2016,weighted_mean,3.13
+BHR,Bahrain,2017,simple_mean,4.08
+BHR,Bahrain,2017,weighted_mean,7.83
+BHR,Bahrain,2018,simple_mean,3.36
+BHR,Bahrain,2018,weighted_mean,4.28
+BHR,Bahrain,2019,simple_mean,3.68
+BHR,Bahrain,2019,weighted_mean,3.5
+BHR,Bahrain,2020,simple_mean,3.59
+BHR,Bahrain,2020,weighted_mean,2.02
+BHR,Bahrain,2021,simple_mean,3.6
+BHR,Bahrain,2021,weighted_mean,2.09
+BHR,Bahrain,2022,simple_mean,3.65
+BHR,Bahrain,2022,weighted_mean,3.66
+BHS,"Bahamas, The",2010,simple_mean,33.36
+BHS,"Bahamas, The",2010,weighted_mean,20.22
+BHS,"Bahamas, The",2011,simple_mean,33.17
+BHS,"Bahamas, The",2011,weighted_mean,19.46
+BHS,"Bahamas, The",2013,simple_mean,30.43
+BHS,"Bahamas, The",2013,weighted_mean,19.78
+BHS,"Bahamas, The",2014,simple_mean,30.36
+BHS,"Bahamas, The",2014,weighted_mean,19.71
+BHS,"Bahamas, The",2015,simple_mean,28.08
+BHS,"Bahamas, The",2015,weighted_mean,18.66
+BHS,"Bahamas, The",2016,simple_mean,26.78
+BHS,"Bahamas, The",2016,weighted_mean,18.56
+BHS,"Bahamas, The",2018,simple_mean,23.66
+BHS,"Bahamas, The",2018,weighted_mean,17.05
+BHS,"Bahamas, The",2022,simple_mean,26.31
+BHS,"Bahamas, The",2022,weighted_mean,16.34
+BIH,Bosnia and Herzegovina,2010,simple_mean,3.76
+BIH,Bosnia and Herzegovina,2010,weighted_mean,3.04
+BIH,Bosnia and Herzegovina,2011,simple_mean,3.37
+BIH,Bosnia and Herzegovina,2011,weighted_mean,2.56
+BIH,Bosnia and Herzegovina,2012,simple_mean,3.15
+BIH,Bosnia and Herzegovina,2012,weighted_mean,2.42
+BIH,Bosnia and Herzegovina,2013,simple_mean,2.99
+BIH,Bosnia and Herzegovina,2013,weighted_mean,2.39
+BIH,Bosnia and Herzegovina,2014,simple_mean,3.1
+BIH,Bosnia and Herzegovina,2014,weighted_mean,2.58
+BIH,Bosnia and Herzegovina,2015,simple_mean,2.49
+BIH,Bosnia and Herzegovina,2015,weighted_mean,1.22
+BIH,Bosnia and Herzegovina,2016,simple_mean,2.6
+BIH,Bosnia and Herzegovina,2016,weighted_mean,1.23
+BIH,Bosnia and Herzegovina,2017,simple_mean,2.88
+BIH,Bosnia and Herzegovina,2017,weighted_mean,2.53
+BIH,Bosnia and Herzegovina,2018,simple_mean,2.95
+BIH,Bosnia and Herzegovina,2018,weighted_mean,2.76
+BIH,Bosnia and Herzegovina,2019,simple_mean,5.32
+BIH,Bosnia and Herzegovina,2019,weighted_mean,17.89
+BIH,Bosnia and Herzegovina,2020,simple_mean,2.95
+BIH,Bosnia and Herzegovina,2020,weighted_mean,2.86
+BIH,Bosnia and Herzegovina,2021,simple_mean,3.16
+BIH,Bosnia and Herzegovina,2021,weighted_mean,2.8
+BIH,Bosnia and Herzegovina,2022,simple_mean,3.39
+BIH,Bosnia and Herzegovina,2022,weighted_mean,4.04
+BLR,Belarus,2010,simple_mean,7.52
+BLR,Belarus,2010,weighted_mean,2.63
+BLR,Belarus,2011,simple_mean,7.55
+BLR,Belarus,2011,weighted_mean,2.34
+BLR,Belarus,2012,simple_mean,7.5
+BLR,Belarus,2012,weighted_mean,2.47
+BLR,Belarus,2013,simple_mean,7.45
+BLR,Belarus,2013,weighted_mean,2.96
+BLR,Belarus,2014,simple_mean,6.73
+BLR,Belarus,2014,weighted_mean,2.39
+BLR,Belarus,2015,simple_mean,6.02
+BLR,Belarus,2015,weighted_mean,1.97
+BLR,Belarus,2016,simple_mean,5.04
+BLR,Belarus,2016,weighted_mean,1.82
+BLR,Belarus,2017,simple_mean,4.92
+BLR,Belarus,2017,weighted_mean,1.51
+BLR,Belarus,2018,simple_mean,5.14
+BLR,Belarus,2018,weighted_mean,1.65
+BLR,Belarus,2019,simple_mean,7.93
+BLR,Belarus,2019,weighted_mean,2.82
+BLR,Belarus,2020,simple_mean,5.15
+BLR,Belarus,2020,weighted_mean,1.76
+BLR,Belarus,2021,simple_mean,5.65
+BLR,Belarus,2021,weighted_mean,2.27
+BLZ,Belize,2010,simple_mean,12.57
+BLZ,Belize,2010,weighted_mean,11.73
+BLZ,Belize,2011,simple_mean,11.64
+BLZ,Belize,2011,weighted_mean,8.47
+BLZ,Belize,2012,simple_mean,11.23
+BLZ,Belize,2012,weighted_mean,8.16
+BLZ,Belize,2013,simple_mean,11.49
+BLZ,Belize,2013,weighted_mean,10.05
+BLZ,Belize,2014,simple_mean,11.49
+BLZ,Belize,2014,weighted_mean,10.05
+BLZ,Belize,2015,simple_mean,11.4
+BLZ,Belize,2015,weighted_mean,10.04
+BLZ,Belize,2016,simple_mean,10.97
+BLZ,Belize,2016,weighted_mean,10.52
+BLZ,Belize,2017,simple_mean,11.09
+BLZ,Belize,2017,weighted_mean,10.39
+BLZ,Belize,2018,simple_mean,10.87
+BLZ,Belize,2018,weighted_mean,11.08
+BLZ,Belize,2019,simple_mean,10.88
+BLZ,Belize,2019,weighted_mean,11.17
+BLZ,Belize,2020,simple_mean,11.76
+BLZ,Belize,2020,weighted_mean,18.69
+BLZ,Belize,2021,simple_mean,11.87
+BLZ,Belize,2021,weighted_mean,17.79
+BLZ,Belize,2022,simple_mean,12.02
+BLZ,Belize,2022,weighted_mean,18.05
+BMU,Bermuda,2010,simple_mean,18.92
+BMU,Bermuda,2010,weighted_mean,18.61
+BMU,Bermuda,2011,simple_mean,18.92
+BMU,Bermuda,2011,weighted_mean,17.06
+BMU,Bermuda,2012,simple_mean,18.4
+BMU,Bermuda,2012,weighted_mean,17.44
+BMU,Bermuda,2013,simple_mean,18.32
+BMU,Bermuda,2013,weighted_mean,17.23
+BMU,Bermuda,2014,simple_mean,18.15
+BMU,Bermuda,2014,weighted_mean,15.27
+BMU,Bermuda,2015,simple_mean,18.7
+BMU,Bermuda,2015,weighted_mean,18.67
+BMU,Bermuda,2016,simple_mean,18.45
+BMU,Bermuda,2016,weighted_mean,18.73
+BMU,Bermuda,2017,simple_mean,19.9
+BMU,Bermuda,2017,weighted_mean,20.85
+BMU,Bermuda,2018,simple_mean,24.13
+BMU,Bermuda,2018,weighted_mean,27.59
+BMU,Bermuda,2019,simple_mean,39.96
+BMU,Bermuda,2019,weighted_mean,103.17
+BMU,Bermuda,2020,simple_mean,22.26
+BMU,Bermuda,2020,weighted_mean,24.07
+BMU,Bermuda,2021,simple_mean,22.24
+BMU,Bermuda,2021,weighted_mean,23.84
+BMU,Bermuda,2022,simple_mean,22.29
+BMU,Bermuda,2022,weighted_mean,29.52
+BOL,Bolivia,2010,simple_mean,9.76
+BOL,Bolivia,2010,weighted_mean,5.57
+BOL,Bolivia,2011,simple_mean,9.09
+BOL,Bolivia,2011,weighted_mean,4.05
+BOL,Bolivia,2012,simple_mean,9.29
+BOL,Bolivia,2012,weighted_mean,3.86
+BOL,Bolivia,2013,simple_mean,9.93
+BOL,Bolivia,2013,weighted_mean,4.23
+BOL,Bolivia,2014,simple_mean,10.04
+BOL,Bolivia,2014,weighted_mean,4.49
+BOL,Bolivia,2015,simple_mean,10.05
+BOL,Bolivia,2015,weighted_mean,4.75
+BOL,Bolivia,2016,simple_mean,10.05
+BOL,Bolivia,2016,weighted_mean,4.75
+BOL,Bolivia,2017,simple_mean,10.33
+BOL,Bolivia,2017,weighted_mean,6.1
+BOL,Bolivia,2018,simple_mean,9.95
+BOL,Bolivia,2018,weighted_mean,4.73
+BOL,Bolivia,2019,simple_mean,9.95
+BOL,Bolivia,2019,weighted_mean,4.73
+BOL,Bolivia,2020,simple_mean,9.95
+BOL,Bolivia,2020,weighted_mean,5.18
+BOL,Bolivia,2021,simple_mean,9.83
+BOL,Bolivia,2021,weighted_mean,5.12
+BOL,Bolivia,2022,simple_mean,9.83
+BOL,Bolivia,2022,weighted_mean,5.08
+BRA,Brazil,2010,simple_mean,13.34
+BRA,Brazil,2010,weighted_mean,7.76
+BRA,Brazil,2011,simple_mean,13.47
+BRA,Brazil,2011,weighted_mean,7.84
+BRA,Brazil,2012,simple_mean,13.75
+BRA,Brazil,2012,weighted_mean,7.76
+BRA,Brazil,2013,simple_mean,14.81
+BRA,Brazil,2013,weighted_mean,10.08
+BRA,Brazil,2014,simple_mean,13.74
+BRA,Brazil,2014,weighted_mean,7.79
+BRA,Brazil,2015,simple_mean,13.66
+BRA,Brazil,2015,weighted_mean,8.27
+BRA,Brazil,2016,simple_mean,13.56
+BRA,Brazil,2016,weighted_mean,8.01
+BRA,Brazil,2017,simple_mean,13.41
+BRA,Brazil,2017,weighted_mean,8.59
+BRA,Brazil,2018,simple_mean,13.46
+BRA,Brazil,2018,weighted_mean,7.95
+BRA,Brazil,2019,simple_mean,13.43
+BRA,Brazil,2019,weighted_mean,7.97
+BRA,Brazil,2020,simple_mean,13.55
+BRA,Brazil,2020,weighted_mean,8.41
+BRA,Brazil,2021,simple_mean,13.2
+BRA,Brazil,2021,weighted_mean,7.76
+BRA,Brazil,2022,simple_mean,13.29
+BRA,Brazil,2022,weighted_mean,7.26
+BRB,Barbados,2010,simple_mean,13.81
+BRB,Barbados,2010,weighted_mean,15.77
+BRB,Barbados,2011,simple_mean,13.78
+BRB,Barbados,2011,weighted_mean,13.15
+BRB,Barbados,2012,simple_mean,12.04
+BRB,Barbados,2012,weighted_mean,8.42
+BRB,Barbados,2013,simple_mean,12.55
+BRB,Barbados,2013,weighted_mean,14.21
+BRB,Barbados,2020,simple_mean,10.18
+BRB,Barbados,2020,weighted_mean,11.82
+BRB,Barbados,2021,simple_mean,9.53
+BRB,Barbados,2021,weighted_mean,12.24
+BRB,Barbados,2022,simple_mean,11.87
+BRB,Barbados,2022,weighted_mean,14.58
+BRN,Brunei Darussalam,2010,simple_mean,3.81
+BRN,Brunei Darussalam,2010,weighted_mean,2.51
+BRN,Brunei Darussalam,2011,simple_mean,2.22
+BRN,Brunei Darussalam,2011,weighted_mean,0.95
+BRN,Brunei Darussalam,2014,simple_mean,1.2
+BRN,Brunei Darussalam,2014,weighted_mean,0.46
+BRN,Brunei Darussalam,2016,simple_mean,1.21
+BRN,Brunei Darussalam,2016,weighted_mean,0.5
+BRN,Brunei Darussalam,2017,simple_mean,0.15
+BRN,Brunei Darussalam,2017,weighted_mean,0.03
+BRN,Brunei Darussalam,2018,simple_mean,0.16
+BRN,Brunei Darussalam,2018,weighted_mean,0.03
+BRN,Brunei Darussalam,2019,simple_mean,0.15
+BRN,Brunei Darussalam,2019,weighted_mean,0.02
+BRN,Brunei Darussalam,2020,simple_mean,0.15
+BRN,Brunei Darussalam,2020,weighted_mean,0.02
+BRN,Brunei Darussalam,2021,simple_mean,0.12
+BRN,Brunei Darussalam,2021,weighted_mean,0.02
+BRN,Brunei Darussalam,2022,simple_mean,0.18
+BRN,Brunei Darussalam,2022,weighted_mean,0.01
+BTN,Bhutan,2015,simple_mean,12.18
+BTN,Bhutan,2015,weighted_mean,2.82
+BTN,Bhutan,2019,simple_mean,8.13
+BTN,Bhutan,2019,weighted_mean,4.13
+BTN,Bhutan,2020,simple_mean,7.63
+BTN,Bhutan,2020,weighted_mean,6.6
+BTN,Bhutan,2021,simple_mean,4.06
+BTN,Bhutan,2021,weighted_mean,3.33
+BTN,Bhutan,2022,simple_mean,6.77
+BTN,Bhutan,2022,weighted_mean,4.79
+BWA,Botswana,2010,simple_mean,7.77
+BWA,Botswana,2010,weighted_mean,0.83
+BWA,Botswana,2011,simple_mean,7.31
+BWA,Botswana,2011,weighted_mean,1.1
+BWA,Botswana,2012,simple_mean,7.01
+BWA,Botswana,2012,weighted_mean,3.91
+BWA,Botswana,2013,simple_mean,4.59
+BWA,Botswana,2013,weighted_mean,0.5
+BWA,Botswana,2014,simple_mean,7.03
+BWA,Botswana,2014,weighted_mean,0.61
+BWA,Botswana,2015,simple_mean,7.61
+BWA,Botswana,2015,weighted_mean,0.56
+BWA,Botswana,2016,simple_mean,8.34
+BWA,Botswana,2016,weighted_mean,0.59
+BWA,Botswana,2017,simple_mean,4.07
+BWA,Botswana,2017,weighted_mean,1.12
+BWA,Botswana,2018,simple_mean,3.21
+BWA,Botswana,2018,weighted_mean,0.33
+BWA,Botswana,2019,simple_mean,8.19
+BWA,Botswana,2019,weighted_mean,0.96
+BWA,Botswana,2020,simple_mean,7.69
+BWA,Botswana,2020,weighted_mean,0.8
+BWA,Botswana,2021,simple_mean,7.79
+BWA,Botswana,2021,weighted_mean,0.95
+BWA,Botswana,2022,simple_mean,8.25
+BWA,Botswana,2022,weighted_mean,3.23
+CAF,Central African Republic,2010,simple_mean,17.39
+CAF,Central African Republic,2010,weighted_mean,15.23
+CAF,Central African Republic,2011,simple_mean,16.96
+CAF,Central African Republic,2011,weighted_mean,15.51
+CAF,Central African Republic,2012,simple_mean,18.52
+CAF,Central African Republic,2012,weighted_mean,17.44
+CAF,Central African Republic,2013,simple_mean,15.97
+CAF,Central African Republic,2013,weighted_mean,16.61
+CAF,Central African Republic,2015,simple_mean,15.99
+CAF,Central African Republic,2015,weighted_mean,16.44
+CAF,Central African Republic,2016,simple_mean,15.99
+CAF,Central African Republic,2016,weighted_mean,16.44
+CAF,Central African Republic,2017,simple_mean,15.99
+CAF,Central African Republic,2017,weighted_mean,16.44
+CAF,Central African Republic,2022,simple_mean,19.34
+CAF,Central African Republic,2022,weighted_mean,14.48
+CAN,Canada,2010,simple_mean,3.43
+CAN,Canada,2010,weighted_mean,1.46
+CAN,Canada,2011,simple_mean,3.37
+CAN,Canada,2011,weighted_mean,1.38
+CAN,Canada,2012,simple_mean,3.23
+CAN,Canada,2012,weighted_mean,1.4
+CAN,Canada,2013,simple_mean,3.07
+CAN,Canada,2013,weighted_mean,1.45
+CAN,Canada,2014,simple_mean,3.06
+CAN,Canada,2014,weighted_mean,1.43
+CAN,Canada,2015,simple_mean,3.14
+CAN,Canada,2015,weighted_mean,1.65
+CAN,Canada,2016,simple_mean,2.95
+CAN,Canada,2016,weighted_mean,1.56
+CAN,Canada,2017,simple_mean,1.99
+CAN,Canada,2017,weighted_mean,1.52
+CAN,Canada,2018,simple_mean,1.99
+CAN,Canada,2018,weighted_mean,1.47
+CAN,Canada,2019,simple_mean,2.1
+CAN,Canada,2019,weighted_mean,1.51
+CAN,Canada,2020,simple_mean,1.87
+CAN,Canada,2020,weighted_mean,1.49
+CAN,Canada,2021,simple_mean,2.06
+CAN,Canada,2021,weighted_mean,2.35
+CAN,Canada,2022,simple_mean,1.83
+CAN,Canada,2022,weighted_mean,1.37
+CHE,Switzerland,2010,simple_mean,3.07
+CHE,Switzerland,2010,weighted_mean,1.49
+CHE,Switzerland,2011,simple_mean,3.8
+CHE,Switzerland,2011,weighted_mean,1.91
+CHE,Switzerland,2012,simple_mean,4.53
+CHE,Switzerland,2012,weighted_mean,1.36
+CHE,Switzerland,2013,simple_mean,3.68
+CHE,Switzerland,2013,weighted_mean,1.97
+CHE,Switzerland,2014,simple_mean,3.71
+CHE,Switzerland,2014,weighted_mean,1.87
+CHE,Switzerland,2015,simple_mean,3.67
+CHE,Switzerland,2015,weighted_mean,1.3
+CHE,Switzerland,2016,simple_mean,3.93
+CHE,Switzerland,2016,weighted_mean,1.31
+CHE,Switzerland,2017,simple_mean,4.8
+CHE,Switzerland,2017,weighted_mean,1.68
+CHE,Switzerland,2018,simple_mean,4.67
+CHE,Switzerland,2018,weighted_mean,1.7
+CHE,Switzerland,2019,simple_mean,5.41
+CHE,Switzerland,2019,weighted_mean,6.12
+CHE,Switzerland,2020,simple_mean,3.96
+CHE,Switzerland,2020,weighted_mean,1.36
+CHE,Switzerland,2021,simple_mean,4.13
+CHE,Switzerland,2021,weighted_mean,1.4
+CHE,Switzerland,2022,simple_mean,3.16
+CHE,Switzerland,2022,weighted_mean,1.3
+CHL,Chile,2010,simple_mean,2.75
+CHL,Chile,2010,weighted_mean,2.08
+CHL,Chile,2011,simple_mean,2.71
+CHL,Chile,2011,weighted_mean,1.98
+CHL,Chile,2012,simple_mean,2.71
+CHL,Chile,2012,weighted_mean,1.78
+CHL,Chile,2013,simple_mean,5.99
+CHL,Chile,2013,weighted_mean,5.89
+CHL,Chile,2015,simple_mean,1.17
+CHL,Chile,2015,weighted_mean,0.64
+CHL,Chile,2016,simple_mean,5.99
+CHL,Chile,2016,weighted_mean,5.89
+CHL,Chile,2017,simple_mean,1.04
+CHL,Chile,2017,weighted_mean,0.49
+CHL,Chile,2018,simple_mean,1.05
+CHL,Chile,2018,weighted_mean,0.49
+CHL,Chile,2019,simple_mean,1.04
+CHL,Chile,2019,weighted_mean,0.43
+CHL,Chile,2020,simple_mean,1.03
+CHL,Chile,2020,weighted_mean,0.43
+CHL,Chile,2021,simple_mean,1.07
+CHL,Chile,2021,weighted_mean,0.43
+CHL,Chile,2022,simple_mean,1.03
+CHL,Chile,2022,weighted_mean,0.46
+CHN,China,2010,simple_mean,8.09
+CHN,China,2010,weighted_mean,4.65
+CHN,China,2011,simple_mean,8.13
+CHN,China,2011,weighted_mean,5.99
+CHN,China,2014,simple_mean,7.74
+CHN,China,2014,weighted_mean,4.74
+CHN,China,2015,simple_mean,7.82
+CHN,China,2015,weighted_mean,4.52
+CHN,China,2016,simple_mean,7.88
+CHN,China,2016,weighted_mean,3.54
+CHN,China,2017,simple_mean,8.46
+CHN,China,2017,weighted_mean,3.83
+CHN,China,2018,simple_mean,7.56
+CHN,China,2018,weighted_mean,3.39
+CHN,China,2019,simple_mean,5.39
+CHN,China,2019,weighted_mean,2.53
+CHN,China,2020,simple_mean,5.32
+CHN,China,2020,weighted_mean,2.47
+CHN,China,2021,simple_mean,5.31
+CHN,China,2021,weighted_mean,2.31
+CHN,China,2022,simple_mean,5.36
+CHN,China,2022,weighted_mean,2.18
+CIV,Cote d'Ivoire,2010,simple_mean,13.02
+CIV,Cote d'Ivoire,2010,weighted_mean,7.14
+CIV,Cote d'Ivoire,2011,simple_mean,12.94
+CIV,Cote d'Ivoire,2011,weighted_mean,6.95
+CIV,Cote d'Ivoire,2012,simple_mean,12.88
+CIV,Cote d'Ivoire,2012,weighted_mean,6.59
+CIV,Cote d'Ivoire,2013,simple_mean,12.88
+CIV,Cote d'Ivoire,2013,weighted_mean,6.59
+CIV,Cote d'Ivoire,2014,simple_mean,12.91
+CIV,Cote d'Ivoire,2014,weighted_mean,6.33
+CIV,Cote d'Ivoire,2015,simple_mean,12.55
+CIV,Cote d'Ivoire,2015,weighted_mean,8.0
+CIV,Cote d'Ivoire,2016,simple_mean,12.19
+CIV,Cote d'Ivoire,2016,weighted_mean,8.16
+CIV,Cote d'Ivoire,2017,simple_mean,12.84
+CIV,Cote d'Ivoire,2017,weighted_mean,10.28
+CIV,Cote d'Ivoire,2018,simple_mean,12.51
+CIV,Cote d'Ivoire,2018,weighted_mean,10.17
+CIV,Cote d'Ivoire,2019,simple_mean,12.13
+CIV,Cote d'Ivoire,2019,weighted_mean,7.69
+CIV,Cote d'Ivoire,2020,simple_mean,12.13
+CIV,Cote d'Ivoire,2020,weighted_mean,7.63
+CIV,Cote d'Ivoire,2021,simple_mean,12.13
+CIV,Cote d'Ivoire,2021,weighted_mean,7.63
+CIV,Cote d'Ivoire,2022,simple_mean,12.72
+CIV,Cote d'Ivoire,2022,weighted_mean,7.25
+CMR,Cameroon,2010,simple_mean,18.72
+CMR,Cameroon,2010,weighted_mean,13.0
+CMR,Cameroon,2011,simple_mean,18.87
+CMR,Cameroon,2011,weighted_mean,12.65
+CMR,Cameroon,2012,simple_mean,18.88
+CMR,Cameroon,2012,weighted_mean,11.7
+CMR,Cameroon,2013,simple_mean,18.75
+CMR,Cameroon,2013,weighted_mean,12.99
+CMR,Cameroon,2014,simple_mean,18.91
+CMR,Cameroon,2014,weighted_mean,12.7
+CMR,Cameroon,2019,simple_mean,18.56
+CMR,Cameroon,2019,weighted_mean,15.46
+CMR,Cameroon,2022,simple_mean,18.85
+CMR,Cameroon,2022,weighted_mean,18.08
+COD,"Congo, Dem. Rep.",2010,simple_mean,11.87
+COD,"Congo, Dem. Rep.",2010,weighted_mean,11.03
+COD,"Congo, Dem. Rep.",2014,simple_mean,11.65
+COD,"Congo, Dem. Rep.",2014,weighted_mean,10.19
+COD,"Congo, Dem. Rep.",2019,simple_mean,12.02
+COD,"Congo, Dem. Rep.",2019,weighted_mean,10.83
+COD,"Congo, Dem. Rep.",2020,simple_mean,11.57
+COD,"Congo, Dem. Rep.",2020,weighted_mean,8.4
+COG,"Congo, Rep.",2010,simple_mean,18.2
+COG,"Congo, Rep.",2010,weighted_mean,15.4
+COG,"Congo, Rep.",2011,simple_mean,18.2
+COG,"Congo, Rep.",2011,weighted_mean,15.4
+COG,"Congo, Rep.",2013,simple_mean,18.51
+COG,"Congo, Rep.",2013,weighted_mean,15.85
+COG,"Congo, Rep.",2014,simple_mean,18.44
+COG,"Congo, Rep.",2014,weighted_mean,15.78
+COG,"Congo, Rep.",2015,simple_mean,12.91
+COG,"Congo, Rep.",2015,weighted_mean,11.55
+COG,"Congo, Rep.",2022,simple_mean,19.2
+COG,"Congo, Rep.",2022,weighted_mean,18.18
+COL,Colombia,2010,simple_mean,11.25
+COL,Colombia,2010,weighted_mean,9.02
+COL,Colombia,2011,simple_mean,6.79
+COL,Colombia,2011,weighted_mean,5.51
+COL,Colombia,2012,simple_mean,5.52
+COL,Colombia,2012,weighted_mean,4.43
+COL,Colombia,2013,simple_mean,5.66
+COL,Colombia,2013,weighted_mean,4.51
+COL,Colombia,2014,simple_mean,5.15
+COL,Colombia,2014,weighted_mean,4.21
+COL,Colombia,2015,simple_mean,5.0
+COL,Colombia,2015,weighted_mean,6.54
+COL,Colombia,2016,simple_mean,5.04
+COL,Colombia,2016,weighted_mean,6.98
+COL,Colombia,2017,simple_mean,4.39
+COL,Colombia,2017,weighted_mean,4.4
+COL,Colombia,2018,simple_mean,3.2
+COL,Colombia,2018,weighted_mean,3.28
+COL,Colombia,2019,simple_mean,2.85
+COL,Colombia,2019,weighted_mean,2.92
+COL,Colombia,2020,simple_mean,2.52
+COL,Colombia,2020,weighted_mean,2.4
+COL,Colombia,2021,simple_mean,3.19
+COL,Colombia,2021,weighted_mean,2.58
+COL,Colombia,2022,simple_mean,3.55
+COL,Colombia,2022,weighted_mean,2.83
+COM,Comoros,2010,simple_mean,9.07
+COM,Comoros,2010,weighted_mean,6.06
+COM,Comoros,2011,simple_mean,9.07
+COM,Comoros,2011,weighted_mean,6.06
+COM,Comoros,2012,simple_mean,7.34
+COM,Comoros,2012,weighted_mean,6.19
+COM,Comoros,2013,simple_mean,11.85
+COM,Comoros,2013,weighted_mean,6.48
+COM,Comoros,2014,simple_mean,9.9
+COM,Comoros,2014,weighted_mean,7.41
+COM,Comoros,2015,simple_mean,12.0
+COM,Comoros,2015,weighted_mean,5.04
+COM,Comoros,2017,simple_mean,10.8
+COM,Comoros,2017,weighted_mean,10.43
+COM,Comoros,2018,simple_mean,12.0
+COM,Comoros,2018,weighted_mean,7.04
+COM,Comoros,2019,simple_mean,12.47
+COM,Comoros,2019,weighted_mean,4.24
+COM,Comoros,2020,simple_mean,12.17
+COM,Comoros,2020,weighted_mean,4.58
+COM,Comoros,2021,simple_mean,12.49
+COM,Comoros,2021,weighted_mean,4.34
+CPV,Cabo Verde,2010,simple_mean,14.87
+CPV,Cabo Verde,2010,weighted_mean,11.05
+CPV,Cabo Verde,2011,simple_mean,15.02
+CPV,Cabo Verde,2011,weighted_mean,10.3
+CPV,Cabo Verde,2012,simple_mean,14.78
+CPV,Cabo Verde,2012,weighted_mean,10.6
+CPV,Cabo Verde,2013,simple_mean,15.13
+CPV,Cabo Verde,2013,weighted_mean,10.89
+CPV,Cabo Verde,2015,simple_mean,14.82
+CPV,Cabo Verde,2015,weighted_mean,10.89
+CPV,Cabo Verde,2019,simple_mean,14.51
+CPV,Cabo Verde,2019,weighted_mean,11.55
+CPV,Cabo Verde,2020,simple_mean,13.71
+CPV,Cabo Verde,2020,weighted_mean,12.18
+CPV,Cabo Verde,2021,simple_mean,13.59
+CPV,Cabo Verde,2021,weighted_mean,9.96
+CPV,Cabo Verde,2022,simple_mean,14.31
+CPV,Cabo Verde,2022,weighted_mean,12.56
+CRI,Costa Rica,2010,simple_mean,4.53
+CRI,Costa Rica,2010,weighted_mean,2.07
+CRI,Costa Rica,2011,simple_mean,4.54
+CRI,Costa Rica,2011,weighted_mean,2.13
+CRI,Costa Rica,2012,simple_mean,4.4
+CRI,Costa Rica,2012,weighted_mean,1.76
+CRI,Costa Rica,2013,simple_mean,4.34
+CRI,Costa Rica,2013,weighted_mean,1.8
+CRI,Costa Rica,2014,simple_mean,4.19
+CRI,Costa Rica,2014,weighted_mean,1.73
+CRI,Costa Rica,2016,simple_mean,3.81
+CRI,Costa Rica,2016,weighted_mean,1.78
+CRI,Costa Rica,2018,simple_mean,3.47
+CRI,Costa Rica,2018,weighted_mean,1.8
+CRI,Costa Rica,2019,simple_mean,3.22
+CRI,Costa Rica,2019,weighted_mean,1.62
+CRI,Costa Rica,2020,simple_mean,3.05
+CRI,Costa Rica,2020,weighted_mean,1.51
+CRI,Costa Rica,2021,simple_mean,2.77
+CRI,Costa Rica,2021,weighted_mean,1.43
+CRI,Costa Rica,2022,simple_mean,2.63
+CRI,Costa Rica,2022,weighted_mean,1.3
+CUB,Cuba,2010,simple_mean,10.58
+CUB,Cuba,2010,weighted_mean,8.88
+CUB,Cuba,2011,simple_mean,10.63
+CUB,Cuba,2011,weighted_mean,8.07
+CUB,Cuba,2012,simple_mean,10.65
+CUB,Cuba,2012,weighted_mean,8.18
+CUB,Cuba,2013,simple_mean,10.27
+CUB,Cuba,2013,weighted_mean,7.74
+CUB,Cuba,2015,simple_mean,9.85
+CUB,Cuba,2015,weighted_mean,7.66
+CUB,Cuba,2016,simple_mean,10.17
+CUB,Cuba,2016,weighted_mean,8.02
+CUB,Cuba,2017,simple_mean,9.95
+CUB,Cuba,2017,weighted_mean,7.15
+CUB,Cuba,2019,simple_mean,10.52
+CUB,Cuba,2019,weighted_mean,8.54
+CUB,Cuba,2020,simple_mean,10.6
+CUB,Cuba,2020,weighted_mean,8.83
+CUB,Cuba,2021,simple_mean,10.44
+CUB,Cuba,2021,weighted_mean,8.91
+CUB,Cuba,2022,simple_mean,10.6
+CUB,Cuba,2022,weighted_mean,9.16
+CYM,Cayman Islands,2016,simple_mean,23.03
+CYM,Cayman Islands,2016,weighted_mean,16.72
+CYM,Cayman Islands,2021,simple_mean,22.79
+CYM,Cayman Islands,2021,weighted_mean,20.39
+CYP,Cyprus,2010,simple_mean,2.78
+CYP,Cyprus,2010,weighted_mean,2.13
+CYP,Cyprus,2011,simple_mean,2.3
+CYP,Cyprus,2011,weighted_mean,1.59
+CYP,Cyprus,2012,simple_mean,2.28
+CYP,Cyprus,2012,weighted_mean,1.46
+CYP,Cyprus,2013,simple_mean,2.21
+CYP,Cyprus,2013,weighted_mean,1.49
+CYP,Cyprus,2014,simple_mean,2.76
+CYP,Cyprus,2014,weighted_mean,2.03
+CYP,Cyprus,2015,simple_mean,2.73
+CYP,Cyprus,2015,weighted_mean,2.02
+CYP,Cyprus,2016,simple_mean,2.48
+CYP,Cyprus,2016,weighted_mean,2.09
+CYP,Cyprus,2017,simple_mean,2.48
+CYP,Cyprus,2017,weighted_mean,1.96
+CYP,Cyprus,2018,simple_mean,2.46
+CYP,Cyprus,2018,weighted_mean,1.83
+CYP,Cyprus,2019,simple_mean,2.55
+CYP,Cyprus,2019,weighted_mean,1.84
+CYP,Cyprus,2020,simple_mean,1.71
+CYP,Cyprus,2020,weighted_mean,1.48
+CYP,Cyprus,2021,simple_mean,2.24
+CYP,Cyprus,2021,weighted_mean,1.39
+CYP,Cyprus,2022,simple_mean,1.95
+CYP,Cyprus,2022,weighted_mean,1.33
+CZE,Czechia,2010,simple_mean,2.78
+CZE,Czechia,2010,weighted_mean,2.13
+CZE,Czechia,2011,simple_mean,2.3
+CZE,Czechia,2011,weighted_mean,1.59
+CZE,Czechia,2012,simple_mean,2.28
+CZE,Czechia,2012,weighted_mean,1.46
+CZE,Czechia,2013,simple_mean,2.21
+CZE,Czechia,2013,weighted_mean,1.49
+CZE,Czechia,2014,simple_mean,2.76
+CZE,Czechia,2014,weighted_mean,2.03
+CZE,Czechia,2015,simple_mean,2.73
+CZE,Czechia,2015,weighted_mean,2.02
+CZE,Czechia,2016,simple_mean,2.48
+CZE,Czechia,2016,weighted_mean,2.09
+CZE,Czechia,2017,simple_mean,2.48
+CZE,Czechia,2017,weighted_mean,1.96
+CZE,Czechia,2018,simple_mean,2.46
+CZE,Czechia,2018,weighted_mean,1.83
+CZE,Czechia,2019,simple_mean,2.55
+CZE,Czechia,2019,weighted_mean,1.84
+CZE,Czechia,2020,simple_mean,1.71
+CZE,Czechia,2020,weighted_mean,1.48
+CZE,Czechia,2021,simple_mean,2.24
+CZE,Czechia,2021,weighted_mean,1.39
+CZE,Czechia,2022,simple_mean,1.95
+CZE,Czechia,2022,weighted_mean,1.33
+DEU,Germany,2010,simple_mean,2.78
+DEU,Germany,2010,weighted_mean,2.13
+DEU,Germany,2011,simple_mean,2.3
+DEU,Germany,2011,weighted_mean,1.59
+DEU,Germany,2012,simple_mean,2.28
+DEU,Germany,2012,weighted_mean,1.46
+DEU,Germany,2013,simple_mean,2.21
+DEU,Germany,2013,weighted_mean,1.49
+DEU,Germany,2014,simple_mean,2.76
+DEU,Germany,2014,weighted_mean,2.03
+DEU,Germany,2015,simple_mean,2.73
+DEU,Germany,2015,weighted_mean,2.02
+DEU,Germany,2016,simple_mean,2.48
+DEU,Germany,2016,weighted_mean,2.09
+DEU,Germany,2017,simple_mean,2.48
+DEU,Germany,2017,weighted_mean,1.96
+DEU,Germany,2018,simple_mean,2.46
+DEU,Germany,2018,weighted_mean,1.83
+DEU,Germany,2019,simple_mean,2.55
+DEU,Germany,2019,weighted_mean,1.84
+DEU,Germany,2020,simple_mean,1.71
+DEU,Germany,2020,weighted_mean,1.48
+DEU,Germany,2021,simple_mean,2.24
+DEU,Germany,2021,weighted_mean,1.39
+DEU,Germany,2022,simple_mean,1.95
+DEU,Germany,2022,weighted_mean,1.33
+DJI,Djibouti,2011,simple_mean,19.27
+DJI,Djibouti,2011,weighted_mean,17.7
+DJI,Djibouti,2012,simple_mean,19.27
+DJI,Djibouti,2012,weighted_mean,17.7
+DJI,Djibouti,2014,simple_mean,18.92
+DJI,Djibouti,2014,weighted_mean,17.56
+DMA,Dominica,2010,simple_mean,13.25
+DMA,Dominica,2010,weighted_mean,11.11
+DMA,Dominica,2011,simple_mean,10.22
+DMA,Dominica,2011,weighted_mean,8.18
+DMA,Dominica,2012,simple_mean,10.76
+DMA,Dominica,2012,weighted_mean,8.15
+DMA,Dominica,2013,simple_mean,11.2
+DMA,Dominica,2013,weighted_mean,8.7
+DMA,Dominica,2015,simple_mean,13.87
+DMA,Dominica,2015,weighted_mean,13.72
+DMA,Dominica,2016,simple_mean,10.76
+DMA,Dominica,2016,weighted_mean,8.41
+DMA,Dominica,2017,simple_mean,10.43
+DMA,Dominica,2017,weighted_mean,8.3
+DMA,Dominica,2020,simple_mean,10.36
+DMA,Dominica,2020,weighted_mean,7.84
+DNK,Denmark,2010,simple_mean,2.78
+DNK,Denmark,2010,weighted_mean,2.13
+DNK,Denmark,2011,simple_mean,2.3
+DNK,Denmark,2011,weighted_mean,1.59
+DNK,Denmark,2012,simple_mean,2.28
+DNK,Denmark,2012,weighted_mean,1.46
+DNK,Denmark,2013,simple_mean,2.21
+DNK,Denmark,2013,weighted_mean,1.49
+DNK,Denmark,2014,simple_mean,2.76
+DNK,Denmark,2014,weighted_mean,2.03
+DNK,Denmark,2015,simple_mean,2.73
+DNK,Denmark,2015,weighted_mean,2.02
+DNK,Denmark,2016,simple_mean,2.48
+DNK,Denmark,2016,weighted_mean,2.09
+DNK,Denmark,2017,simple_mean,2.48
+DNK,Denmark,2017,weighted_mean,1.96
+DNK,Denmark,2018,simple_mean,2.46
+DNK,Denmark,2018,weighted_mean,1.83
+DNK,Denmark,2019,simple_mean,2.55
+DNK,Denmark,2019,weighted_mean,1.84
+DNK,Denmark,2020,simple_mean,1.71
+DNK,Denmark,2020,weighted_mean,1.48
+DNK,Denmark,2021,simple_mean,2.24
+DNK,Denmark,2021,weighted_mean,1.39
+DNK,Denmark,2022,simple_mean,1.95
+DNK,Denmark,2022,weighted_mean,1.33
+DOM,Dominican Republic,2010,simple_mean,7.9
+DOM,Dominican Republic,2010,weighted_mean,4.33
+DOM,Dominican Republic,2011,simple_mean,9.09
+DOM,Dominican Republic,2011,weighted_mean,6.29
+DOM,Dominican Republic,2012,simple_mean,9.28
+DOM,Dominican Republic,2012,weighted_mean,6.2
+DOM,Dominican Republic,2013,simple_mean,9.15
+DOM,Dominican Republic,2013,weighted_mean,6.37
+DOM,Dominican Republic,2015,simple_mean,7.93
+DOM,Dominican Republic,2015,weighted_mean,6.04
+DOM,Dominican Republic,2016,simple_mean,7.49
+DOM,Dominican Republic,2016,weighted_mean,4.6
+DOM,Dominican Republic,2017,simple_mean,6.32
+DOM,Dominican Republic,2017,weighted_mean,4.2
+DOM,Dominican Republic,2018,simple_mean,6.33
+DOM,Dominican Republic,2018,weighted_mean,4.2
+DOM,Dominican Republic,2020,simple_mean,6.06
+DOM,Dominican Republic,2020,weighted_mean,3.9
+DOM,Dominican Republic,2021,simple_mean,5.53
+DOM,Dominican Republic,2021,weighted_mean,3.8
+DOM,Dominican Republic,2022,simple_mean,4.48
+DOM,Dominican Republic,2022,weighted_mean,3.97
+DZA,Algeria,2014,simple_mean,12.24
+DZA,Algeria,2014,weighted_mean,8.35
+DZA,Algeria,2015,simple_mean,12.26
+DZA,Algeria,2015,weighted_mean,8.27
+DZA,Algeria,2016,simple_mean,12.24
+DZA,Algeria,2016,weighted_mean,8.85
+DZA,Algeria,2017,simple_mean,12.32
+DZA,Algeria,2017,weighted_mean,9.38
+DZA,Algeria,2018,simple_mean,12.47
+DZA,Algeria,2018,weighted_mean,9.98
+DZA,Algeria,2019,simple_mean,12.49
+DZA,Algeria,2019,weighted_mean,9.99
+DZA,Algeria,2020,simple_mean,12.52
+DZA,Algeria,2020,weighted_mean,10.16
+DZA,Algeria,2021,simple_mean,12.83
+DZA,Algeria,2021,weighted_mean,10.29
+DZA,Algeria,2022,simple_mean,11.2
+DZA,Algeria,2022,weighted_mean,9.25
+ECU,Ecuador,2010,simple_mean,9.15
+ECU,Ecuador,2010,weighted_mean,6.11
+ECU,Ecuador,2011,simple_mean,7.44
+ECU,Ecuador,2011,weighted_mean,4.2
+ECU,Ecuador,2012,simple_mean,7.27
+ECU,Ecuador,2012,weighted_mean,4.34
+ECU,Ecuador,2014,simple_mean,6.95
+ECU,Ecuador,2014,weighted_mean,5.09
+ECU,Ecuador,2015,simple_mean,10.5
+ECU,Ecuador,2015,weighted_mean,6.38
+ECU,Ecuador,2016,simple_mean,10.97
+ECU,Ecuador,2016,weighted_mean,6.81
+ECU,Ecuador,2017,simple_mean,9.42
+ECU,Ecuador,2017,weighted_mean,7.03
+ECU,Ecuador,2018,simple_mean,9.48
+ECU,Ecuador,2018,weighted_mean,7.35
+ECU,Ecuador,2019,simple_mean,9.8
+ECU,Ecuador,2019,weighted_mean,8.11
+ECU,Ecuador,2020,simple_mean,8.88
+ECU,Ecuador,2020,weighted_mean,6.21
+ECU,Ecuador,2021,simple_mean,7.7
+ECU,Ecuador,2021,weighted_mean,4.63
+ECU,Ecuador,2022,simple_mean,7.82
+ECU,Ecuador,2022,weighted_mean,5.19
+EGY,"Egypt, Arab Rep.",2010,simple_mean,10.99
+EGY,"Egypt, Arab Rep.",2010,weighted_mean,9.71
+EGY,"Egypt, Arab Rep.",2011,simple_mean,10.33
+EGY,"Egypt, Arab Rep.",2011,weighted_mean,7.71
+EGY,"Egypt, Arab Rep.",2012,simple_mean,9.8
+EGY,"Egypt, Arab Rep.",2012,weighted_mean,7.47
+EGY,"Egypt, Arab Rep.",2013,simple_mean,9.27
+EGY,"Egypt, Arab Rep.",2013,weighted_mean,8.55
+EGY,"Egypt, Arab Rep.",2014,simple_mean,7.85
+EGY,"Egypt, Arab Rep.",2014,weighted_mean,7.43
+EGY,"Egypt, Arab Rep.",2015,simple_mean,7.52
+EGY,"Egypt, Arab Rep.",2015,weighted_mean,7.08
+EGY,"Egypt, Arab Rep.",2016,simple_mean,8.08
+EGY,"Egypt, Arab Rep.",2016,weighted_mean,6.63
+EGY,"Egypt, Arab Rep.",2017,simple_mean,10.14
+EGY,"Egypt, Arab Rep.",2017,weighted_mean,7.41
+EGY,"Egypt, Arab Rep.",2018,simple_mean,9.57
+EGY,"Egypt, Arab Rep.",2018,weighted_mean,8.19
+EGY,"Egypt, Arab Rep.",2019,simple_mean,14.43
+EGY,"Egypt, Arab Rep.",2019,weighted_mean,10.43
+ESP,Spain,2010,simple_mean,2.78
+ESP,Spain,2010,weighted_mean,2.13
+ESP,Spain,2011,simple_mean,2.3
+ESP,Spain,2011,weighted_mean,1.59
+ESP,Spain,2012,simple_mean,2.28
+ESP,Spain,2012,weighted_mean,1.46
+ESP,Spain,2013,simple_mean,2.21
+ESP,Spain,2013,weighted_mean,1.49
+ESP,Spain,2014,simple_mean,2.76
+ESP,Spain,2014,weighted_mean,2.03
+ESP,Spain,2015,simple_mean,2.73
+ESP,Spain,2015,weighted_mean,2.02
+ESP,Spain,2016,simple_mean,2.48
+ESP,Spain,2016,weighted_mean,2.09
+ESP,Spain,2017,simple_mean,2.48
+ESP,Spain,2017,weighted_mean,1.96
+ESP,Spain,2018,simple_mean,2.46
+ESP,Spain,2018,weighted_mean,1.83
+ESP,Spain,2019,simple_mean,2.55
+ESP,Spain,2019,weighted_mean,1.84
+ESP,Spain,2020,simple_mean,1.71
+ESP,Spain,2020,weighted_mean,1.48
+ESP,Spain,2021,simple_mean,2.24
+ESP,Spain,2021,weighted_mean,1.39
+ESP,Spain,2022,simple_mean,1.95
+ESP,Spain,2022,weighted_mean,1.33
+EST,Estonia,2010,simple_mean,2.78
+EST,Estonia,2010,weighted_mean,2.13
+EST,Estonia,2011,simple_mean,2.3
+EST,Estonia,2011,weighted_mean,1.59
+EST,Estonia,2012,simple_mean,2.28
+EST,Estonia,2012,weighted_mean,1.46
+EST,Estonia,2013,simple_mean,2.21
+EST,Estonia,2013,weighted_mean,1.49
+EST,Estonia,2014,simple_mean,2.76
+EST,Estonia,2014,weighted_mean,2.03
+EST,Estonia,2015,simple_mean,2.73
+EST,Estonia,2015,weighted_mean,2.02
+EST,Estonia,2016,simple_mean,2.48
+EST,Estonia,2016,weighted_mean,2.09
+EST,Estonia,2017,simple_mean,2.48
+EST,Estonia,2017,weighted_mean,1.96
+EST,Estonia,2018,simple_mean,2.46
+EST,Estonia,2018,weighted_mean,1.83
+EST,Estonia,2019,simple_mean,2.55
+EST,Estonia,2019,weighted_mean,1.84
+EST,Estonia,2020,simple_mean,1.71
+EST,Estonia,2020,weighted_mean,1.48
+EST,Estonia,2021,simple_mean,2.24
+EST,Estonia,2021,weighted_mean,1.39
+EST,Estonia,2022,simple_mean,1.95
+EST,Estonia,2022,weighted_mean,1.33
+ETH,Ethiopia,2010,simple_mean,18.19
+ETH,Ethiopia,2010,weighted_mean,10.24
+ETH,Ethiopia,2011,simple_mean,18.22
+ETH,Ethiopia,2011,weighted_mean,10.48
+ETH,Ethiopia,2012,simple_mean,18.15
+ETH,Ethiopia,2012,weighted_mean,9.96
+ETH,Ethiopia,2015,simple_mean,17.87
+ETH,Ethiopia,2015,weighted_mean,12.14
+ETH,Ethiopia,2018,simple_mean,17.83
+ETH,Ethiopia,2018,weighted_mean,12.13
+ETH,Ethiopia,2021,simple_mean,18.49
+ETH,Ethiopia,2021,weighted_mean,12.66
+FIN,Finland,2010,simple_mean,2.78
+FIN,Finland,2010,weighted_mean,2.13
+FIN,Finland,2011,simple_mean,2.3
+FIN,Finland,2011,weighted_mean,1.59
+FIN,Finland,2012,simple_mean,2.28
+FIN,Finland,2012,weighted_mean,1.46
+FIN,Finland,2013,simple_mean,2.21
+FIN,Finland,2013,weighted_mean,1.49
+FIN,Finland,2014,simple_mean,2.76
+FIN,Finland,2014,weighted_mean,2.03
+FIN,Finland,2015,simple_mean,2.73
+FIN,Finland,2015,weighted_mean,2.02
+FIN,Finland,2016,simple_mean,2.48
+FIN,Finland,2016,weighted_mean,2.09
+FIN,Finland,2017,simple_mean,2.48
+FIN,Finland,2017,weighted_mean,1.96
+FIN,Finland,2018,simple_mean,2.46
+FIN,Finland,2018,weighted_mean,1.83
+FIN,Finland,2019,simple_mean,2.55
+FIN,Finland,2019,weighted_mean,1.84
+FIN,Finland,2020,simple_mean,1.71
+FIN,Finland,2020,weighted_mean,1.48
+FIN,Finland,2021,simple_mean,2.24
+FIN,Finland,2021,weighted_mean,1.39
+FIN,Finland,2022,simple_mean,1.95
+FIN,Finland,2022,weighted_mean,1.33
+FJI,Fiji,2010,simple_mean,13.97
+FJI,Fiji,2010,weighted_mean,11.28
+FJI,Fiji,2011,simple_mean,17.76
+FJI,Fiji,2011,weighted_mean,19.88
+FJI,Fiji,2012,simple_mean,14.16
+FJI,Fiji,2012,weighted_mean,11.75
+FJI,Fiji,2013,simple_mean,14.36
+FJI,Fiji,2013,weighted_mean,12.02
+FJI,Fiji,2015,simple_mean,11.96
+FJI,Fiji,2015,weighted_mean,11.12
+FJI,Fiji,2017,simple_mean,14.19
+FJI,Fiji,2017,weighted_mean,16.05
+FJI,Fiji,2018,simple_mean,15.57
+FJI,Fiji,2018,weighted_mean,16.34
+FJI,Fiji,2019,simple_mean,20.84
+FJI,Fiji,2019,weighted_mean,23.97
+FJI,Fiji,2020,simple_mean,14.97
+FJI,Fiji,2020,weighted_mean,16.62
+FJI,Fiji,2021,simple_mean,7.84
+FJI,Fiji,2021,weighted_mean,8.35
+FRA,France,2010,simple_mean,2.78
+FRA,France,2010,weighted_mean,2.13
+FRA,France,2011,simple_mean,2.3
+FRA,France,2011,weighted_mean,1.59
+FRA,France,2012,simple_mean,2.28
+FRA,France,2012,weighted_mean,1.46
+FRA,France,2013,simple_mean,2.21
+FRA,France,2013,weighted_mean,1.49
+FRA,France,2014,simple_mean,2.76
+FRA,France,2014,weighted_mean,2.03
+FRA,France,2015,simple_mean,2.73
+FRA,France,2015,weighted_mean,2.02
+FRA,France,2016,simple_mean,2.48
+FRA,France,2016,weighted_mean,2.09
+FRA,France,2017,simple_mean,2.48
+FRA,France,2017,weighted_mean,1.96
+FRA,France,2018,simple_mean,2.46
+FRA,France,2018,weighted_mean,1.83
+FRA,France,2019,simple_mean,2.55
+FRA,France,2019,weighted_mean,1.84
+FRA,France,2020,simple_mean,1.71
+FRA,France,2020,weighted_mean,1.48
+FRA,France,2021,simple_mean,2.24
+FRA,France,2021,weighted_mean,1.39
+FRA,France,2022,simple_mean,1.95
+FRA,France,2022,weighted_mean,1.33
+GAB,Gabon,2010,simple_mean,18.51
+GAB,Gabon,2010,weighted_mean,14.99
+GAB,Gabon,2011,simple_mean,18.57
+GAB,Gabon,2011,weighted_mean,15.11
+GAB,Gabon,2012,simple_mean,18.58
+GAB,Gabon,2012,weighted_mean,15.17
+GAB,Gabon,2013,simple_mean,18.6
+GAB,Gabon,2013,weighted_mean,14.36
+GAB,Gabon,2015,simple_mean,17.8
+GAB,Gabon,2015,weighted_mean,14.54
+GAB,Gabon,2016,simple_mean,18.89
+GAB,Gabon,2016,weighted_mean,16.93
+GAB,Gabon,2019,simple_mean,18.65
+GAB,Gabon,2019,weighted_mean,14.5
+GAB,Gabon,2022,simple_mean,18.83
+GAB,Gabon,2022,weighted_mean,16.57
+GBR,United Kingdom,2010,simple_mean,2.78
+GBR,United Kingdom,2010,weighted_mean,2.13
+GBR,United Kingdom,2011,simple_mean,2.3
+GBR,United Kingdom,2011,weighted_mean,1.59
+GBR,United Kingdom,2012,simple_mean,2.28
+GBR,United Kingdom,2012,weighted_mean,1.46
+GBR,United Kingdom,2013,simple_mean,2.21
+GBR,United Kingdom,2013,weighted_mean,1.49
+GBR,United Kingdom,2014,simple_mean,2.76
+GBR,United Kingdom,2014,weighted_mean,2.03
+GBR,United Kingdom,2015,simple_mean,2.73
+GBR,United Kingdom,2015,weighted_mean,2.02
+GBR,United Kingdom,2016,simple_mean,2.48
+GBR,United Kingdom,2016,weighted_mean,2.09
+GBR,United Kingdom,2017,simple_mean,2.48
+GBR,United Kingdom,2017,weighted_mean,1.96
+GBR,United Kingdom,2018,simple_mean,2.46
+GBR,United Kingdom,2018,weighted_mean,1.83
+GBR,United Kingdom,2019,simple_mean,2.55
+GBR,United Kingdom,2019,weighted_mean,1.84
+GBR,United Kingdom,2020,simple_mean,1.88
+GBR,United Kingdom,2020,weighted_mean,1.28
+GBR,United Kingdom,2021,simple_mean,1.0
+GBR,United Kingdom,2021,weighted_mean,0.72
+GBR,United Kingdom,2022,simple_mean,1.13
+GBR,United Kingdom,2022,weighted_mean,1.0
+GEO,Georgia,2010,simple_mean,0.5
+GEO,Georgia,2010,weighted_mean,0.48
+GEO,Georgia,2011,simple_mean,1.2
+GEO,Georgia,2011,weighted_mean,0.81
+GEO,Georgia,2012,simple_mean,1.32
+GEO,Georgia,2012,weighted_mean,0.7
+GEO,Georgia,2013,simple_mean,1.22
+GEO,Georgia,2013,weighted_mean,0.66
+GEO,Georgia,2015,simple_mean,0.43
+GEO,Georgia,2015,weighted_mean,0.3
+GEO,Georgia,2016,simple_mean,1.23
+GEO,Georgia,2016,weighted_mean,0.67
+GEO,Georgia,2020,simple_mean,0.27
+GEO,Georgia,2020,weighted_mean,0.21
+GEO,Georgia,2021,simple_mean,0.43
+GEO,Georgia,2021,weighted_mean,0.34
+GEO,Georgia,2022,simple_mean,0.4
+GEO,Georgia,2022,weighted_mean,0.42
+GHA,Ghana,2010,simple_mean,12.88
+GHA,Ghana,2010,weighted_mean,10.06
+GHA,Ghana,2013,simple_mean,12.49
+GHA,Ghana,2013,weighted_mean,9.96
+GHA,Ghana,2016,simple_mean,12.3
+GHA,Ghana,2016,weighted_mean,10.79
+GHA,Ghana,2017,simple_mean,12.33
+GHA,Ghana,2017,weighted_mean,10.61
+GHA,Ghana,2018,simple_mean,12.39
+GHA,Ghana,2018,weighted_mean,10.34
+GHA,Ghana,2019,simple_mean,12.44
+GHA,Ghana,2019,weighted_mean,10.02
+GHA,Ghana,2020,simple_mean,12.84
+GHA,Ghana,2020,weighted_mean,10.51
+GHA,Ghana,2021,simple_mean,12.84
+GHA,Ghana,2021,weighted_mean,10.51
+GHA,Ghana,2022,simple_mean,12.96
+GHA,Ghana,2022,weighted_mean,12.51
+GIN,Guinea,2010,simple_mean,13.5
+GIN,Guinea,2010,weighted_mean,11.91
+GIN,Guinea,2012,simple_mean,13.52
+GIN,Guinea,2012,weighted_mean,11.91
+GIN,Guinea,2017,simple_mean,13.26
+GIN,Guinea,2017,weighted_mean,12.25
+GIN,Guinea,2018,simple_mean,13.08
+GIN,Guinea,2018,weighted_mean,11.29
+GIN,Guinea,2019,simple_mean,12.67
+GIN,Guinea,2019,weighted_mean,10.9
+GIN,Guinea,2020,simple_mean,13.15
+GIN,Guinea,2020,weighted_mean,12.23
+GIN,Guinea,2021,simple_mean,13.14
+GIN,Guinea,2021,weighted_mean,12.26
+GIN,Guinea,2022,simple_mean,12.9
+GIN,Guinea,2022,weighted_mean,12.6
+GMB,"Gambia, The",2010,simple_mean,15.54
+GMB,"Gambia, The",2010,weighted_mean,12.02
+GMB,"Gambia, The",2011,simple_mean,15.58
+GMB,"Gambia, The",2011,weighted_mean,12.5
+GMB,"Gambia, The",2012,simple_mean,15.58
+GMB,"Gambia, The",2012,weighted_mean,12.5
+GMB,"Gambia, The",2013,simple_mean,15.6
+GMB,"Gambia, The",2013,weighted_mean,12.66
+GMB,"Gambia, The",2018,simple_mean,14.25
+GMB,"Gambia, The",2018,weighted_mean,18.08
+GMB,"Gambia, The",2020,simple_mean,13.85
+GMB,"Gambia, The",2020,weighted_mean,17.82
+GMB,"Gambia, The",2021,simple_mean,14.02
+GMB,"Gambia, The",2021,weighted_mean,17.69
+GMB,"Gambia, The",2022,simple_mean,13.97
+GMB,"Gambia, The",2022,weighted_mean,16.44
+GNB,Guinea-Bissau,2010,simple_mean,13.23
+GNB,Guinea-Bissau,2010,weighted_mean,11.69
+GNB,Guinea-Bissau,2011,simple_mean,13.16
+GNB,Guinea-Bissau,2011,weighted_mean,11.21
+GNB,Guinea-Bissau,2012,simple_mean,13.36
+GNB,Guinea-Bissau,2012,weighted_mean,9.66
+GNB,Guinea-Bissau,2013,simple_mean,13.92
+GNB,Guinea-Bissau,2013,weighted_mean,12.79
+GNB,Guinea-Bissau,2014,simple_mean,13.39
+GNB,Guinea-Bissau,2014,weighted_mean,9.9
+GNB,Guinea-Bissau,2017,simple_mean,14.44
+GNB,Guinea-Bissau,2017,weighted_mean,15.5
+GNB,Guinea-Bissau,2018,simple_mean,14.3
+GNB,Guinea-Bissau,2018,weighted_mean,14.39
+GNB,Guinea-Bissau,2019,simple_mean,12.66
+GNB,Guinea-Bissau,2019,weighted_mean,11.28
+GNB,Guinea-Bissau,2020,simple_mean,13.2
+GNB,Guinea-Bissau,2020,weighted_mean,11.65
+GNB,Guinea-Bissau,2021,simple_mean,13.23
+GNB,Guinea-Bissau,2021,weighted_mean,11.82
+GNB,Guinea-Bissau,2022,simple_mean,13.55
+GNB,Guinea-Bissau,2022,weighted_mean,11.7
+GNQ,Equatorial Guinea,2022,simple_mean,19.97
+GNQ,Equatorial Guinea,2022,weighted_mean,18.18
+GRC,Greece,2010,simple_mean,2.78
+GRC,Greece,2010,weighted_mean,2.13
+GRC,Greece,2011,simple_mean,2.3
+GRC,Greece,2011,weighted_mean,1.59
+GRC,Greece,2012,simple_mean,2.28
+GRC,Greece,2012,weighted_mean,1.46
+GRC,Greece,2013,simple_mean,2.21
+GRC,Greece,2013,weighted_mean,1.49
+GRC,Greece,2014,simple_mean,2.76
+GRC,Greece,2014,weighted_mean,2.03
+GRC,Greece,2015,simple_mean,2.73
+GRC,Greece,2015,weighted_mean,2.02
+GRC,Greece,2016,simple_mean,2.48
+GRC,Greece,2016,weighted_mean,2.09
+GRC,Greece,2017,simple_mean,2.48
+GRC,Greece,2017,weighted_mean,1.96
+GRC,Greece,2018,simple_mean,2.46
+GRC,Greece,2018,weighted_mean,1.83
+GRC,Greece,2019,simple_mean,2.55
+GRC,Greece,2019,weighted_mean,1.84
+GRC,Greece,2020,simple_mean,1.71
+GRC,Greece,2020,weighted_mean,1.48
+GRC,Greece,2021,simple_mean,2.24
+GRC,Greece,2021,weighted_mean,1.39
+GRC,Greece,2022,simple_mean,1.95
+GRC,Greece,2022,weighted_mean,1.33
+GRD,Grenada,2010,simple_mean,9.07
+GRD,Grenada,2010,weighted_mean,7.82
+GRD,Grenada,2011,simple_mean,11.57
+GRD,Grenada,2011,weighted_mean,11.24
+GRD,Grenada,2012,simple_mean,10.98
+GRD,Grenada,2012,weighted_mean,12.05
+GRD,Grenada,2013,simple_mean,10.99
+GRD,Grenada,2013,weighted_mean,11.19
+GRD,Grenada,2015,simple_mean,11.23
+GRD,Grenada,2015,weighted_mean,11.92
+GRD,Grenada,2016,simple_mean,10.81
+GRD,Grenada,2016,weighted_mean,12.41
+GRD,Grenada,2019,simple_mean,10.55
+GRD,Grenada,2019,weighted_mean,10.79
+GRD,Grenada,2022,simple_mean,12.92
+GRD,Grenada,2022,weighted_mean,12.98
+GTM,Guatemala,2010,simple_mean,4.09
+GTM,Guatemala,2010,weighted_mean,2.35
+GTM,Guatemala,2011,simple_mean,3.99
+GTM,Guatemala,2011,weighted_mean,2.21
+GTM,Guatemala,2012,simple_mean,3.86
+GTM,Guatemala,2012,weighted_mean,2.46
+GTM,Guatemala,2013,simple_mean,3.83
+GTM,Guatemala,2013,weighted_mean,1.75
+GTM,Guatemala,2014,simple_mean,3.51
+GTM,Guatemala,2014,weighted_mean,1.48
+GTM,Guatemala,2015,simple_mean,3.33
+GTM,Guatemala,2015,weighted_mean,1.39
+GTM,Guatemala,2020,simple_mean,2.6
+GTM,Guatemala,2020,weighted_mean,1.59
+GTM,Guatemala,2021,simple_mean,3.0
+GTM,Guatemala,2021,weighted_mean,1.72
+GTM,Guatemala,2022,simple_mean,3.12
+GTM,Guatemala,2022,weighted_mean,2.39
+GUY,Guyana,2010,simple_mean,10.25
+GUY,Guyana,2010,weighted_mean,6.6
+GUY,Guyana,2011,simple_mean,9.76
+GUY,Guyana,2011,weighted_mean,6.84
+GUY,Guyana,2012,simple_mean,9.74
+GUY,Guyana,2012,weighted_mean,7.13
+GUY,Guyana,2013,simple_mean,10.63
+GUY,Guyana,2013,weighted_mean,8.01
+GUY,Guyana,2015,simple_mean,9.82
+GUY,Guyana,2015,weighted_mean,6.73
+GUY,Guyana,2016,simple_mean,9.85
+GUY,Guyana,2016,weighted_mean,6.58
+GUY,Guyana,2017,simple_mean,9.77
+GUY,Guyana,2017,weighted_mean,6.61
+GUY,Guyana,2018,simple_mean,9.87
+GUY,Guyana,2018,weighted_mean,3.74
+GUY,Guyana,2019,simple_mean,9.48
+GUY,Guyana,2019,weighted_mean,9.55
+GUY,Guyana,2020,simple_mean,9.4
+GUY,Guyana,2020,weighted_mean,6.51
+GUY,Guyana,2021,simple_mean,9.28
+GUY,Guyana,2021,weighted_mean,4.73
+GUY,Guyana,2022,simple_mean,9.16
+GUY,Guyana,2022,weighted_mean,9.27
+HKG,"Hong Kong SAR, China",2010,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2010,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2011,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2011,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2012,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2012,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2013,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2013,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2014,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2014,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2015,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2015,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2016,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2016,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2017,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2017,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2018,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2018,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2019,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2019,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2020,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2020,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2021,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2021,weighted_mean,0.0
+HKG,"Hong Kong SAR, China",2022,simple_mean,0.0
+HKG,"Hong Kong SAR, China",2022,weighted_mean,0.0
+HND,Honduras,2010,simple_mean,6.53
+HND,Honduras,2010,weighted_mean,6.65
+HND,Honduras,2011,simple_mean,6.51
+HND,Honduras,2011,weighted_mean,6.35
+HND,Honduras,2012,simple_mean,6.38
+HND,Honduras,2012,weighted_mean,6.31
+HND,Honduras,2013,simple_mean,6.36
+HND,Honduras,2013,weighted_mean,5.77
+HND,Honduras,2015,simple_mean,4.32
+HND,Honduras,2015,weighted_mean,2.79
+HND,Honduras,2018,simple_mean,4.01
+HND,Honduras,2018,weighted_mean,3.41
+HND,Honduras,2020,simple_mean,3.9
+HND,Honduras,2020,weighted_mean,3.31
+HND,Honduras,2021,simple_mean,3.36
+HND,Honduras,2021,weighted_mean,2.85
+HND,Honduras,2022,simple_mean,1.63
+HND,Honduras,2022,weighted_mean,2.11
+HRV,Croatia,2010,simple_mean,2.38
+HRV,Croatia,2010,weighted_mean,1.34
+HRV,Croatia,2011,simple_mean,2.39
+HRV,Croatia,2011,weighted_mean,1.34
+HRV,Croatia,2012,simple_mean,2.46
+HRV,Croatia,2012,weighted_mean,1.44
+HRV,Croatia,2013,simple_mean,2.21
+HRV,Croatia,2013,weighted_mean,1.49
+HRV,Croatia,2014,simple_mean,2.76
+HRV,Croatia,2014,weighted_mean,2.03
+HRV,Croatia,2015,simple_mean,2.73
+HRV,Croatia,2015,weighted_mean,2.02
+HRV,Croatia,2016,simple_mean,2.48
+HRV,Croatia,2016,weighted_mean,2.09
+HRV,Croatia,2017,simple_mean,2.48
+HRV,Croatia,2017,weighted_mean,1.96
+HRV,Croatia,2018,simple_mean,2.46
+HRV,Croatia,2018,weighted_mean,1.83
+HRV,Croatia,2019,simple_mean,2.55
+HRV,Croatia,2019,weighted_mean,1.84
+HRV,Croatia,2020,simple_mean,1.71
+HRV,Croatia,2020,weighted_mean,1.48
+HRV,Croatia,2021,simple_mean,2.24
+HRV,Croatia,2021,weighted_mean,1.39
+HRV,Croatia,2022,simple_mean,1.95
+HRV,Croatia,2022,weighted_mean,1.33
+HTI,Haiti,2010,simple_mean,7.13
+HTI,Haiti,2010,weighted_mean,6.97
+HTI,Haiti,2011,simple_mean,6.48
+HTI,Haiti,2011,weighted_mean,6.58
+HTI,Haiti,2012,simple_mean,2.87
+HTI,Haiti,2012,weighted_mean,4.44
+HTI,Haiti,2013,simple_mean,6.21
+HTI,Haiti,2013,weighted_mean,6.52
+HTI,Haiti,2014,simple_mean,6.21
+HTI,Haiti,2014,weighted_mean,7.18
+HTI,Haiti,2015,simple_mean,5.97
+HTI,Haiti,2015,weighted_mean,6.55
+HTI,Haiti,2016,simple_mean,6.33
+HTI,Haiti,2016,weighted_mean,6.52
+HTI,Haiti,2020,simple_mean,6.39
+HTI,Haiti,2020,weighted_mean,6.76
+HUN,Hungary,2010,simple_mean,2.78
+HUN,Hungary,2010,weighted_mean,2.13
+HUN,Hungary,2011,simple_mean,2.3
+HUN,Hungary,2011,weighted_mean,1.59
+HUN,Hungary,2012,simple_mean,2.28
+HUN,Hungary,2012,weighted_mean,1.46
+HUN,Hungary,2013,simple_mean,2.21
+HUN,Hungary,2013,weighted_mean,1.49
+HUN,Hungary,2014,simple_mean,2.76
+HUN,Hungary,2014,weighted_mean,2.03
+HUN,Hungary,2015,simple_mean,2.73
+HUN,Hungary,2015,weighted_mean,2.02
+HUN,Hungary,2016,simple_mean,2.48
+HUN,Hungary,2016,weighted_mean,2.09
+HUN,Hungary,2017,simple_mean,2.48
+HUN,Hungary,2017,weighted_mean,1.96
+HUN,Hungary,2018,simple_mean,2.46
+HUN,Hungary,2018,weighted_mean,1.83
+HUN,Hungary,2019,simple_mean,2.55
+HUN,Hungary,2019,weighted_mean,1.84
+HUN,Hungary,2020,simple_mean,1.71
+HUN,Hungary,2020,weighted_mean,1.48
+HUN,Hungary,2021,simple_mean,2.24
+HUN,Hungary,2021,weighted_mean,1.39
+HUN,Hungary,2022,simple_mean,1.95
+HUN,Hungary,2022,weighted_mean,1.33
+IDN,Indonesia,2010,simple_mean,5.18
+IDN,Indonesia,2010,weighted_mean,2.56
+IDN,Indonesia,2011,simple_mean,5.3
+IDN,Indonesia,2011,weighted_mean,2.62
+IDN,Indonesia,2012,simple_mean,5.43
+IDN,Indonesia,2012,weighted_mean,2.54
+IDN,Indonesia,2013,simple_mean,5.37
+IDN,Indonesia,2013,weighted_mean,2.37
+IDN,Indonesia,2016,simple_mean,6.31
+IDN,Indonesia,2016,weighted_mean,2.64
+IDN,Indonesia,2017,simple_mean,5.86
+IDN,Indonesia,2017,weighted_mean,2.06
+IDN,Indonesia,2018,simple_mean,6.25
+IDN,Indonesia,2018,weighted_mean,2.0
+IDN,Indonesia,2019,simple_mean,6.71
+IDN,Indonesia,2019,weighted_mean,2.0
+IDN,Indonesia,2020,simple_mean,6.29
+IDN,Indonesia,2020,weighted_mean,2.04
+IDN,Indonesia,2021,simple_mean,6.02
+IDN,Indonesia,2021,weighted_mean,1.83
+IDN,Indonesia,2022,simple_mean,5.82
+IDN,Indonesia,2022,weighted_mean,1.83
+IND,India,2010,simple_mean,8.88
+IND,India,2010,weighted_mean,6.1
+IND,India,2011,simple_mean,10.56
+IND,India,2011,weighted_mean,7.33
+IND,India,2012,simple_mean,10.71
+IND,India,2012,weighted_mean,6.32
+IND,India,2013,simple_mean,10.59
+IND,India,2013,weighted_mean,6.34
+IND,India,2015,simple_mean,9.75
+IND,India,2015,weighted_mean,7.32
+IND,India,2016,simple_mean,8.91
+IND,India,2016,weighted_mean,6.35
+IND,India,2017,simple_mean,8.88
+IND,India,2017,weighted_mean,5.78
+IND,India,2018,simple_mean,9.03
+IND,India,2018,weighted_mean,4.88
+IND,India,2019,simple_mean,10.21
+IND,India,2019,weighted_mean,6.59
+IND,India,2020,simple_mean,9.42
+IND,India,2020,weighted_mean,6.19
+IND,India,2021,simple_mean,9.86
+IND,India,2021,weighted_mean,5.87
+IND,India,2022,simple_mean,10.06
+IND,India,2022,weighted_mean,4.59
+IRL,Ireland,2010,simple_mean,2.78
+IRL,Ireland,2010,weighted_mean,2.13
+IRL,Ireland,2011,simple_mean,2.3
+IRL,Ireland,2011,weighted_mean,1.59
+IRL,Ireland,2012,simple_mean,2.28
+IRL,Ireland,2012,weighted_mean,1.46
+IRL,Ireland,2013,simple_mean,2.21
+IRL,Ireland,2013,weighted_mean,1.49
+IRL,Ireland,2014,simple_mean,2.76
+IRL,Ireland,2014,weighted_mean,2.03
+IRL,Ireland,2015,simple_mean,2.73
+IRL,Ireland,2015,weighted_mean,2.02
+IRL,Ireland,2016,simple_mean,2.48
+IRL,Ireland,2016,weighted_mean,2.09
+IRL,Ireland,2017,simple_mean,2.48
+IRL,Ireland,2017,weighted_mean,1.96
+IRL,Ireland,2018,simple_mean,2.46
+IRL,Ireland,2018,weighted_mean,1.83
+IRL,Ireland,2019,simple_mean,2.55
+IRL,Ireland,2019,weighted_mean,1.84
+IRL,Ireland,2020,simple_mean,1.71
+IRL,Ireland,2020,weighted_mean,1.48
+IRL,Ireland,2021,simple_mean,2.24
+IRL,Ireland,2021,weighted_mean,1.39
+IRL,Ireland,2022,simple_mean,1.95
+IRL,Ireland,2022,weighted_mean,1.33
+IRN,"Iran, Islamic Rep.",2011,simple_mean,20.92
+IRN,"Iran, Islamic Rep.",2011,weighted_mean,15.23
+IRN,"Iran, Islamic Rep.",2019,simple_mean,16.18
+IRN,"Iran, Islamic Rep.",2019,weighted_mean,15.43
+IRN,"Iran, Islamic Rep.",2020,simple_mean,15.22
+IRN,"Iran, Islamic Rep.",2020,weighted_mean,12.09
+ISL,Iceland,2010,simple_mean,2.55
+ISL,Iceland,2010,weighted_mean,1.5
+ISL,Iceland,2011,simple_mean,2.59
+ISL,Iceland,2011,weighted_mean,1.58
+ISL,Iceland,2012,simple_mean,2.6
+ISL,Iceland,2012,weighted_mean,1.47
+ISL,Iceland,2013,simple_mean,2.6
+ISL,Iceland,2013,weighted_mean,1.66
+ISL,Iceland,2014,simple_mean,2.46
+ISL,Iceland,2014,weighted_mean,1.6
+ISL,Iceland,2015,simple_mean,2.22
+ISL,Iceland,2015,weighted_mean,1.42
+ISL,Iceland,2016,simple_mean,1.71
+ISL,Iceland,2016,weighted_mean,1.47
+ISL,Iceland,2017,simple_mean,1.29
+ISL,Iceland,2017,weighted_mean,1.57
+ISL,Iceland,2019,simple_mean,1.17
+ISL,Iceland,2019,weighted_mean,1.53
+ISL,Iceland,2021,simple_mean,1.53
+ISL,Iceland,2021,weighted_mean,1.51
+ISL,Iceland,2022,simple_mean,1.32
+ISL,Iceland,2022,weighted_mean,1.63
+ISR,Israel,2011,simple_mean,4.95
+ISR,Israel,2011,weighted_mean,2.94
+ISR,Israel,2012,simple_mean,1.89
+ISR,Israel,2012,weighted_mean,1.35
+ISR,Israel,2013,simple_mean,1.77
+ISR,Israel,2013,weighted_mean,1.42
+ISR,Israel,2014,simple_mean,1.78
+ISR,Israel,2014,weighted_mean,1.46
+ISR,Israel,2015,simple_mean,4.03
+ISR,Israel,2015,weighted_mean,2.83
+ISR,Israel,2016,simple_mean,3.84
+ISR,Israel,2016,weighted_mean,2.81
+ISR,Israel,2017,simple_mean,1.89
+ISR,Israel,2017,weighted_mean,1.85
+ISR,Israel,2021,simple_mean,3.23
+ISR,Israel,2021,weighted_mean,2.88
+ISR,Israel,2022,simple_mean,3.16
+ISR,Israel,2022,weighted_mean,2.62
+ITA,Italy,2010,simple_mean,2.78
+ITA,Italy,2010,weighted_mean,2.13
+ITA,Italy,2011,simple_mean,2.3
+ITA,Italy,2011,weighted_mean,1.59
+ITA,Italy,2012,simple_mean,2.28
+ITA,Italy,2012,weighted_mean,1.46
+ITA,Italy,2013,simple_mean,2.21
+ITA,Italy,2013,weighted_mean,1.49
+ITA,Italy,2014,simple_mean,2.76
+ITA,Italy,2014,weighted_mean,2.03
+ITA,Italy,2015,simple_mean,2.73
+ITA,Italy,2015,weighted_mean,2.02
+ITA,Italy,2016,simple_mean,2.48
+ITA,Italy,2016,weighted_mean,2.09
+ITA,Italy,2017,simple_mean,2.48
+ITA,Italy,2017,weighted_mean,1.96
+ITA,Italy,2018,simple_mean,2.46
+ITA,Italy,2018,weighted_mean,1.83
+ITA,Italy,2019,simple_mean,2.55
+ITA,Italy,2019,weighted_mean,1.84
+ITA,Italy,2020,simple_mean,1.71
+ITA,Italy,2020,weighted_mean,1.48
+ITA,Italy,2021,simple_mean,2.24
+ITA,Italy,2021,weighted_mean,1.39
+ITA,Italy,2022,simple_mean,1.95
+ITA,Italy,2022,weighted_mean,1.33
+JAM,Jamaica,2010,simple_mean,8.38
+JAM,Jamaica,2010,weighted_mean,7.45
+JAM,Jamaica,2011,simple_mean,8.37
+JAM,Jamaica,2011,weighted_mean,7.34
+JAM,Jamaica,2012,simple_mean,11.14
+JAM,Jamaica,2012,weighted_mean,10.38
+JAM,Jamaica,2013,simple_mean,10.88
+JAM,Jamaica,2013,weighted_mean,9.59
+JAM,Jamaica,2015,simple_mean,9.7
+JAM,Jamaica,2015,weighted_mean,10.52
+JAM,Jamaica,2016,simple_mean,10.28
+JAM,Jamaica,2016,weighted_mean,10.84
+JAM,Jamaica,2020,simple_mean,9.0
+JAM,Jamaica,2020,weighted_mean,8.41
+JAM,Jamaica,2021,simple_mean,8.95
+JAM,Jamaica,2021,weighted_mean,8.61
+JAM,Jamaica,2022,simple_mean,9.72
+JAM,Jamaica,2022,weighted_mean,9.24
+JOR,Jordan,2010,simple_mean,11.63
+JOR,Jordan,2010,weighted_mean,8.46
+JOR,Jordan,2011,simple_mean,11.76
+JOR,Jordan,2011,weighted_mean,8.06
+JOR,Jordan,2012,simple_mean,11.33
+JOR,Jordan,2012,weighted_mean,8.1
+JOR,Jordan,2013,simple_mean,11.29
+JOR,Jordan,2013,weighted_mean,8.08
+JOR,Jordan,2014,simple_mean,5.95
+JOR,Jordan,2014,weighted_mean,4.0
+JOR,Jordan,2015,simple_mean,5.87
+JOR,Jordan,2015,weighted_mean,3.98
+JOR,Jordan,2016,simple_mean,5.72
+JOR,Jordan,2016,weighted_mean,4.32
+JOR,Jordan,2017,simple_mean,4.84
+JOR,Jordan,2017,weighted_mean,4.41
+JOR,Jordan,2020,simple_mean,5.23
+JOR,Jordan,2020,weighted_mean,3.98
+JOR,Jordan,2022,simple_mean,5.59
+JOR,Jordan,2022,weighted_mean,3.2
+JPN,Japan,2010,simple_mean,3.63
+JPN,Japan,2010,weighted_mean,2.2
+JPN,Japan,2011,simple_mean,3.84
+JPN,Japan,2011,weighted_mean,2.37
+JPN,Japan,2012,simple_mean,3.8
+JPN,Japan,2012,weighted_mean,2.27
+JPN,Japan,2013,simple_mean,2.33
+JPN,Japan,2013,weighted_mean,1.18
+JPN,Japan,2014,simple_mean,3.77
+JPN,Japan,2014,weighted_mean,2.29
+JPN,Japan,2015,simple_mean,3.52
+JPN,Japan,2015,weighted_mean,2.3
+JPN,Japan,2016,simple_mean,3.51
+JPN,Japan,2016,weighted_mean,2.55
+JPN,Japan,2017,simple_mean,3.69
+JPN,Japan,2017,weighted_mean,2.51
+JPN,Japan,2018,simple_mean,3.77
+JPN,Japan,2018,weighted_mean,2.45
+JPN,Japan,2019,simple_mean,5.91
+JPN,Japan,2019,weighted_mean,3.53
+JPN,Japan,2020,simple_mean,2.31
+JPN,Japan,2020,weighted_mean,2.22
+JPN,Japan,2021,simple_mean,2.18
+JPN,Japan,2021,weighted_mean,1.84
+JPN,Japan,2022,simple_mean,1.99
+JPN,Japan,2022,weighted_mean,1.64
+KAZ,Kazakhstan,2010,simple_mean,7.56
+KAZ,Kazakhstan,2010,weighted_mean,4.4
+KAZ,Kazakhstan,2011,simple_mean,7.43
+KAZ,Kazakhstan,2011,weighted_mean,3.2
+KAZ,Kazakhstan,2012,simple_mean,7.49
+KAZ,Kazakhstan,2012,weighted_mean,3.68
+KAZ,Kazakhstan,2013,simple_mean,7.62
+KAZ,Kazakhstan,2013,weighted_mean,3.75
+KAZ,Kazakhstan,2014,simple_mean,6.95
+KAZ,Kazakhstan,2014,weighted_mean,3.46
+KAZ,Kazakhstan,2015,simple_mean,6.91
+KAZ,Kazakhstan,2015,weighted_mean,4.85
+KAZ,Kazakhstan,2016,simple_mean,5.12
+KAZ,Kazakhstan,2016,weighted_mean,2.55
+KAZ,Kazakhstan,2017,simple_mean,4.79
+KAZ,Kazakhstan,2017,weighted_mean,2.39
+KAZ,Kazakhstan,2018,simple_mean,4.64
+KAZ,Kazakhstan,2018,weighted_mean,2.37
+KAZ,Kazakhstan,2019,simple_mean,5.39
+KAZ,Kazakhstan,2019,weighted_mean,2.32
+KAZ,Kazakhstan,2020,simple_mean,4.17
+KAZ,Kazakhstan,2020,weighted_mean,1.96
+KAZ,Kazakhstan,2021,simple_mean,4.48
+KAZ,Kazakhstan,2021,weighted_mean,2.17
+KAZ,Kazakhstan,2022,simple_mean,4.75
+KAZ,Kazakhstan,2022,weighted_mean,2.9
+KEN,Kenya,2010,simple_mean,12.55
+KEN,Kenya,2010,weighted_mean,7.32
+KEN,Kenya,2011,simple_mean,12.41
+KEN,Kenya,2011,weighted_mean,6.6
+KEN,Kenya,2012,simple_mean,12.05
+KEN,Kenya,2012,weighted_mean,12.38
+KEN,Kenya,2013,simple_mean,11.72
+KEN,Kenya,2013,weighted_mean,9.64
+KEN,Kenya,2014,simple_mean,11.88
+KEN,Kenya,2014,weighted_mean,10.55
+KEN,Kenya,2015,simple_mean,11.96
+KEN,Kenya,2015,weighted_mean,11.47
+KEN,Kenya,2016,simple_mean,12.11
+KEN,Kenya,2016,weighted_mean,12.25
+KEN,Kenya,2018,simple_mean,12.56
+KEN,Kenya,2018,weighted_mean,10.07
+KEN,Kenya,2019,simple_mean,13.08
+KEN,Kenya,2019,weighted_mean,11.48
+KEN,Kenya,2020,simple_mean,13.69
+KEN,Kenya,2020,weighted_mean,9.32
+KEN,Kenya,2021,simple_mean,14.12
+KEN,Kenya,2021,weighted_mean,9.3
+KEN,Kenya,2022,simple_mean,15.83
+KEN,Kenya,2022,weighted_mean,11.7
+KGZ,Kyrgyz Republic,2010,simple_mean,3.26
+KGZ,Kyrgyz Republic,2010,weighted_mean,2.29
+KGZ,Kyrgyz Republic,2011,simple_mean,3.31
+KGZ,Kyrgyz Republic,2011,weighted_mean,2.38
+KGZ,Kyrgyz Republic,2012,simple_mean,3.31
+KGZ,Kyrgyz Republic,2012,weighted_mean,2.46
+KGZ,Kyrgyz Republic,2013,simple_mean,3.31
+KGZ,Kyrgyz Republic,2013,weighted_mean,2.46
+KGZ,Kyrgyz Republic,2014,simple_mean,3.28
+KGZ,Kyrgyz Republic,2014,weighted_mean,2.34
+KGZ,Kyrgyz Republic,2015,simple_mean,5.53
+KGZ,Kyrgyz Republic,2015,weighted_mean,3.2
+KGZ,Kyrgyz Republic,2016,simple_mean,4.63
+KGZ,Kyrgyz Republic,2016,weighted_mean,3.16
+KGZ,Kyrgyz Republic,2017,simple_mean,4.12
+KGZ,Kyrgyz Republic,2017,weighted_mean,2.93
+KGZ,Kyrgyz Republic,2018,simple_mean,3.88
+KGZ,Kyrgyz Republic,2018,weighted_mean,2.92
+KGZ,Kyrgyz Republic,2019,simple_mean,5.57
+KGZ,Kyrgyz Republic,2019,weighted_mean,3.09
+KGZ,Kyrgyz Republic,2020,simple_mean,3.85
+KGZ,Kyrgyz Republic,2020,weighted_mean,2.33
+KGZ,Kyrgyz Republic,2021,simple_mean,4.39
+KGZ,Kyrgyz Republic,2021,weighted_mean,3.01
+KHM,Cambodia,2010,simple_mean,13.16
+KHM,Cambodia,2010,weighted_mean,9.5
+KHM,Cambodia,2011,simple_mean,12.26
+KHM,Cambodia,2011,weighted_mean,8.94
+KHM,Cambodia,2012,simple_mean,12.36
+KHM,Cambodia,2012,weighted_mean,9.08
+KHM,Cambodia,2014,simple_mean,8.04
+KHM,Cambodia,2014,weighted_mean,4.85
+KHM,Cambodia,2016,simple_mean,12.45
+KHM,Cambodia,2016,weighted_mean,9.77
+KHM,Cambodia,2020,simple_mean,8.2
+KHM,Cambodia,2020,weighted_mean,6.21
+KHM,Cambodia,2021,simple_mean,7.72
+KHM,Cambodia,2021,weighted_mean,5.37
+KHM,Cambodia,2022,simple_mean,12.31
+KHM,Cambodia,2022,weighted_mean,7.2
+KNA,St. Kitts and Nevis,2010,simple_mean,12.16
+KNA,St. Kitts and Nevis,2010,weighted_mean,13.02
+KNA,St. Kitts and Nevis,2011,simple_mean,11.84
+KNA,St. Kitts and Nevis,2011,weighted_mean,12.46
+KNA,St. Kitts and Nevis,2012,simple_mean,11.64
+KNA,St. Kitts and Nevis,2012,weighted_mean,12.31
+KNA,St. Kitts and Nevis,2013,simple_mean,11.64
+KNA,St. Kitts and Nevis,2013,weighted_mean,12.31
+KNA,St. Kitts and Nevis,2014,simple_mean,11.65
+KNA,St. Kitts and Nevis,2014,weighted_mean,12.29
+KNA,St. Kitts and Nevis,2015,simple_mean,11.66
+KNA,St. Kitts and Nevis,2015,weighted_mean,12.29
+KNA,St. Kitts and Nevis,2016,simple_mean,11.68
+KNA,St. Kitts and Nevis,2016,weighted_mean,12.3
+KNA,St. Kitts and Nevis,2017,simple_mean,13.54
+KNA,St. Kitts and Nevis,2017,weighted_mean,21.08
+KNA,St. Kitts and Nevis,2018,simple_mean,13.59
+KNA,St. Kitts and Nevis,2018,weighted_mean,21.06
+KNA,St. Kitts and Nevis,2019,simple_mean,14.3
+KNA,St. Kitts and Nevis,2019,weighted_mean,21.09
+KNA,St. Kitts and Nevis,2020,simple_mean,10.03
+KNA,St. Kitts and Nevis,2020,weighted_mean,8.84
+KOR,"Korea, Rep.",2010,simple_mean,10.12
+KOR,"Korea, Rep.",2010,weighted_mean,7.19
+KOR,"Korea, Rep.",2011,simple_mean,10.36
+KOR,"Korea, Rep.",2011,weighted_mean,7.32
+KOR,"Korea, Rep.",2012,simple_mean,10.18
+KOR,"Korea, Rep.",2012,weighted_mean,7.59
+KOR,"Korea, Rep.",2013,simple_mean,10.33
+KOR,"Korea, Rep.",2013,weighted_mean,7.85
+KOR,"Korea, Rep.",2014,simple_mean,5.98
+KOR,"Korea, Rep.",2014,weighted_mean,6.1
+KOR,"Korea, Rep.",2015,simple_mean,6.05
+KOR,"Korea, Rep.",2015,weighted_mean,5.72
+KOR,"Korea, Rep.",2016,simple_mean,11.12
+KOR,"Korea, Rep.",2016,weighted_mean,8.67
+KOR,"Korea, Rep.",2017,simple_mean,5.36
+KOR,"Korea, Rep.",2017,weighted_mean,5.05
+KOR,"Korea, Rep.",2018,simple_mean,5.23
+KOR,"Korea, Rep.",2018,weighted_mean,4.83
+KOR,"Korea, Rep.",2020,simple_mean,5.29
+KOR,"Korea, Rep.",2020,weighted_mean,5.48
+KOR,"Korea, Rep.",2021,simple_mean,5.0
+KOR,"Korea, Rep.",2021,weighted_mean,4.85
+KOR,"Korea, Rep.",2022,simple_mean,5.73
+KOR,"Korea, Rep.",2022,weighted_mean,5.66
+KWT,Kuwait,2010,simple_mean,4.62
+KWT,Kuwait,2010,weighted_mean,3.94
+KWT,Kuwait,2011,simple_mean,4.62
+KWT,Kuwait,2011,weighted_mean,3.94
+KWT,Kuwait,2012,simple_mean,4.25
+KWT,Kuwait,2012,weighted_mean,4.15
+KWT,Kuwait,2013,simple_mean,4.49
+KWT,Kuwait,2013,weighted_mean,3.93
+KWT,Kuwait,2014,simple_mean,3.9
+KWT,Kuwait,2014,weighted_mean,3.14
+KWT,Kuwait,2015,simple_mean,3.86
+KWT,Kuwait,2015,weighted_mean,2.96
+KWT,Kuwait,2016,simple_mean,3.86
+KWT,Kuwait,2016,weighted_mean,2.96
+KWT,Kuwait,2017,simple_mean,3.88
+KWT,Kuwait,2017,weighted_mean,4.34
+KWT,Kuwait,2018,simple_mean,3.9
+KWT,Kuwait,2018,weighted_mean,4.77
+KWT,Kuwait,2019,simple_mean,3.9
+KWT,Kuwait,2019,weighted_mean,4.51
+KWT,Kuwait,2020,simple_mean,3.84
+KWT,Kuwait,2020,weighted_mean,3.01
+KWT,Kuwait,2021,simple_mean,3.86
+KWT,Kuwait,2021,weighted_mean,2.85
+KWT,Kuwait,2022,simple_mean,4.64
+KWT,Kuwait,2022,weighted_mean,4.01
+LAO,Lao PDR,2014,simple_mean,4.01
+LAO,Lao PDR,2014,weighted_mean,3.38
+LAO,Lao PDR,2015,simple_mean,2.79
+LAO,Lao PDR,2015,weighted_mean,2.35
+LAO,Lao PDR,2016,simple_mean,2.03
+LAO,Lao PDR,2016,weighted_mean,1.65
+LAO,Lao PDR,2017,simple_mean,1.95
+LAO,Lao PDR,2017,weighted_mean,1.48
+LAO,Lao PDR,2018,simple_mean,1.75
+LAO,Lao PDR,2018,weighted_mean,0.73
+LAO,Lao PDR,2019,simple_mean,2.72
+LAO,Lao PDR,2019,weighted_mean,0.76
+LAO,Lao PDR,2020,simple_mean,2.72
+LAO,Lao PDR,2020,weighted_mean,0.97
+LAO,Lao PDR,2021,simple_mean,2.49
+LAO,Lao PDR,2021,weighted_mean,1.12
+LAO,Lao PDR,2022,simple_mean,2.49
+LAO,Lao PDR,2022,weighted_mean,1.41
+LBN,Lebanon,2014,simple_mean,5.88
+LBN,Lebanon,2014,weighted_mean,3.26
+LBN,Lebanon,2015,simple_mean,5.86
+LBN,Lebanon,2015,weighted_mean,3.39
+LBN,Lebanon,2016,simple_mean,5.3
+LBN,Lebanon,2016,weighted_mean,2.98
+LBN,Lebanon,2017,simple_mean,3.46
+LBN,Lebanon,2017,weighted_mean,3.76
+LBN,Lebanon,2018,simple_mean,5.01
+LBN,Lebanon,2018,weighted_mean,1.05
+LBN,Lebanon,2019,simple_mean,4.97
+LBN,Lebanon,2019,weighted_mean,3.33
+LBN,Lebanon,2020,simple_mean,5.08
+LBN,Lebanon,2020,weighted_mean,2.83
+LBR,Liberia,2012,simple_mean,9.86
+LBR,Liberia,2012,weighted_mean,13.11
+LBR,Liberia,2013,simple_mean,9.75
+LBR,Liberia,2013,weighted_mean,12.2
+LBR,Liberia,2014,simple_mean,9.67
+LBR,Liberia,2014,weighted_mean,12.18
+LBR,Liberia,2018,simple_mean,9.58
+LBR,Liberia,2018,weighted_mean,9.54
+LBR,Liberia,2020,simple_mean,13.92
+LBR,Liberia,2020,weighted_mean,6.6
+LBR,Liberia,2021,simple_mean,14.09
+LBR,Liberia,2021,weighted_mean,6.64
+LBR,Liberia,2022,simple_mean,13.6
+LBR,Liberia,2022,weighted_mean,6.22
+LBY,Libya,2020,simple_mean,4.84
+LBY,Libya,2020,weighted_mean,4.54
+LBY,Libya,2021,simple_mean,4.46
+LBY,Libya,2021,weighted_mean,4.03
+LCA,St. Lucia,2010,simple_mean,13.29
+LCA,St. Lucia,2010,weighted_mean,5.92
+LCA,St. Lucia,2011,simple_mean,13.38
+LCA,St. Lucia,2011,weighted_mean,5.8
+LCA,St. Lucia,2012,simple_mean,11.06
+LCA,St. Lucia,2012,weighted_mean,6.75
+LCA,St. Lucia,2013,simple_mean,11.75
+LCA,St. Lucia,2013,weighted_mean,10.55
+LCA,St. Lucia,2014,simple_mean,8.75
+LCA,St. Lucia,2014,weighted_mean,8.11
+LCA,St. Lucia,2015,simple_mean,8.16
+LCA,St. Lucia,2015,weighted_mean,7.84
+LCA,St. Lucia,2016,simple_mean,8.7
+LCA,St. Lucia,2016,weighted_mean,9.25
+LCA,St. Lucia,2019,simple_mean,8.71
+LCA,St. Lucia,2019,weighted_mean,16.7
+LCA,St. Lucia,2020,simple_mean,8.93
+LCA,St. Lucia,2020,weighted_mean,9.08
+LKA,Sri Lanka,2010,simple_mean,9.79
+LKA,Sri Lanka,2010,weighted_mean,8.04
+LKA,Sri Lanka,2011,simple_mean,9.97
+LKA,Sri Lanka,2011,weighted_mean,7.68
+LKA,Sri Lanka,2012,simple_mean,9.94
+LKA,Sri Lanka,2012,weighted_mean,7.05
+LKA,Sri Lanka,2014,simple_mean,9.33
+LKA,Sri Lanka,2014,weighted_mean,7.09
+LKA,Sri Lanka,2015,simple_mean,7.87
+LKA,Sri Lanka,2015,weighted_mean,4.43
+LKA,Sri Lanka,2017,simple_mean,10.35
+LKA,Sri Lanka,2017,weighted_mean,8.72
+LKA,Sri Lanka,2018,simple_mean,12.06
+LKA,Sri Lanka,2018,weighted_mean,12.08
+LKA,Sri Lanka,2019,simple_mean,16.38
+LKA,Sri Lanka,2019,weighted_mean,13.3
+LKA,Sri Lanka,2020,simple_mean,8.84
+LKA,Sri Lanka,2020,weighted_mean,6.28
+LKA,Sri Lanka,2021,simple_mean,5.73
+LKA,Sri Lanka,2021,weighted_mean,4.36
+LSO,Lesotho,2010,simple_mean,10.73
+LSO,Lesotho,2010,weighted_mean,10.56
+LSO,Lesotho,2011,simple_mean,10.41
+LSO,Lesotho,2011,weighted_mean,13.16
+LSO,Lesotho,2012,simple_mean,9.26
+LSO,Lesotho,2012,weighted_mean,13.08
+LSO,Lesotho,2013,simple_mean,2.6
+LSO,Lesotho,2013,weighted_mean,1.37
+LSO,Lesotho,2014,simple_mean,3.18
+LSO,Lesotho,2014,weighted_mean,2.43
+LSO,Lesotho,2015,simple_mean,3.6
+LSO,Lesotho,2015,weighted_mean,2.79
+LSO,Lesotho,2016,simple_mean,3.11
+LSO,Lesotho,2016,weighted_mean,2.01
+LSO,Lesotho,2017,simple_mean,2.35
+LSO,Lesotho,2017,weighted_mean,1.43
+LSO,Lesotho,2018,simple_mean,6.03
+LSO,Lesotho,2018,weighted_mean,3.36
+LSO,Lesotho,2019,simple_mean,7.45
+LSO,Lesotho,2019,weighted_mean,3.35
+LSO,Lesotho,2020,simple_mean,5.81
+LSO,Lesotho,2020,weighted_mean,3.31
+LSO,Lesotho,2021,simple_mean,6.01
+LSO,Lesotho,2021,weighted_mean,3.35
+LSO,Lesotho,2022,simple_mean,4.19
+LSO,Lesotho,2022,weighted_mean,3.36
+LTU,Lithuania,2010,simple_mean,2.78
+LTU,Lithuania,2010,weighted_mean,2.13
+LTU,Lithuania,2011,simple_mean,2.3
+LTU,Lithuania,2011,weighted_mean,1.59
+LTU,Lithuania,2012,simple_mean,2.28
+LTU,Lithuania,2012,weighted_mean,1.46
+LTU,Lithuania,2013,simple_mean,2.21
+LTU,Lithuania,2013,weighted_mean,1.49
+LTU,Lithuania,2014,simple_mean,2.76
+LTU,Lithuania,2014,weighted_mean,2.03
+LTU,Lithuania,2015,simple_mean,2.73
+LTU,Lithuania,2015,weighted_mean,2.02
+LTU,Lithuania,2016,simple_mean,2.48
+LTU,Lithuania,2016,weighted_mean,2.09
+LTU,Lithuania,2017,simple_mean,2.48
+LTU,Lithuania,2017,weighted_mean,1.96
+LTU,Lithuania,2018,simple_mean,2.46
+LTU,Lithuania,2018,weighted_mean,1.83
+LTU,Lithuania,2019,simple_mean,2.55
+LTU,Lithuania,2019,weighted_mean,1.84
+LTU,Lithuania,2020,simple_mean,1.71
+LTU,Lithuania,2020,weighted_mean,1.48
+LTU,Lithuania,2021,simple_mean,2.24
+LTU,Lithuania,2021,weighted_mean,1.39
+LTU,Lithuania,2022,simple_mean,1.95
+LTU,Lithuania,2022,weighted_mean,1.33
+LVA,Latvia,2010,simple_mean,2.78
+LVA,Latvia,2010,weighted_mean,2.13
+LVA,Latvia,2011,simple_mean,2.3
+LVA,Latvia,2011,weighted_mean,1.59
+LVA,Latvia,2012,simple_mean,2.28
+LVA,Latvia,2012,weighted_mean,1.46
+LVA,Latvia,2013,simple_mean,2.21
+LVA,Latvia,2013,weighted_mean,1.49
+LVA,Latvia,2014,simple_mean,2.76
+LVA,Latvia,2014,weighted_mean,2.03
+LVA,Latvia,2015,simple_mean,2.73
+LVA,Latvia,2015,weighted_mean,2.02
+LVA,Latvia,2016,simple_mean,2.48
+LVA,Latvia,2016,weighted_mean,2.09
+LVA,Latvia,2017,simple_mean,2.48
+LVA,Latvia,2017,weighted_mean,1.96
+LVA,Latvia,2018,simple_mean,2.46
+LVA,Latvia,2018,weighted_mean,1.83
+LVA,Latvia,2019,simple_mean,2.55
+LVA,Latvia,2019,weighted_mean,1.84
+LVA,Latvia,2020,simple_mean,1.71
+LVA,Latvia,2020,weighted_mean,1.48
+LVA,Latvia,2021,simple_mean,2.24
+LVA,Latvia,2021,weighted_mean,1.39
+LVA,Latvia,2022,simple_mean,1.95
+LVA,Latvia,2022,weighted_mean,1.33
+MAC,"Macao SAR, China",2010,simple_mean,0.0
+MAC,"Macao SAR, China",2010,weighted_mean,0.0
+MAC,"Macao SAR, China",2011,simple_mean,0.0
+MAC,"Macao SAR, China",2011,weighted_mean,0.0
+MAC,"Macao SAR, China",2012,simple_mean,0.0
+MAC,"Macao SAR, China",2012,weighted_mean,0.0
+MAC,"Macao SAR, China",2013,simple_mean,0.0
+MAC,"Macao SAR, China",2013,weighted_mean,0.0
+MAC,"Macao SAR, China",2014,simple_mean,0.0
+MAC,"Macao SAR, China",2014,weighted_mean,0.0
+MAC,"Macao SAR, China",2015,simple_mean,0.0
+MAC,"Macao SAR, China",2015,weighted_mean,0.0
+MAC,"Macao SAR, China",2016,simple_mean,0.0
+MAC,"Macao SAR, China",2016,weighted_mean,0.0
+MAC,"Macao SAR, China",2017,simple_mean,0.0
+MAC,"Macao SAR, China",2017,weighted_mean,0.0
+MAC,"Macao SAR, China",2018,simple_mean,0.0
+MAC,"Macao SAR, China",2018,weighted_mean,0.0
+MAC,"Macao SAR, China",2019,simple_mean,0.0
+MAC,"Macao SAR, China",2019,weighted_mean,0.0
+MAC,"Macao SAR, China",2020,simple_mean,0.0
+MAC,"Macao SAR, China",2020,weighted_mean,0.0
+MAC,"Macao SAR, China",2021,simple_mean,0.0
+MAC,"Macao SAR, China",2021,weighted_mean,0.0
+MAC,"Macao SAR, China",2022,simple_mean,0.0
+MAC,"Macao SAR, China",2022,weighted_mean,0.0
+MAR,Morocco,2010,simple_mean,16.97
+MAR,Morocco,2010,weighted_mean,13.01
+MAR,Morocco,2011,simple_mean,14.08
+MAR,Morocco,2011,weighted_mean,11.71
+MAR,Morocco,2012,simple_mean,4.83
+MAR,Morocco,2012,weighted_mean,4.11
+MAR,Morocco,2014,simple_mean,4.32
+MAR,Morocco,2014,weighted_mean,3.02
+MAR,Morocco,2015,simple_mean,4.35
+MAR,Morocco,2015,weighted_mean,3.42
+MAR,Morocco,2016,simple_mean,4.3
+MAR,Morocco,2016,weighted_mean,3.78
+MAR,Morocco,2017,simple_mean,4.34
+MAR,Morocco,2017,weighted_mean,3.86
+MAR,Morocco,2019,simple_mean,4.33
+MAR,Morocco,2019,weighted_mean,3.6
+MAR,Morocco,2020,simple_mean,4.33
+MAR,Morocco,2020,weighted_mean,3.61
+MAR,Morocco,2021,simple_mean,5.73
+MAR,Morocco,2021,weighted_mean,4.23
+MDA,Moldova,2010,simple_mean,4.57
+MDA,Moldova,2010,weighted_mean,2.28
+MDA,Moldova,2011,simple_mean,5.02
+MDA,Moldova,2011,weighted_mean,3.35
+MDA,Moldova,2012,simple_mean,4.55
+MDA,Moldova,2012,weighted_mean,2.61
+MDA,Moldova,2013,simple_mean,8.3
+MDA,Moldova,2013,weighted_mean,5.71
+MDA,Moldova,2014,simple_mean,4.61
+MDA,Moldova,2014,weighted_mean,2.53
+MDA,Moldova,2015,simple_mean,5.41
+MDA,Moldova,2015,weighted_mean,3.39
+MDA,Moldova,2016,simple_mean,5.34
+MDA,Moldova,2016,weighted_mean,3.54
+MDA,Moldova,2020,simple_mean,2.19
+MDA,Moldova,2020,weighted_mean,1.26
+MDA,Moldova,2021,simple_mean,2.34
+MDA,Moldova,2021,weighted_mean,1.2
+MDA,Moldova,2022,simple_mean,2.37
+MDA,Moldova,2022,weighted_mean,1.16
+MDG,Madagascar,2010,simple_mean,10.56
+MDG,Madagascar,2010,weighted_mean,6.32
+MDG,Madagascar,2011,simple_mean,10.93
+MDG,Madagascar,2011,weighted_mean,6.37
+MDG,Madagascar,2012,simple_mean,10.96
+MDG,Madagascar,2012,weighted_mean,6.18
+MDG,Madagascar,2013,simple_mean,10.96
+MDG,Madagascar,2013,weighted_mean,6.39
+MDG,Madagascar,2014,simple_mean,10.69
+MDG,Madagascar,2014,weighted_mean,5.99
+MDG,Madagascar,2015,simple_mean,10.94
+MDG,Madagascar,2015,weighted_mean,9.35
+MDG,Madagascar,2016,simple_mean,10.26
+MDG,Madagascar,2016,weighted_mean,7.86
+MDG,Madagascar,2017,simple_mean,6.91
+MDG,Madagascar,2017,weighted_mean,6.83
+MDG,Madagascar,2018,simple_mean,9.25
+MDG,Madagascar,2018,weighted_mean,7.74
+MDG,Madagascar,2019,simple_mean,8.89
+MDG,Madagascar,2019,weighted_mean,7.54
+MDG,Madagascar,2020,simple_mean,8.27
+MDG,Madagascar,2020,weighted_mean,7.2
+MDG,Madagascar,2021,simple_mean,8.53
+MDG,Madagascar,2021,weighted_mean,7.51
+MDG,Madagascar,2022,simple_mean,10.03
+MDG,Madagascar,2022,weighted_mean,8.74
+MDV,Maldives,2010,simple_mean,21.98
+MDV,Maldives,2010,weighted_mean,19.71
+MDV,Maldives,2011,simple_mean,22.11
+MDV,Maldives,2011,weighted_mean,20.75
+MDV,Maldives,2012,simple_mean,11.09
+MDV,Maldives,2012,weighted_mean,6.45
+MDV,Maldives,2013,simple_mean,10.98
+MDV,Maldives,2013,weighted_mean,6.96
+MDV,Maldives,2014,simple_mean,10.66
+MDV,Maldives,2014,weighted_mean,7.59
+MDV,Maldives,2015,simple_mean,11.58
+MDV,Maldives,2015,weighted_mean,11.13
+MDV,Maldives,2016,simple_mean,11.41
+MDV,Maldives,2016,weighted_mean,11.16
+MDV,Maldives,2017,simple_mean,11.14
+MDV,Maldives,2017,weighted_mean,12.04
+MDV,Maldives,2018,simple_mean,11.69
+MDV,Maldives,2018,weighted_mean,11.39
+MDV,Maldives,2019,simple_mean,13.25
+MDV,Maldives,2019,weighted_mean,18.39
+MDV,Maldives,2020,simple_mean,11.73
+MDV,Maldives,2020,weighted_mean,11.55
+MDV,Maldives,2021,simple_mean,10.43
+MDV,Maldives,2021,weighted_mean,10.55
+MDV,Maldives,2022,simple_mean,9.73
+MDV,Maldives,2022,weighted_mean,11.12
+MEX,Mexico,2010,simple_mean,7.73
+MEX,Mexico,2010,weighted_mean,5.37
+MEX,Mexico,2011,simple_mean,7.49
+MEX,Mexico,2011,weighted_mean,5.37
+MEX,Mexico,2012,simple_mean,6.82
+MEX,Mexico,2012,weighted_mean,5.17
+MEX,Mexico,2013,simple_mean,6.5
+MEX,Mexico,2013,weighted_mean,4.87
+MEX,Mexico,2014,simple_mean,3.02
+MEX,Mexico,2014,weighted_mean,1.02
+MEX,Mexico,2015,simple_mean,6.07
+MEX,Mexico,2015,weighted_mean,4.45
+MEX,Mexico,2016,simple_mean,6.17
+MEX,Mexico,2016,weighted_mean,4.35
+MEX,Mexico,2017,simple_mean,2.97
+MEX,Mexico,2017,weighted_mean,1.24
+MEX,Mexico,2018,simple_mean,3.28
+MEX,Mexico,2018,weighted_mean,1.21
+MEX,Mexico,2022,simple_mean,2.69
+MEX,Mexico,2022,weighted_mean,1.62
+MKD,North Macedonia,2010,simple_mean,3.63
+MKD,North Macedonia,2010,weighted_mean,2.92
+MKD,North Macedonia,2011,simple_mean,3.26
+MKD,North Macedonia,2011,weighted_mean,2.22
+MKD,North Macedonia,2012,simple_mean,3.31
+MKD,North Macedonia,2012,weighted_mean,2.07
+MKD,North Macedonia,2013,simple_mean,8.29
+MKD,North Macedonia,2013,weighted_mean,7.14
+MKD,North Macedonia,2014,simple_mean,3.6
+MKD,North Macedonia,2014,weighted_mean,2.26
+MKD,North Macedonia,2015,simple_mean,3.0
+MKD,North Macedonia,2015,weighted_mean,1.21
+MKD,North Macedonia,2016,simple_mean,6.33
+MKD,North Macedonia,2016,weighted_mean,3.96
+MKD,North Macedonia,2017,simple_mean,3.35
+MKD,North Macedonia,2017,weighted_mean,1.92
+MKD,North Macedonia,2018,simple_mean,3.37
+MKD,North Macedonia,2018,weighted_mean,1.94
+MKD,North Macedonia,2019,simple_mean,3.38
+MKD,North Macedonia,2019,weighted_mean,1.94
+MKD,North Macedonia,2020,simple_mean,3.29
+MKD,North Macedonia,2020,weighted_mean,1.74
+MKD,North Macedonia,2021,simple_mean,3.46
+MKD,North Macedonia,2021,weighted_mean,2.38
+MKD,North Macedonia,2022,simple_mean,3.65
+MKD,North Macedonia,2022,weighted_mean,2.34
+MLI,Mali,2010,simple_mean,12.67
+MLI,Mali,2010,weighted_mean,8.46
+MLI,Mali,2011,simple_mean,12.68
+MLI,Mali,2011,weighted_mean,7.78
+MLI,Mali,2012,simple_mean,12.29
+MLI,Mali,2012,weighted_mean,7.43
+MLI,Mali,2013,simple_mean,12.3
+MLI,Mali,2013,weighted_mean,7.43
+MLI,Mali,2014,simple_mean,12.29
+MLI,Mali,2014,weighted_mean,7.43
+MLI,Mali,2015,simple_mean,11.7
+MLI,Mali,2015,weighted_mean,6.22
+MLI,Mali,2016,simple_mean,11.7
+MLI,Mali,2016,weighted_mean,6.22
+MLI,Mali,2017,simple_mean,12.82
+MLI,Mali,2017,weighted_mean,10.04
+MLI,Mali,2018,simple_mean,12.83
+MLI,Mali,2018,weighted_mean,9.42
+MLI,Mali,2019,simple_mean,11.77
+MLI,Mali,2019,weighted_mean,7.23
+MLI,Mali,2020,simple_mean,12.27
+MLI,Mali,2020,weighted_mean,9.24
+MLI,Mali,2021,simple_mean,11.43
+MLI,Mali,2021,weighted_mean,7.88
+MLI,Mali,2022,simple_mean,12.22
+MLI,Mali,2022,weighted_mean,8.9
+MLT,Malta,2010,simple_mean,2.78
+MLT,Malta,2010,weighted_mean,2.13
+MLT,Malta,2011,simple_mean,2.3
+MLT,Malta,2011,weighted_mean,1.59
+MLT,Malta,2012,simple_mean,2.28
+MLT,Malta,2012,weighted_mean,1.46
+MLT,Malta,2013,simple_mean,2.21
+MLT,Malta,2013,weighted_mean,1.49
+MLT,Malta,2014,simple_mean,2.76
+MLT,Malta,2014,weighted_mean,2.03
+MLT,Malta,2015,simple_mean,2.73
+MLT,Malta,2015,weighted_mean,2.02
+MLT,Malta,2016,simple_mean,2.48
+MLT,Malta,2016,weighted_mean,2.09
+MLT,Malta,2017,simple_mean,2.48
+MLT,Malta,2017,weighted_mean,1.96
+MLT,Malta,2018,simple_mean,2.46
+MLT,Malta,2018,weighted_mean,1.83
+MLT,Malta,2019,simple_mean,2.55
+MLT,Malta,2019,weighted_mean,1.84
+MLT,Malta,2021,simple_mean,2.24
+MLT,Malta,2021,weighted_mean,1.39
+MLT,Malta,2022,simple_mean,1.95
+MLT,Malta,2022,weighted_mean,1.33
+MMR,Myanmar,2010,simple_mean,3.48
+MMR,Myanmar,2010,weighted_mean,2.43
+MMR,Myanmar,2011,simple_mean,3.25
+MMR,Myanmar,2011,weighted_mean,1.99
+MMR,Myanmar,2012,simple_mean,4.77
+MMR,Myanmar,2012,weighted_mean,4.86
+MMR,Myanmar,2013,simple_mean,4.77
+MMR,Myanmar,2013,weighted_mean,4.07
+MMR,Myanmar,2015,simple_mean,2.08
+MMR,Myanmar,2015,weighted_mean,1.72
+MMR,Myanmar,2019,simple_mean,3.68
+MMR,Myanmar,2019,weighted_mean,1.81
+MMR,Myanmar,2021,simple_mean,3.07
+MMR,Myanmar,2021,weighted_mean,1.04
+MMR,Myanmar,2022,simple_mean,2.98
+MMR,Myanmar,2022,weighted_mean,0.82
+MNE,Montenegro,2010,simple_mean,3.36
+MNE,Montenegro,2010,weighted_mean,6.88
+MNE,Montenegro,2011,simple_mean,3.26
+MNE,Montenegro,2011,weighted_mean,6.16
+MNE,Montenegro,2012,simple_mean,2.63
+MNE,Montenegro,2012,weighted_mean,5.79
+MNE,Montenegro,2013,simple_mean,2.11
+MNE,Montenegro,2013,weighted_mean,3.96
+MNE,Montenegro,2014,simple_mean,2.05
+MNE,Montenegro,2014,weighted_mean,3.63
+MNE,Montenegro,2015,simple_mean,2.05
+MNE,Montenegro,2015,weighted_mean,3.69
+MNE,Montenegro,2016,simple_mean,1.78
+MNE,Montenegro,2016,weighted_mean,3.01
+MNE,Montenegro,2017,simple_mean,1.77
+MNE,Montenegro,2017,weighted_mean,3.07
+MNE,Montenegro,2018,simple_mean,1.8
+MNE,Montenegro,2018,weighted_mean,2.84
+MNE,Montenegro,2019,simple_mean,1.51
+MNE,Montenegro,2019,weighted_mean,0.99
+MNE,Montenegro,2020,simple_mean,1.74
+MNE,Montenegro,2020,weighted_mean,2.59
+MNE,Montenegro,2021,simple_mean,1.97
+MNE,Montenegro,2021,weighted_mean,3.19
+MNE,Montenegro,2022,simple_mean,1.88
+MNE,Montenegro,2022,weighted_mean,2.9
+MNG,Mongolia,2010,simple_mean,4.94
+MNG,Mongolia,2010,weighted_mean,5.03
+MNG,Mongolia,2011,simple_mean,4.94
+MNG,Mongolia,2011,weighted_mean,5.03
+MNG,Mongolia,2013,simple_mean,4.94
+MNG,Mongolia,2013,weighted_mean,5.03
+MNG,Mongolia,2015,simple_mean,4.93
+MNG,Mongolia,2015,weighted_mean,4.57
+MNG,Mongolia,2017,simple_mean,5.06
+MNG,Mongolia,2017,weighted_mean,5.52
+MNG,Mongolia,2018,simple_mean,5.04
+MNG,Mongolia,2018,weighted_mean,5.26
+MNG,Mongolia,2019,simple_mean,5.03
+MNG,Mongolia,2019,weighted_mean,5.31
+MNG,Mongolia,2020,simple_mean,5.02
+MNG,Mongolia,2020,weighted_mean,5.3
+MNG,Mongolia,2021,simple_mean,5.04
+MNG,Mongolia,2021,weighted_mean,5.28
+MNG,Mongolia,2022,simple_mean,5.04
+MNG,Mongolia,2022,weighted_mean,5.35
+MOZ,Mozambique,2010,simple_mean,8.77
+MOZ,Mozambique,2010,weighted_mean,4.77
+MOZ,Mozambique,2011,simple_mean,10.75
+MOZ,Mozambique,2011,weighted_mean,7.09
+MOZ,Mozambique,2012,simple_mean,8.76
+MOZ,Mozambique,2012,weighted_mean,4.77
+MOZ,Mozambique,2014,simple_mean,7.45
+MOZ,Mozambique,2014,weighted_mean,4.17
+MOZ,Mozambique,2016,simple_mean,7.16
+MOZ,Mozambique,2016,weighted_mean,3.55
+MOZ,Mozambique,2018,simple_mean,8.96
+MOZ,Mozambique,2018,weighted_mean,4.18
+MOZ,Mozambique,2020,simple_mean,8.94
+MOZ,Mozambique,2020,weighted_mean,4.14
+MOZ,Mozambique,2021,simple_mean,8.84
+MOZ,Mozambique,2021,weighted_mean,4.19
+MRT,Mauritania,2010,simple_mean,9.45
+MRT,Mauritania,2010,weighted_mean,7.94
+MRT,Mauritania,2011,simple_mean,9.36
+MRT,Mauritania,2011,weighted_mean,8.05
+MRT,Mauritania,2014,simple_mean,12.34
+MRT,Mauritania,2014,weighted_mean,8.62
+MRT,Mauritania,2015,simple_mean,12.38
+MRT,Mauritania,2015,weighted_mean,8.67
+MRT,Mauritania,2018,simple_mean,12.55
+MRT,Mauritania,2018,weighted_mean,8.03
+MRT,Mauritania,2019,simple_mean,12.55
+MRT,Mauritania,2019,weighted_mean,8.03
+MRT,Mauritania,2020,simple_mean,13.21
+MRT,Mauritania,2020,weighted_mean,12.19
+MRT,Mauritania,2021,simple_mean,12.53
+MRT,Mauritania,2021,weighted_mean,8.32
+MRT,Mauritania,2022,simple_mean,12.91
+MRT,Mauritania,2022,weighted_mean,8.68
+MUS,Mauritius,2010,simple_mean,2.3
+MUS,Mauritius,2010,weighted_mean,1.13
+MUS,Mauritius,2011,simple_mean,1.8
+MUS,Mauritius,2011,weighted_mean,0.81
+MUS,Mauritius,2012,simple_mean,2.76
+MUS,Mauritius,2012,weighted_mean,0.91
+MUS,Mauritius,2013,simple_mean,2.9
+MUS,Mauritius,2013,weighted_mean,0.98
+MUS,Mauritius,2014,simple_mean,1.78
+MUS,Mauritius,2014,weighted_mean,0.69
+MUS,Mauritius,2015,simple_mean,1.76
+MUS,Mauritius,2015,weighted_mean,0.68
+MUS,Mauritius,2016,simple_mean,1.76
+MUS,Mauritius,2016,weighted_mean,0.79
+MUS,Mauritius,2017,simple_mean,1.25
+MUS,Mauritius,2017,weighted_mean,0.87
+MUS,Mauritius,2018,simple_mean,1.21
+MUS,Mauritius,2018,weighted_mean,0.81
+MUS,Mauritius,2019,simple_mean,1.3
+MUS,Mauritius,2019,weighted_mean,1.1
+MUS,Mauritius,2020,simple_mean,1.18
+MUS,Mauritius,2020,weighted_mean,0.92
+MUS,Mauritius,2021,simple_mean,1.16
+MUS,Mauritius,2021,weighted_mean,1.27
+MUS,Mauritius,2022,simple_mean,1.07
+MUS,Mauritius,2022,weighted_mean,1.2
+MWI,Malawi,2010,simple_mean,11.59
+MWI,Malawi,2010,weighted_mean,6.41
+MWI,Malawi,2011,simple_mean,12.27
+MWI,Malawi,2011,weighted_mean,6.08
+MWI,Malawi,2012,simple_mean,11.51
+MWI,Malawi,2012,weighted_mean,5.73
+MWI,Malawi,2013,simple_mean,8.82
+MWI,Malawi,2013,weighted_mean,3.8
+MWI,Malawi,2014,simple_mean,9.06
+MWI,Malawi,2014,weighted_mean,4.25
+MWI,Malawi,2015,simple_mean,9.05
+MWI,Malawi,2015,weighted_mean,4.24
+MWI,Malawi,2016,simple_mean,9.17
+MWI,Malawi,2016,weighted_mean,4.77
+MWI,Malawi,2019,simple_mean,7.08
+MWI,Malawi,2019,weighted_mean,4.24
+MWI,Malawi,2020,simple_mean,9.46
+MWI,Malawi,2020,weighted_mean,6.18
+MWI,Malawi,2021,simple_mean,9.48
+MWI,Malawi,2021,weighted_mean,5.95
+MYS,Malaysia,2010,simple_mean,5.82
+MYS,Malaysia,2010,weighted_mean,3.12
+MYS,Malaysia,2011,simple_mean,6.61
+MYS,Malaysia,2011,weighted_mean,4.17
+MYS,Malaysia,2012,simple_mean,6.6
+MYS,Malaysia,2012,weighted_mean,4.41
+MYS,Malaysia,2013,simple_mean,6.98
+MYS,Malaysia,2013,weighted_mean,4.44
+MYS,Malaysia,2014,simple_mean,3.37
+MYS,Malaysia,2014,weighted_mean,1.28
+MYS,Malaysia,2016,simple_mean,6.22
+MYS,Malaysia,2016,weighted_mean,4.02
+MYS,Malaysia,2020,simple_mean,5.65
+MYS,Malaysia,2020,weighted_mean,3.6
+MYS,Malaysia,2021,simple_mean,5.61
+MYS,Malaysia,2021,weighted_mean,3.62
+MYS,Malaysia,2022,simple_mean,5.43
+MYS,Malaysia,2022,weighted_mean,3.42
+NAM,Namibia,2010,simple_mean,6.66
+NAM,Namibia,2010,weighted_mean,1.33
+NAM,Namibia,2011,simple_mean,6.38
+NAM,Namibia,2011,weighted_mean,1.07
+NAM,Namibia,2012,simple_mean,6.5
+NAM,Namibia,2012,weighted_mean,0.61
+NAM,Namibia,2013,simple_mean,6.76
+NAM,Namibia,2013,weighted_mean,0.75
+NAM,Namibia,2014,simple_mean,6.66
+NAM,Namibia,2014,weighted_mean,0.7
+NAM,Namibia,2015,simple_mean,6.89
+NAM,Namibia,2015,weighted_mean,0.9
+NAM,Namibia,2016,simple_mean,7.42
+NAM,Namibia,2016,weighted_mean,1.03
+NAM,Namibia,2017,simple_mean,6.05
+NAM,Namibia,2017,weighted_mean,0.91
+NAM,Namibia,2018,simple_mean,6.35
+NAM,Namibia,2018,weighted_mean,1.0
+NAM,Namibia,2019,simple_mean,7.26
+NAM,Namibia,2019,weighted_mean,1.1
+NAM,Namibia,2020,simple_mean,6.66
+NAM,Namibia,2020,weighted_mean,1.26
+NAM,Namibia,2021,simple_mean,6.73
+NAM,Namibia,2021,weighted_mean,1.32
+NAM,Namibia,2022,simple_mean,7.09
+NAM,Namibia,2022,weighted_mean,3.58
+NER,Niger,2010,simple_mean,12.8
+NER,Niger,2010,weighted_mean,10.31
+NER,Niger,2011,simple_mean,13.14
+NER,Niger,2011,weighted_mean,9.7
+NER,Niger,2012,simple_mean,13.13
+NER,Niger,2012,weighted_mean,9.56
+NER,Niger,2013,simple_mean,13.29
+NER,Niger,2013,weighted_mean,10.21
+NER,Niger,2014,simple_mean,13.17
+NER,Niger,2014,weighted_mean,9.28
+NER,Niger,2015,simple_mean,10.73
+NER,Niger,2015,weighted_mean,8.07
+NER,Niger,2016,simple_mean,10.84
+NER,Niger,2016,weighted_mean,8.21
+NER,Niger,2017,simple_mean,13.27
+NER,Niger,2017,weighted_mean,11.92
+NER,Niger,2018,simple_mean,13.08
+NER,Niger,2018,weighted_mean,11.02
+NER,Niger,2019,simple_mean,12.18
+NER,Niger,2019,weighted_mean,9.27
+NER,Niger,2020,simple_mean,10.55
+NER,Niger,2020,weighted_mean,8.06
+NER,Niger,2021,simple_mean,10.48
+NER,Niger,2021,weighted_mean,8.46
+NER,Niger,2022,simple_mean,10.74
+NER,Niger,2022,weighted_mean,8.36
+NGA,Nigeria,2010,simple_mean,11.06
+NGA,Nigeria,2010,weighted_mean,10.7
+NGA,Nigeria,2011,simple_mean,11.16
+NGA,Nigeria,2011,weighted_mean,10.15
+NGA,Nigeria,2013,simple_mean,11.35
+NGA,Nigeria,2013,weighted_mean,10.07
+NGA,Nigeria,2014,simple_mean,11.76
+NGA,Nigeria,2014,weighted_mean,11.34
+NGA,Nigeria,2015,simple_mean,11.27
+NGA,Nigeria,2015,weighted_mean,8.22
+NGA,Nigeria,2016,simple_mean,11.48
+NGA,Nigeria,2016,weighted_mean,8.52
+NGA,Nigeria,2020,simple_mean,12.75
+NGA,Nigeria,2020,weighted_mean,12.37
+NGA,Nigeria,2021,simple_mean,12.7
+NGA,Nigeria,2021,weighted_mean,12.2
+NGA,Nigeria,2022,simple_mean,11.9
+NGA,Nigeria,2022,weighted_mean,9.34
+NIC,Nicaragua,2010,simple_mean,4.15
+NIC,Nicaragua,2010,weighted_mean,2.1
+NIC,Nicaragua,2011,simple_mean,4.39
+NIC,Nicaragua,2011,weighted_mean,2.88
+NIC,Nicaragua,2012,simple_mean,4.3
+NIC,Nicaragua,2012,weighted_mean,2.87
+NIC,Nicaragua,2013,simple_mean,3.92
+NIC,Nicaragua,2013,weighted_mean,1.74
+NIC,Nicaragua,2014,simple_mean,3.86
+NIC,Nicaragua,2014,weighted_mean,1.95
+NIC,Nicaragua,2015,simple_mean,3.79
+NIC,Nicaragua,2015,weighted_mean,1.93
+NIC,Nicaragua,2016,simple_mean,3.57
+NIC,Nicaragua,2016,weighted_mean,2.17
+NIC,Nicaragua,2017,simple_mean,3.48
+NIC,Nicaragua,2017,weighted_mean,2.33
+NIC,Nicaragua,2018,simple_mean,3.33
+NIC,Nicaragua,2018,weighted_mean,1.95
+NIC,Nicaragua,2019,simple_mean,3.19
+NIC,Nicaragua,2019,weighted_mean,1.86
+NIC,Nicaragua,2020,simple_mean,3.26
+NIC,Nicaragua,2020,weighted_mean,1.84
+NIC,Nicaragua,2021,simple_mean,3.04
+NIC,Nicaragua,2021,weighted_mean,1.96
+NIC,Nicaragua,2022,simple_mean,2.98
+NIC,Nicaragua,2022,weighted_mean,2.04
+NLD,Netherlands,2010,simple_mean,2.78
+NLD,Netherlands,2010,weighted_mean,2.13
+NLD,Netherlands,2011,simple_mean,2.3
+NLD,Netherlands,2011,weighted_mean,1.59
+NLD,Netherlands,2012,simple_mean,2.28
+NLD,Netherlands,2012,weighted_mean,1.46
+NLD,Netherlands,2013,simple_mean,2.21
+NLD,Netherlands,2013,weighted_mean,1.49
+NLD,Netherlands,2014,simple_mean,2.76
+NLD,Netherlands,2014,weighted_mean,2.03
+NLD,Netherlands,2015,simple_mean,2.73
+NLD,Netherlands,2015,weighted_mean,2.02
+NLD,Netherlands,2016,simple_mean,2.48
+NLD,Netherlands,2016,weighted_mean,2.09
+NLD,Netherlands,2017,simple_mean,2.48
+NLD,Netherlands,2017,weighted_mean,1.96
+NLD,Netherlands,2018,simple_mean,2.46
+NLD,Netherlands,2018,weighted_mean,1.83
+NLD,Netherlands,2019,simple_mean,2.55
+NLD,Netherlands,2019,weighted_mean,1.84
+NLD,Netherlands,2020,simple_mean,1.71
+NLD,Netherlands,2020,weighted_mean,1.48
+NLD,Netherlands,2021,simple_mean,2.24
+NLD,Netherlands,2021,weighted_mean,1.39
+NLD,Netherlands,2022,simple_mean,1.95
+NLD,Netherlands,2022,weighted_mean,1.33
+NOR,Norway,2010,simple_mean,4.02
+NOR,Norway,2010,weighted_mean,3.04
+NOR,Norway,2011,simple_mean,4.13
+NOR,Norway,2011,weighted_mean,3.35
+NOR,Norway,2012,simple_mean,4.23
+NOR,Norway,2012,weighted_mean,3.57
+NOR,Norway,2013,simple_mean,4.12
+NOR,Norway,2013,weighted_mean,3.82
+NOR,Norway,2014,simple_mean,3.84
+NOR,Norway,2014,weighted_mean,3.0
+NOR,Norway,2015,simple_mean,3.94
+NOR,Norway,2015,weighted_mean,3.52
+NOR,Norway,2016,simple_mean,3.69
+NOR,Norway,2016,weighted_mean,3.41
+NOR,Norway,2017,simple_mean,3.62
+NOR,Norway,2017,weighted_mean,3.13
+NOR,Norway,2018,simple_mean,3.51
+NOR,Norway,2018,weighted_mean,3.2
+NOR,Norway,2019,simple_mean,3.24
+NOR,Norway,2019,weighted_mean,2.62
+NOR,Norway,2020,simple_mean,3.27
+NOR,Norway,2020,weighted_mean,2.8
+NOR,Norway,2021,simple_mean,3.49
+NOR,Norway,2021,weighted_mean,3.0
+NOR,Norway,2022,simple_mean,2.57
+NOR,Norway,2022,weighted_mean,2.31
+NPL,Nepal,2010,simple_mean,12.98
+NPL,Nepal,2010,weighted_mean,13.05
+NPL,Nepal,2011,simple_mean,13.15
+NPL,Nepal,2011,weighted_mean,12.45
+NPL,Nepal,2012,simple_mean,12.85
+NPL,Nepal,2012,weighted_mean,12.45
+NPL,Nepal,2013,simple_mean,11.82
+NPL,Nepal,2013,weighted_mean,15.04
+NPL,Nepal,2014,simple_mean,12.66
+NPL,Nepal,2014,weighted_mean,10.55
+NPL,Nepal,2015,simple_mean,12.63
+NPL,Nepal,2015,weighted_mean,12.31
+NPL,Nepal,2016,simple_mean,12.65
+NPL,Nepal,2016,weighted_mean,12.35
+NPL,Nepal,2018,simple_mean,12.79
+NPL,Nepal,2018,weighted_mean,12.36
+NPL,Nepal,2019,simple_mean,20.2
+NPL,Nepal,2019,weighted_mean,14.22
+NPL,Nepal,2020,simple_mean,12.1
+NPL,Nepal,2020,weighted_mean,11.6
+NPL,Nepal,2021,simple_mean,13.1
+NPL,Nepal,2021,weighted_mean,11.99
+NPL,Nepal,2022,simple_mean,13.64
+NPL,Nepal,2022,weighted_mean,11.2
+NRU,Naoero,2016,simple_mean,11.73
+NRU,Naoero,2016,weighted_mean,11.69
+NRU,Naoero,2017,simple_mean,12.5
+NRU,Naoero,2017,weighted_mean,11.27
+NRU,Naoero,2018,simple_mean,14.9
+NRU,Naoero,2018,weighted_mean,10.51
+NRU,Naoero,2019,simple_mean,19.51
+NRU,Naoero,2019,weighted_mean,15.59
+NRU,Naoero,2020,simple_mean,17.59
+NRU,Naoero,2020,weighted_mean,14.39
+NRU,Naoero,2021,simple_mean,16.27
+NRU,Naoero,2021,weighted_mean,14.07
+NZL,New Zealand,2010,simple_mean,4.23
+NZL,New Zealand,2010,weighted_mean,5.53
+NZL,New Zealand,2011,simple_mean,2.86
+NZL,New Zealand,2011,weighted_mean,2.11
+NZL,New Zealand,2012,simple_mean,3.0
+NZL,New Zealand,2012,weighted_mean,2.32
+NZL,New Zealand,2013,simple_mean,2.37
+NZL,New Zealand,2013,weighted_mean,1.38
+NZL,New Zealand,2014,simple_mean,2.18
+NZL,New Zealand,2014,weighted_mean,1.31
+NZL,New Zealand,2015,simple_mean,2.17
+NZL,New Zealand,2015,weighted_mean,1.32
+NZL,New Zealand,2016,simple_mean,2.13
+NZL,New Zealand,2016,weighted_mean,1.27
+NZL,New Zealand,2017,simple_mean,2.13
+NZL,New Zealand,2017,weighted_mean,1.35
+NZL,New Zealand,2019,simple_mean,2.01
+NZL,New Zealand,2019,weighted_mean,0.91
+NZL,New Zealand,2020,simple_mean,1.94
+NZL,New Zealand,2020,weighted_mean,0.85
+NZL,New Zealand,2021,simple_mean,1.91
+NZL,New Zealand,2021,weighted_mean,0.86
+NZL,New Zealand,2022,simple_mean,2.27
+NZL,New Zealand,2022,weighted_mean,1.7
+OMN,Oman,2012,simple_mean,3.41
+OMN,Oman,2012,weighted_mean,2.34
+OMN,Oman,2013,simple_mean,3.26
+OMN,Oman,2013,weighted_mean,2.45
+OMN,Oman,2014,simple_mean,3.2
+OMN,Oman,2014,weighted_mean,2.41
+OMN,Oman,2015,simple_mean,3.53
+OMN,Oman,2015,weighted_mean,1.9
+OMN,Oman,2016,simple_mean,3.56
+OMN,Oman,2016,weighted_mean,1.46
+OMN,Oman,2017,simple_mean,3.66
+OMN,Oman,2017,weighted_mean,1.73
+OMN,Oman,2018,simple_mean,3.67
+OMN,Oman,2018,weighted_mean,1.73
+OMN,Oman,2019,simple_mean,3.27
+OMN,Oman,2019,weighted_mean,1.71
+OMN,Oman,2020,simple_mean,3.24
+OMN,Oman,2020,weighted_mean,1.71
+OMN,Oman,2021,simple_mean,3.12
+OMN,Oman,2021,weighted_mean,2.0
+OMN,Oman,2022,simple_mean,3.18
+OMN,Oman,2022,weighted_mean,2.14
+PAK,Pakistan,2010,simple_mean,14.79
+PAK,Pakistan,2010,weighted_mean,10.2
+PAK,Pakistan,2011,simple_mean,14.39
+PAK,Pakistan,2011,weighted_mean,9.02
+PAK,Pakistan,2012,simple_mean,14.14
+PAK,Pakistan,2012,weighted_mean,9.02
+PAK,Pakistan,2013,simple_mean,14.65
+PAK,Pakistan,2013,weighted_mean,9.41
+PAK,Pakistan,2014,simple_mean,13.63
+PAK,Pakistan,2014,weighted_mean,8.92
+PAK,Pakistan,2015,simple_mean,12.73
+PAK,Pakistan,2015,weighted_mean,9.58
+PAK,Pakistan,2016,simple_mean,12.55
+PAK,Pakistan,2016,weighted_mean,10.09
+PAK,Pakistan,2018,simple_mean,12.58
+PAK,Pakistan,2018,weighted_mean,9.45
+PAK,Pakistan,2019,simple_mean,12.55
+PAK,Pakistan,2019,weighted_mean,8.69
+PAK,Pakistan,2020,simple_mean,11.7
+PAK,Pakistan,2020,weighted_mean,8.67
+PAK,Pakistan,2021,simple_mean,11.65
+PAK,Pakistan,2021,weighted_mean,9.03
+PAK,Pakistan,2022,simple_mean,10.97
+PAK,Pakistan,2022,weighted_mean,7.61
+PAN,Panama,2010,simple_mean,7.48
+PAN,Panama,2010,weighted_mean,6.93
+PAN,Panama,2011,simple_mean,7.3
+PAN,Panama,2011,weighted_mean,5.76
+PAN,Panama,2012,simple_mean,7.28
+PAN,Panama,2012,weighted_mean,6.13
+PAN,Panama,2013,simple_mean,6.93
+PAN,Panama,2013,weighted_mean,6.08
+PAN,Panama,2015,simple_mean,7.37
+PAN,Panama,2015,weighted_mean,5.41
+PAN,Panama,2020,simple_mean,6.19
+PAN,Panama,2020,weighted_mean,5.77
+PAN,Panama,2021,simple_mean,5.99
+PAN,Panama,2021,weighted_mean,6.43
+PAN,Panama,2022,simple_mean,5.93
+PAN,Panama,2022,weighted_mean,5.93
+PER,Peru,2010,simple_mean,4.74
+PER,Peru,2010,weighted_mean,2.52
+PER,Peru,2011,simple_mean,3.12
+PER,Peru,2011,weighted_mean,1.51
+PER,Peru,2013,simple_mean,2.88
+PER,Peru,2013,weighted_mean,1.52
+PER,Peru,2014,simple_mean,2.8
+PER,Peru,2014,weighted_mean,1.43
+PER,Peru,2015,simple_mean,2.81
+PER,Peru,2015,weighted_mean,1.8
+PER,Peru,2017,simple_mean,1.38
+PER,Peru,2017,weighted_mean,0.8
+PER,Peru,2018,simple_mean,1.25
+PER,Peru,2018,weighted_mean,0.71
+PER,Peru,2019,simple_mean,1.27
+PER,Peru,2019,weighted_mean,0.73
+PER,Peru,2020,simple_mean,1.14
+PER,Peru,2020,weighted_mean,0.66
+PER,Peru,2021,simple_mean,1.08
+PER,Peru,2021,weighted_mean,0.65
+PER,Peru,2022,simple_mean,1.1
+PER,Peru,2022,weighted_mean,0.66
+PHL,Philippines,2010,simple_mean,5.05
+PHL,Philippines,2010,weighted_mean,3.96
+PHL,Philippines,2011,simple_mean,3.98
+PHL,Philippines,2011,weighted_mean,1.98
+PHL,Philippines,2012,simple_mean,3.9
+PHL,Philippines,2012,weighted_mean,1.85
+PHL,Philippines,2013,simple_mean,3.86
+PHL,Philippines,2013,weighted_mean,1.86
+PHL,Philippines,2015,simple_mean,3.8
+PHL,Philippines,2015,weighted_mean,1.75
+PHL,Philippines,2016,simple_mean,4.91
+PHL,Philippines,2016,weighted_mean,4.17
+PHL,Philippines,2017,simple_mean,3.7
+PHL,Philippines,2017,weighted_mean,1.66
+PHL,Philippines,2018,simple_mean,4.04
+PHL,Philippines,2018,weighted_mean,2.11
+PHL,Philippines,2019,simple_mean,3.54
+PHL,Philippines,2019,weighted_mean,1.68
+PHL,Philippines,2020,simple_mean,3.42
+PHL,Philippines,2020,weighted_mean,1.67
+PHL,Philippines,2021,simple_mean,4.01
+PHL,Philippines,2021,weighted_mean,1.73
+PHL,Philippines,2022,simple_mean,3.94
+PHL,Philippines,2022,weighted_mean,1.76
+PLW,Palau,2010,simple_mean,5.04
+PLW,Palau,2010,weighted_mean,6.76
+PLW,Palau,2011,simple_mean,4.83
+PLW,Palau,2011,weighted_mean,6.54
+PLW,Palau,2012,simple_mean,4.75
+PLW,Palau,2012,weighted_mean,6.4
+PLW,Palau,2015,simple_mean,5.07
+PLW,Palau,2015,weighted_mean,7.69
+PLW,Palau,2016,simple_mean,5.47
+PLW,Palau,2016,weighted_mean,7.8
+PLW,Palau,2017,simple_mean,14.14
+PLW,Palau,2017,weighted_mean,29.88
+PLW,Palau,2018,simple_mean,15.56
+PLW,Palau,2018,weighted_mean,34.63
+PLW,Palau,2019,simple_mean,21.42
+PLW,Palau,2019,weighted_mean,118.21
+PLW,Palau,2020,simple_mean,6.78
+PLW,Palau,2020,weighted_mean,9.6
+PLW,Palau,2021,simple_mean,6.8
+PLW,Palau,2021,weighted_mean,9.49
+PNG,Papua New Guinea,2010,simple_mean,5.12
+PNG,Papua New Guinea,2010,weighted_mean,2.67
+PNG,Papua New Guinea,2012,simple_mean,4.71
+PNG,Papua New Guinea,2012,weighted_mean,2.57
+PNG,Papua New Guinea,2013,simple_mean,4.72
+PNG,Papua New Guinea,2013,weighted_mean,2.59
+PNG,Papua New Guinea,2018,simple_mean,8.28
+PNG,Papua New Guinea,2018,weighted_mean,4.58
+PNG,Papua New Guinea,2019,simple_mean,11.28
+PNG,Papua New Guinea,2019,weighted_mean,7.75
+PNG,Papua New Guinea,2020,simple_mean,4.57
+PNG,Papua New Guinea,2020,weighted_mean,3.63
+PNG,Papua New Guinea,2021,simple_mean,4.34
+PNG,Papua New Guinea,2021,weighted_mean,3.58
+POL,Poland,2010,simple_mean,2.78
+POL,Poland,2010,weighted_mean,2.13
+POL,Poland,2011,simple_mean,2.3
+POL,Poland,2011,weighted_mean,1.59
+POL,Poland,2012,simple_mean,2.28
+POL,Poland,2012,weighted_mean,1.46
+POL,Poland,2013,simple_mean,2.21
+POL,Poland,2013,weighted_mean,1.49
+POL,Poland,2014,simple_mean,2.76
+POL,Poland,2014,weighted_mean,2.03
+POL,Poland,2015,simple_mean,2.73
+POL,Poland,2015,weighted_mean,2.02
+POL,Poland,2016,simple_mean,2.48
+POL,Poland,2016,weighted_mean,2.09
+POL,Poland,2017,simple_mean,2.48
+POL,Poland,2017,weighted_mean,1.96
+POL,Poland,2018,simple_mean,2.46
+POL,Poland,2018,weighted_mean,1.83
+POL,Poland,2019,simple_mean,2.55
+POL,Poland,2019,weighted_mean,1.84
+POL,Poland,2020,simple_mean,1.71
+POL,Poland,2020,weighted_mean,1.48
+POL,Poland,2021,simple_mean,2.24
+POL,Poland,2021,weighted_mean,1.39
+POL,Poland,2022,simple_mean,1.95
+POL,Poland,2022,weighted_mean,1.33
+PRT,Portugal,2010,simple_mean,2.78
+PRT,Portugal,2010,weighted_mean,2.13
+PRT,Portugal,2011,simple_mean,2.3
+PRT,Portugal,2011,weighted_mean,1.59
+PRT,Portugal,2012,simple_mean,2.28
+PRT,Portugal,2012,weighted_mean,1.46
+PRT,Portugal,2013,simple_mean,2.21
+PRT,Portugal,2013,weighted_mean,1.49
+PRT,Portugal,2014,simple_mean,2.76
+PRT,Portugal,2014,weighted_mean,2.03
+PRT,Portugal,2015,simple_mean,2.73
+PRT,Portugal,2015,weighted_mean,2.02
+PRT,Portugal,2016,simple_mean,2.48
+PRT,Portugal,2016,weighted_mean,2.09
+PRT,Portugal,2017,simple_mean,2.48
+PRT,Portugal,2017,weighted_mean,1.96
+PRT,Portugal,2018,simple_mean,2.46
+PRT,Portugal,2018,weighted_mean,1.83
+PRT,Portugal,2019,simple_mean,2.55
+PRT,Portugal,2019,weighted_mean,1.84
+PRT,Portugal,2020,simple_mean,1.71
+PRT,Portugal,2020,weighted_mean,1.48
+PRT,Portugal,2021,simple_mean,2.24
+PRT,Portugal,2021,weighted_mean,1.39
+PRT,Portugal,2022,simple_mean,1.95
+PRT,Portugal,2022,weighted_mean,1.33
+PRY,Paraguay,2010,simple_mean,8.33
+PRY,Paraguay,2010,weighted_mean,3.95
+PRY,Paraguay,2011,simple_mean,8.4
+PRY,Paraguay,2011,weighted_mean,4.27
+PRY,Paraguay,2012,simple_mean,8.34
+PRY,Paraguay,2012,weighted_mean,4.18
+PRY,Paraguay,2013,simple_mean,8.24
+PRY,Paraguay,2013,weighted_mean,4.42
+PRY,Paraguay,2014,simple_mean,8.14
+PRY,Paraguay,2014,weighted_mean,4.2
+PRY,Paraguay,2015,simple_mean,8.1
+PRY,Paraguay,2015,weighted_mean,4.43
+PRY,Paraguay,2016,simple_mean,8.28
+PRY,Paraguay,2016,weighted_mean,4.21
+PRY,Paraguay,2017,simple_mean,8.11
+PRY,Paraguay,2017,weighted_mean,4.8
+PRY,Paraguay,2018,simple_mean,8.14
+PRY,Paraguay,2018,weighted_mean,4.98
+PRY,Paraguay,2019,simple_mean,8.14
+PRY,Paraguay,2019,weighted_mean,4.98
+PRY,Paraguay,2020,simple_mean,7.46
+PRY,Paraguay,2020,weighted_mean,4.05
+PRY,Paraguay,2021,simple_mean,8.11
+PRY,Paraguay,2021,weighted_mean,4.49
+PRY,Paraguay,2022,simple_mean,8.27
+PRY,Paraguay,2022,weighted_mean,4.63
+PSE,West Bank and Gaza,2013,simple_mean,2.27
+PSE,West Bank and Gaza,2013,weighted_mean,3.34
+PSE,West Bank and Gaza,2014,simple_mean,2.37
+PSE,West Bank and Gaza,2014,weighted_mean,3.33
+PSE,West Bank and Gaza,2015,simple_mean,2.48
+PSE,West Bank and Gaza,2015,weighted_mean,2.15
+PSE,West Bank and Gaza,2016,simple_mean,2.45
+PSE,West Bank and Gaza,2016,weighted_mean,1.12
+PSE,West Bank and Gaza,2017,simple_mean,1.86
+PSE,West Bank and Gaza,2017,weighted_mean,2.18
+PYF,French Polynesia,2011,simple_mean,6.7
+PYF,French Polynesia,2011,weighted_mean,4.21
+PYF,French Polynesia,2012,simple_mean,5.84
+PYF,French Polynesia,2012,weighted_mean,3.89
+PYF,French Polynesia,2013,simple_mean,5.74
+PYF,French Polynesia,2013,weighted_mean,3.99
+PYF,French Polynesia,2014,simple_mean,5.73
+PYF,French Polynesia,2014,weighted_mean,3.99
+PYF,French Polynesia,2015,simple_mean,7.53
+PYF,French Polynesia,2015,weighted_mean,5.08
+PYF,French Polynesia,2016,simple_mean,7.48
+PYF,French Polynesia,2016,weighted_mean,5.36
+PYF,French Polynesia,2017,simple_mean,6.6
+PYF,French Polynesia,2017,weighted_mean,5.05
+PYF,French Polynesia,2018,simple_mean,6.6
+PYF,French Polynesia,2018,weighted_mean,5.05
+PYF,French Polynesia,2019,simple_mean,6.56
+PYF,French Polynesia,2019,weighted_mean,4.62
+PYF,French Polynesia,2020,simple_mean,6.88
+PYF,French Polynesia,2020,weighted_mean,4.83
+PYF,French Polynesia,2021,simple_mean,7.62
+PYF,French Polynesia,2021,weighted_mean,5.75
+QAT,Qatar,2010,simple_mean,4.78
+QAT,Qatar,2010,weighted_mean,4.42
+QAT,Qatar,2011,simple_mean,4.78
+QAT,Qatar,2011,weighted_mean,4.42
+QAT,Qatar,2012,simple_mean,4.21
+QAT,Qatar,2012,weighted_mean,4.0
+QAT,Qatar,2013,simple_mean,4.24
+QAT,Qatar,2013,weighted_mean,4.1
+QAT,Qatar,2014,simple_mean,3.84
+QAT,Qatar,2014,weighted_mean,3.42
+QAT,Qatar,2015,simple_mean,3.68
+QAT,Qatar,2015,weighted_mean,3.37
+QAT,Qatar,2016,simple_mean,3.68
+QAT,Qatar,2016,weighted_mean,3.37
+QAT,Qatar,2017,simple_mean,4.0
+QAT,Qatar,2017,weighted_mean,4.22
+QAT,Qatar,2018,simple_mean,3.98
+QAT,Qatar,2018,weighted_mean,3.68
+QAT,Qatar,2019,simple_mean,4.13
+QAT,Qatar,2019,weighted_mean,3.47
+QAT,Qatar,2020,simple_mean,3.92
+QAT,Qatar,2020,weighted_mean,3.55
+QAT,Qatar,2021,simple_mean,3.95
+QAT,Qatar,2021,weighted_mean,3.53
+QAT,Qatar,2022,simple_mean,3.98
+QAT,Qatar,2022,weighted_mean,3.69
+ROU,Romania,2010,simple_mean,2.78
+ROU,Romania,2010,weighted_mean,2.13
+ROU,Romania,2011,simple_mean,2.3
+ROU,Romania,2011,weighted_mean,1.59
+ROU,Romania,2012,simple_mean,2.28
+ROU,Romania,2012,weighted_mean,1.46
+ROU,Romania,2013,simple_mean,2.21
+ROU,Romania,2013,weighted_mean,1.49
+ROU,Romania,2014,simple_mean,2.76
+ROU,Romania,2014,weighted_mean,2.03
+ROU,Romania,2015,simple_mean,2.73
+ROU,Romania,2015,weighted_mean,2.02
+ROU,Romania,2016,simple_mean,2.48
+ROU,Romania,2016,weighted_mean,2.09
+ROU,Romania,2017,simple_mean,2.48
+ROU,Romania,2017,weighted_mean,1.96
+ROU,Romania,2018,simple_mean,2.46
+ROU,Romania,2018,weighted_mean,1.83
+ROU,Romania,2019,simple_mean,2.55
+ROU,Romania,2019,weighted_mean,1.84
+ROU,Romania,2020,simple_mean,1.71
+ROU,Romania,2020,weighted_mean,1.48
+ROU,Romania,2021,simple_mean,2.24
+ROU,Romania,2021,weighted_mean,1.39
+ROU,Romania,2022,simple_mean,1.95
+ROU,Romania,2022,weighted_mean,1.33
+RUS,Russian Federation,2010,simple_mean,7.11
+RUS,Russian Federation,2010,weighted_mean,5.2
+RUS,Russian Federation,2011,simple_mean,8.59
+RUS,Russian Federation,2011,weighted_mean,7.24
+RUS,Russian Federation,2012,simple_mean,8.28
+RUS,Russian Federation,2012,weighted_mean,6.84
+RUS,Russian Federation,2013,simple_mean,8.05
+RUS,Russian Federation,2013,weighted_mean,6.21
+RUS,Russian Federation,2014,simple_mean,7.34
+RUS,Russian Federation,2014,weighted_mean,5.37
+RUS,Russian Federation,2015,simple_mean,5.33
+RUS,Russian Federation,2015,weighted_mean,3.08
+RUS,Russian Federation,2016,simple_mean,5.34
+RUS,Russian Federation,2016,weighted_mean,3.62
+RUS,Russian Federation,2017,simple_mean,5.06
+RUS,Russian Federation,2017,weighted_mean,3.61
+RUS,Russian Federation,2018,simple_mean,4.92
+RUS,Russian Federation,2018,weighted_mean,3.51
+RUS,Russian Federation,2019,simple_mean,6.86
+RUS,Russian Federation,2019,weighted_mean,5.34
+RUS,Russian Federation,2020,simple_mean,5.01
+RUS,Russian Federation,2020,weighted_mean,4.07
+RUS,Russian Federation,2021,simple_mean,5.51
+RUS,Russian Federation,2021,weighted_mean,4.17
+RWA,Rwanda,2010,simple_mean,11.19
+RWA,Rwanda,2010,weighted_mean,8.03
+RWA,Rwanda,2011,simple_mean,10.28
+RWA,Rwanda,2011,weighted_mean,6.82
+RWA,Rwanda,2012,simple_mean,10.77
+RWA,Rwanda,2012,weighted_mean,9.41
+RWA,Rwanda,2013,simple_mean,11.11
+RWA,Rwanda,2013,weighted_mean,8.7
+RWA,Rwanda,2014,simple_mean,11.1
+RWA,Rwanda,2014,weighted_mean,8.9
+RWA,Rwanda,2015,simple_mean,11.18
+RWA,Rwanda,2015,weighted_mean,9.75
+RWA,Rwanda,2016,simple_mean,11.5
+RWA,Rwanda,2016,weighted_mean,7.33
+RWA,Rwanda,2018,simple_mean,11.26
+RWA,Rwanda,2018,weighted_mean,4.08
+RWA,Rwanda,2019,simple_mean,11.64
+RWA,Rwanda,2019,weighted_mean,9.55
+RWA,Rwanda,2020,simple_mean,11.69
+RWA,Rwanda,2020,weighted_mean,10.19
+RWA,Rwanda,2021,simple_mean,11.9
+RWA,Rwanda,2021,weighted_mean,11.97
+RWA,Rwanda,2022,simple_mean,11.87
+RWA,Rwanda,2022,weighted_mean,11.11
+SAU,Saudi Arabia,2011,simple_mean,4.83
+SAU,Saudi Arabia,2011,weighted_mean,4.16
+SAU,Saudi Arabia,2012,simple_mean,4.15
+SAU,Saudi Arabia,2012,weighted_mean,3.57
+SAU,Saudi Arabia,2013,simple_mean,4.15
+SAU,Saudi Arabia,2013,weighted_mean,3.57
+SAU,Saudi Arabia,2014,simple_mean,4.03
+SAU,Saudi Arabia,2014,weighted_mean,3.39
+SAU,Saudi Arabia,2015,simple_mean,5.08
+SAU,Saudi Arabia,2015,weighted_mean,4.45
+SAU,Saudi Arabia,2017,simple_mean,4.54
+SAU,Saudi Arabia,2017,weighted_mean,4.85
+SAU,Saudi Arabia,2020,simple_mean,4.7
+SAU,Saudi Arabia,2020,weighted_mean,4.23
+SAU,Saudi Arabia,2022,simple_mean,5.96
+SAU,Saudi Arabia,2022,weighted_mean,5.4
+SDN,Sudan,2010,simple_mean,12.67
+SDN,Sudan,2010,weighted_mean,12.9
+SDN,Sudan,2011,simple_mean,12.56
+SDN,Sudan,2011,weighted_mean,11.95
+SDN,Sudan,2012,simple_mean,12.09
+SDN,Sudan,2012,weighted_mean,12.12
+SDN,Sudan,2013,simple_mean,12.16
+SDN,Sudan,2013,weighted_mean,12.14
+SDN,Sudan,2017,simple_mean,14.28
+SDN,Sudan,2017,weighted_mean,14.01
+SDN,Sudan,2020,simple_mean,0.0
+SDN,Sudan,2020,weighted_mean,0.0
+SDN,Sudan,2021,simple_mean,0.0
+SDN,Sudan,2021,weighted_mean,0.0
+SEN,Senegal,2010,simple_mean,13.42
+SEN,Senegal,2010,weighted_mean,8.85
+SEN,Senegal,2011,simple_mean,13.32
+SEN,Senegal,2011,weighted_mean,8.51
+SEN,Senegal,2012,simple_mean,13.13
+SEN,Senegal,2012,weighted_mean,8.08
+SEN,Senegal,2013,simple_mean,13.13
+SEN,Senegal,2013,weighted_mean,8.08
+SEN,Senegal,2014,simple_mean,13.18
+SEN,Senegal,2014,weighted_mean,8.46
+SEN,Senegal,2015,simple_mean,12.95
+SEN,Senegal,2015,weighted_mean,8.62
+SEN,Senegal,2016,simple_mean,12.96
+SEN,Senegal,2016,weighted_mean,8.75
+SEN,Senegal,2017,simple_mean,13.17
+SEN,Senegal,2017,weighted_mean,12.3
+SEN,Senegal,2018,simple_mean,12.96
+SEN,Senegal,2018,weighted_mean,11.52
+SEN,Senegal,2019,simple_mean,12.78
+SEN,Senegal,2019,weighted_mean,9.12
+SEN,Senegal,2020,simple_mean,12.8
+SEN,Senegal,2020,weighted_mean,9.07
+SEN,Senegal,2021,simple_mean,12.88
+SEN,Senegal,2021,weighted_mean,8.88
+SEN,Senegal,2022,simple_mean,12.75
+SEN,Senegal,2022,weighted_mean,8.4
+SGP,Singapore,2010,simple_mean,0.17
+SGP,Singapore,2010,weighted_mean,0.05
+SGP,Singapore,2011,simple_mean,0.28
+SGP,Singapore,2011,weighted_mean,0.16
+SGP,Singapore,2012,simple_mean,0.21
+SGP,Singapore,2012,weighted_mean,0.06
+SGP,Singapore,2013,simple_mean,0.21
+SGP,Singapore,2013,weighted_mean,0.07
+SGP,Singapore,2014,simple_mean,0.2
+SGP,Singapore,2014,weighted_mean,0.07
+SGP,Singapore,2015,simple_mean,0.2
+SGP,Singapore,2015,weighted_mean,0.07
+SGP,Singapore,2016,simple_mean,0.21
+SGP,Singapore,2016,weighted_mean,0.07
+SGP,Singapore,2017,simple_mean,0.19
+SGP,Singapore,2017,weighted_mean,0.07
+SGP,Singapore,2018,simple_mean,0.58
+SGP,Singapore,2018,weighted_mean,0.24
+SGP,Singapore,2019,simple_mean,1.2
+SGP,Singapore,2019,weighted_mean,0.39
+SGP,Singapore,2020,simple_mean,0.17
+SGP,Singapore,2020,weighted_mean,0.05
+SGP,Singapore,2021,simple_mean,0.08
+SGP,Singapore,2021,weighted_mean,0.0
+SGP,Singapore,2022,simple_mean,0.05
+SGP,Singapore,2022,weighted_mean,0.0
+SLB,Solomon Islands,2015,simple_mean,10.72
+SLB,Solomon Islands,2015,weighted_mean,35.65
+SLB,Solomon Islands,2016,simple_mean,10.78
+SLB,Solomon Islands,2016,weighted_mean,14.08
+SLB,Solomon Islands,2017,simple_mean,10.09
+SLB,Solomon Islands,2017,weighted_mean,18.49
+SLB,Solomon Islands,2018,simple_mean,12.24
+SLB,Solomon Islands,2018,weighted_mean,30.28
+SLB,Solomon Islands,2019,simple_mean,16.85
+SLB,Solomon Islands,2019,weighted_mean,17.52
+SLB,Solomon Islands,2020,simple_mean,11.86
+SLB,Solomon Islands,2020,weighted_mean,13.62
+SLB,Solomon Islands,2021,simple_mean,10.11
+SLB,Solomon Islands,2021,weighted_mean,14.31
+SLB,Solomon Islands,2022,simple_mean,11.9
+SLB,Solomon Islands,2022,weighted_mean,20.66
+SLE,Sierra Leone,2010,simple_mean,12.87
+SLE,Sierra Leone,2010,weighted_mean,10.26
+SLE,Sierra Leone,2011,simple_mean,12.91
+SLE,Sierra Leone,2011,weighted_mean,9.81
+SLE,Sierra Leone,2012,simple_mean,12.88
+SLE,Sierra Leone,2012,weighted_mean,10.31
+SLE,Sierra Leone,2020,simple_mean,13.63
+SLE,Sierra Leone,2020,weighted_mean,14.05
+SLE,Sierra Leone,2021,simple_mean,13.74
+SLE,Sierra Leone,2021,weighted_mean,14.22
+SLE,Sierra Leone,2022,simple_mean,13.61
+SLE,Sierra Leone,2022,weighted_mean,13.65
+SLV,El Salvador,2010,simple_mean,5.03
+SLV,El Salvador,2010,weighted_mean,4.79
+SLV,El Salvador,2011,simple_mean,5.18
+SLV,El Salvador,2011,weighted_mean,4.8
+SLV,El Salvador,2012,simple_mean,4.1
+SLV,El Salvador,2012,weighted_mean,2.28
+SLV,El Salvador,2013,simple_mean,4.29
+SLV,El Salvador,2013,weighted_mean,2.12
+SLV,El Salvador,2014,simple_mean,4.0
+SLV,El Salvador,2014,weighted_mean,1.75
+SLV,El Salvador,2015,simple_mean,3.83
+SLV,El Salvador,2015,weighted_mean,1.79
+SLV,El Salvador,2017,simple_mean,3.69
+SLV,El Salvador,2017,weighted_mean,2.07
+SLV,El Salvador,2018,simple_mean,3.47
+SLV,El Salvador,2018,weighted_mean,1.94
+SLV,El Salvador,2019,simple_mean,3.37
+SLV,El Salvador,2019,weighted_mean,2.04
+SLV,El Salvador,2020,simple_mean,3.41
+SLV,El Salvador,2020,weighted_mean,1.91
+SLV,El Salvador,2021,simple_mean,3.28
+SLV,El Salvador,2021,weighted_mean,1.88
+SLV,El Salvador,2022,simple_mean,3.09
+SLV,El Salvador,2022,weighted_mean,2.16
+SRB,Serbia,2010,simple_mean,4.65
+SRB,Serbia,2010,weighted_mean,2.79
+SRB,Serbia,2011,simple_mean,4.02
+SRB,Serbia,2011,weighted_mean,2.36
+SRB,Serbia,2013,simple_mean,7.29
+SRB,Serbia,2013,weighted_mean,4.82
+SRB,Serbia,2015,simple_mean,2.67
+SRB,Serbia,2015,weighted_mean,1.29
+SRB,Serbia,2016,simple_mean,2.7
+SRB,Serbia,2016,weighted_mean,1.37
+SRB,Serbia,2017,simple_mean,2.78
+SRB,Serbia,2017,weighted_mean,1.41
+SRB,Serbia,2018,simple_mean,2.76
+SRB,Serbia,2018,weighted_mean,1.44
+SRB,Serbia,2021,simple_mean,3.08
+SRB,Serbia,2021,weighted_mean,1.72
+STP,Sao Tome and Principe,2013,simple_mean,9.91
+STP,Sao Tome and Principe,2013,weighted_mean,8.02
+STP,Sao Tome and Principe,2014,simple_mean,9.86
+STP,Sao Tome and Principe,2014,weighted_mean,8.24
+STP,Sao Tome and Principe,2015,simple_mean,9.85
+STP,Sao Tome and Principe,2015,weighted_mean,9.07
+STP,Sao Tome and Principe,2016,simple_mean,9.84
+STP,Sao Tome and Principe,2016,weighted_mean,10.44
+STP,Sao Tome and Principe,2018,simple_mean,9.81
+STP,Sao Tome and Principe,2018,weighted_mean,9.46
+STP,Sao Tome and Principe,2019,simple_mean,10.0
+STP,Sao Tome and Principe,2019,weighted_mean,9.97
+SUR,Suriname,2010,simple_mean,12.01
+SUR,Suriname,2010,weighted_mean,10.79
+SUR,Suriname,2011,simple_mean,11.77
+SUR,Suriname,2011,weighted_mean,9.8
+SUR,Suriname,2012,simple_mean,10.84
+SUR,Suriname,2012,weighted_mean,7.61
+SUR,Suriname,2013,simple_mean,10.84
+SUR,Suriname,2013,weighted_mean,7.61
+SUR,Suriname,2018,simple_mean,10.74
+SUR,Suriname,2018,weighted_mean,10.54
+SUR,Suriname,2019,simple_mean,10.76
+SUR,Suriname,2019,weighted_mean,8.72
+SUR,Suriname,2020,simple_mean,10.76
+SUR,Suriname,2020,weighted_mean,8.72
+SUR,Suriname,2021,simple_mean,10.15
+SUR,Suriname,2021,weighted_mean,8.43
+SUR,Suriname,2022,simple_mean,9.91
+SUR,Suriname,2022,weighted_mean,7.8
+SVK,Slovak Republic,2010,simple_mean,2.78
+SVK,Slovak Republic,2010,weighted_mean,2.13
+SVK,Slovak Republic,2011,simple_mean,2.3
+SVK,Slovak Republic,2011,weighted_mean,1.59
+SVK,Slovak Republic,2012,simple_mean,2.28
+SVK,Slovak Republic,2012,weighted_mean,1.46
+SVK,Slovak Republic,2013,simple_mean,2.21
+SVK,Slovak Republic,2013,weighted_mean,1.49
+SVK,Slovak Republic,2014,simple_mean,2.76
+SVK,Slovak Republic,2014,weighted_mean,2.03
+SVK,Slovak Republic,2015,simple_mean,2.73
+SVK,Slovak Republic,2015,weighted_mean,2.02
+SVK,Slovak Republic,2016,simple_mean,2.48
+SVK,Slovak Republic,2016,weighted_mean,2.09
+SVK,Slovak Republic,2017,simple_mean,2.48
+SVK,Slovak Republic,2017,weighted_mean,1.96
+SVK,Slovak Republic,2018,simple_mean,2.46
+SVK,Slovak Republic,2018,weighted_mean,1.83
+SVK,Slovak Republic,2019,simple_mean,2.55
+SVK,Slovak Republic,2019,weighted_mean,1.84
+SVK,Slovak Republic,2020,simple_mean,1.71
+SVK,Slovak Republic,2020,weighted_mean,1.48
+SVK,Slovak Republic,2021,simple_mean,2.24
+SVK,Slovak Republic,2021,weighted_mean,1.39
+SVK,Slovak Republic,2022,simple_mean,1.95
+SVK,Slovak Republic,2022,weighted_mean,1.33
+SVN,Slovenia,2010,simple_mean,2.78
+SVN,Slovenia,2010,weighted_mean,2.13
+SVN,Slovenia,2011,simple_mean,2.3
+SVN,Slovenia,2011,weighted_mean,1.59
+SVN,Slovenia,2012,simple_mean,2.28
+SVN,Slovenia,2012,weighted_mean,1.46
+SVN,Slovenia,2013,simple_mean,2.21
+SVN,Slovenia,2013,weighted_mean,1.49
+SVN,Slovenia,2014,simple_mean,2.76
+SVN,Slovenia,2014,weighted_mean,2.03
+SVN,Slovenia,2015,simple_mean,2.73
+SVN,Slovenia,2015,weighted_mean,2.02
+SVN,Slovenia,2016,simple_mean,2.48
+SVN,Slovenia,2016,weighted_mean,2.09
+SVN,Slovenia,2017,simple_mean,2.48
+SVN,Slovenia,2017,weighted_mean,1.96
+SVN,Slovenia,2018,simple_mean,2.46
+SVN,Slovenia,2018,weighted_mean,1.83
+SVN,Slovenia,2019,simple_mean,2.55
+SVN,Slovenia,2019,weighted_mean,1.84
+SVN,Slovenia,2020,simple_mean,1.71
+SVN,Slovenia,2020,weighted_mean,1.48
+SVN,Slovenia,2021,simple_mean,2.24
+SVN,Slovenia,2021,weighted_mean,1.39
+SVN,Slovenia,2022,simple_mean,1.95
+SVN,Slovenia,2022,weighted_mean,1.33
+SWE,Sweden,2010,simple_mean,2.78
+SWE,Sweden,2010,weighted_mean,2.13
+SWE,Sweden,2011,simple_mean,2.3
+SWE,Sweden,2011,weighted_mean,1.59
+SWE,Sweden,2012,simple_mean,2.28
+SWE,Sweden,2012,weighted_mean,1.46
+SWE,Sweden,2013,simple_mean,2.21
+SWE,Sweden,2013,weighted_mean,1.49
+SWE,Sweden,2014,simple_mean,2.76
+SWE,Sweden,2014,weighted_mean,2.03
+SWE,Sweden,2015,simple_mean,2.73
+SWE,Sweden,2015,weighted_mean,2.02
+SWE,Sweden,2016,simple_mean,2.48
+SWE,Sweden,2016,weighted_mean,2.09
+SWE,Sweden,2017,simple_mean,2.48
+SWE,Sweden,2017,weighted_mean,1.96
+SWE,Sweden,2018,simple_mean,2.46
+SWE,Sweden,2018,weighted_mean,1.83
+SWE,Sweden,2019,simple_mean,2.55
+SWE,Sweden,2019,weighted_mean,1.84
+SWE,Sweden,2020,simple_mean,1.71
+SWE,Sweden,2020,weighted_mean,1.48
+SWE,Sweden,2021,simple_mean,2.24
+SWE,Sweden,2021,weighted_mean,1.39
+SWE,Sweden,2022,simple_mean,1.95
+SWE,Sweden,2022,weighted_mean,1.33
+SWZ,Eswatini,2010,simple_mean,10.48
+SWZ,Eswatini,2010,weighted_mean,5.05
+SWZ,Eswatini,2011,simple_mean,11.86
+SWZ,Eswatini,2011,weighted_mean,9.03
+SWZ,Eswatini,2012,simple_mean,8.53
+SWZ,Eswatini,2012,weighted_mean,5.47
+SWZ,Eswatini,2013,simple_mean,3.62
+SWZ,Eswatini,2013,weighted_mean,0.52
+SWZ,Eswatini,2014,simple_mean,3.84
+SWZ,Eswatini,2014,weighted_mean,0.58
+SWZ,Eswatini,2015,simple_mean,4.68
+SWZ,Eswatini,2015,weighted_mean,0.99
+SWZ,Eswatini,2016,simple_mean,4.4
+SWZ,Eswatini,2016,weighted_mean,1.18
+SWZ,Eswatini,2017,simple_mean,2.98
+SWZ,Eswatini,2017,weighted_mean,0.66
+SWZ,Eswatini,2018,simple_mean,2.08
+SWZ,Eswatini,2018,weighted_mean,1.48
+SWZ,Eswatini,2019,simple_mean,8.46
+SWZ,Eswatini,2019,weighted_mean,2.38
+SWZ,Eswatini,2020,simple_mean,6.91
+SWZ,Eswatini,2020,weighted_mean,2.27
+SWZ,Eswatini,2021,simple_mean,7.18
+SWZ,Eswatini,2021,weighted_mean,2.14
+SWZ,Eswatini,2022,simple_mean,4.74
+SWZ,Eswatini,2022,weighted_mean,2.98
+SYC,Seychelles,2015,simple_mean,2.39
+SYC,Seychelles,2015,weighted_mean,2.82
+SYC,Seychelles,2016,simple_mean,2.85
+SYC,Seychelles,2016,weighted_mean,4.32
+SYC,Seychelles,2017,simple_mean,2.74
+SYC,Seychelles,2017,weighted_mean,3.7
+SYC,Seychelles,2018,simple_mean,2.27
+SYC,Seychelles,2018,weighted_mean,2.09
+SYC,Seychelles,2019,simple_mean,8.91
+SYC,Seychelles,2019,weighted_mean,20.28
+SYC,Seychelles,2020,simple_mean,1.79
+SYC,Seychelles,2020,weighted_mean,1.47
+SYC,Seychelles,2021,simple_mean,1.75
+SYC,Seychelles,2021,weighted_mean,1.07
+SYC,Seychelles,2022,simple_mean,1.91
+SYC,Seychelles,2022,weighted_mean,1.27
+SYR,Syrian Arab Republic,2010,simple_mean,11.86
+SYR,Syrian Arab Republic,2010,weighted_mean,7.23
+SYR,Syrian Arab Republic,2013,simple_mean,15.16
+SYR,Syrian Arab Republic,2013,weighted_mean,14.18
+SYR,Syrian Arab Republic,2020,simple_mean,8.98
+SYR,Syrian Arab Republic,2020,weighted_mean,9.21
+TCD,Chad,2010,simple_mean,17.42
+TCD,Chad,2010,weighted_mean,14.69
+TCD,Chad,2011,simple_mean,17.41
+TCD,Chad,2011,weighted_mean,15.13
+TCD,Chad,2013,simple_mean,17.71
+TCD,Chad,2013,weighted_mean,14.16
+TCD,Chad,2015,simple_mean,17.04
+TCD,Chad,2015,weighted_mean,13.92
+TCD,Chad,2016,simple_mean,18.16
+TCD,Chad,2016,weighted_mean,16.36
+TCD,Chad,2022,simple_mean,18.55
+TCD,Chad,2022,weighted_mean,16.8
+TGO,Togo,2010,simple_mean,13.53
+TGO,Togo,2010,weighted_mean,10.44
+TGO,Togo,2011,simple_mean,13.66
+TGO,Togo,2011,weighted_mean,11.06
+TGO,Togo,2012,simple_mean,13.14
+TGO,Togo,2012,weighted_mean,9.37
+TGO,Togo,2013,simple_mean,12.88
+TGO,Togo,2013,weighted_mean,9.36
+TGO,Togo,2014,simple_mean,12.87
+TGO,Togo,2014,weighted_mean,9.35
+TGO,Togo,2015,simple_mean,11.84
+TGO,Togo,2015,weighted_mean,9.73
+TGO,Togo,2016,simple_mean,12.08
+TGO,Togo,2016,weighted_mean,9.48
+TGO,Togo,2017,simple_mean,13.31
+TGO,Togo,2017,weighted_mean,13.43
+TGO,Togo,2018,simple_mean,13.13
+TGO,Togo,2018,weighted_mean,12.85
+TGO,Togo,2019,simple_mean,11.83
+TGO,Togo,2019,weighted_mean,10.98
+TGO,Togo,2020,simple_mean,11.83
+TGO,Togo,2020,weighted_mean,10.98
+TGO,Togo,2021,simple_mean,11.33
+TGO,Togo,2021,weighted_mean,10.73
+TGO,Togo,2022,simple_mean,12.85
+TGO,Togo,2022,weighted_mean,13.56
+THA,Thailand,2010,simple_mean,10.81
+THA,Thailand,2010,weighted_mean,5.0
+THA,Thailand,2011,simple_mean,11.25
+THA,Thailand,2011,weighted_mean,4.85
+THA,Thailand,2013,simple_mean,12.03
+THA,Thailand,2013,weighted_mean,6.06
+THA,Thailand,2014,simple_mean,8.42
+THA,Thailand,2014,weighted_mean,3.53
+THA,Thailand,2015,simple_mean,7.96
+THA,Thailand,2015,weighted_mean,3.52
+THA,Thailand,2021,simple_mean,8.48
+THA,Thailand,2021,weighted_mean,3.15
+THA,Thailand,2022,simple_mean,8.26
+THA,Thailand,2022,weighted_mean,3.67
+TJK,Tajikistan,2010,simple_mean,4.61
+TJK,Tajikistan,2010,weighted_mean,5.94
+TJK,Tajikistan,2012,simple_mean,4.85
+TJK,Tajikistan,2012,weighted_mean,5.22
+TJK,Tajikistan,2013,simple_mean,5.19
+TJK,Tajikistan,2013,weighted_mean,5.69
+TJK,Tajikistan,2014,simple_mean,4.96
+TJK,Tajikistan,2014,weighted_mean,5.56
+TJK,Tajikistan,2015,simple_mean,6.14
+TJK,Tajikistan,2015,weighted_mean,7.18
+TJK,Tajikistan,2016,simple_mean,5.22
+TJK,Tajikistan,2016,weighted_mean,5.7
+TJK,Tajikistan,2017,simple_mean,5.08
+TJK,Tajikistan,2017,weighted_mean,4.98
+TJK,Tajikistan,2020,simple_mean,5.04
+TJK,Tajikistan,2020,weighted_mean,3.93
+TJK,Tajikistan,2021,simple_mean,5.87
+TJK,Tajikistan,2021,weighted_mean,2.31
+TLS,Timor-Leste,2011,simple_mean,2.5
+TLS,Timor-Leste,2011,weighted_mean,2.5
+TLS,Timor-Leste,2012,simple_mean,2.5
+TLS,Timor-Leste,2012,weighted_mean,2.5
+TLS,Timor-Leste,2013,simple_mean,2.5
+TLS,Timor-Leste,2013,weighted_mean,2.5
+TLS,Timor-Leste,2014,simple_mean,2.5
+TLS,Timor-Leste,2014,weighted_mean,2.5
+TLS,Timor-Leste,2015,simple_mean,2.5
+TLS,Timor-Leste,2015,weighted_mean,2.5
+TLS,Timor-Leste,2016,simple_mean,2.5
+TLS,Timor-Leste,2016,weighted_mean,2.5
+TLS,Timor-Leste,2020,simple_mean,2.52
+TLS,Timor-Leste,2020,weighted_mean,2.53
+TLS,Timor-Leste,2021,simple_mean,2.52
+TLS,Timor-Leste,2021,weighted_mean,2.53
+TON,Tonga,2010,simple_mean,11.09
+TON,Tonga,2010,weighted_mean,5.12
+TON,Tonga,2011,simple_mean,11.01
+TON,Tonga,2011,weighted_mean,5.58
+TON,Tonga,2012,simple_mean,11.24
+TON,Tonga,2012,weighted_mean,5.5
+TON,Tonga,2013,simple_mean,11.08
+TON,Tonga,2013,weighted_mean,5.17
+TON,Tonga,2015,simple_mean,11.25
+TON,Tonga,2015,weighted_mean,5.72
+TON,Tonga,2016,simple_mean,11.09
+TON,Tonga,2016,weighted_mean,5.74
+TON,Tonga,2017,simple_mean,10.89
+TON,Tonga,2017,weighted_mean,5.53
+TON,Tonga,2020,simple_mean,9.73
+TON,Tonga,2020,weighted_mean,6.56
+TON,Tonga,2021,simple_mean,9.53
+TON,Tonga,2021,weighted_mean,6.59
+TON,Tonga,2022,simple_mean,9.84
+TON,Tonga,2022,weighted_mean,6.44
+TTO,Trinidad and Tobago,2010,simple_mean,11.94
+TTO,Trinidad and Tobago,2010,weighted_mean,8.61
+TTO,Trinidad and Tobago,2011,simple_mean,11.94
+TTO,Trinidad and Tobago,2011,weighted_mean,8.62
+TTO,Trinidad and Tobago,2012,simple_mean,11.47
+TTO,Trinidad and Tobago,2012,weighted_mean,8.66
+TTO,Trinidad and Tobago,2013,simple_mean,11.43
+TTO,Trinidad and Tobago,2013,weighted_mean,8.63
+TTO,Trinidad and Tobago,2021,simple_mean,10.42
+TTO,Trinidad and Tobago,2021,weighted_mean,8.87
+TTO,Trinidad and Tobago,2022,simple_mean,9.02
+TTO,Trinidad and Tobago,2022,weighted_mean,7.51
+TUN,Tunisia,2010,simple_mean,18.13
+TUN,Tunisia,2010,weighted_mean,13.77
+TUN,Tunisia,2011,simple_mean,16.25
+TUN,Tunisia,2011,weighted_mean,14.46
+TUN,Tunisia,2012,simple_mean,15.57
+TUN,Tunisia,2012,weighted_mean,12.58
+TUN,Tunisia,2013,simple_mean,6.69
+TUN,Tunisia,2013,weighted_mean,4.12
+TUN,Tunisia,2015,simple_mean,6.49
+TUN,Tunisia,2015,weighted_mean,3.94
+TUN,Tunisia,2016,simple_mean,10.21
+TUN,Tunisia,2016,weighted_mean,9.35
+TUR,Turkiye,2010,simple_mean,2.49
+TUR,Turkiye,2010,weighted_mean,2.35
+TUR,Turkiye,2011,simple_mean,2.42
+TUR,Turkiye,2011,weighted_mean,2.65
+TUR,Turkiye,2013,simple_mean,2.4
+TUR,Turkiye,2013,weighted_mean,2.78
+TUR,Turkiye,2015,simple_mean,2.7
+TUR,Turkiye,2015,weighted_mean,3.19
+TUR,Turkiye,2016,simple_mean,2.45
+TUR,Turkiye,2016,weighted_mean,2.74
+TUR,Turkiye,2017,simple_mean,2.74
+TUR,Turkiye,2017,weighted_mean,3.45
+TUR,Turkiye,2018,simple_mean,2.64
+TUR,Turkiye,2018,weighted_mean,2.5
+TUR,Turkiye,2019,simple_mean,3.67
+TUR,Turkiye,2019,weighted_mean,3.13
+TUR,Turkiye,2020,simple_mean,3.61
+TUR,Turkiye,2020,weighted_mean,2.85
+TUR,Turkiye,2021,simple_mean,4.44
+TUR,Turkiye,2021,weighted_mean,3.22
+TUR,Turkiye,2022,simple_mean,7.48
+TUR,Turkiye,2022,weighted_mean,4.31
+TUV,Tuvalu,2010,simple_mean,8.5
+TUV,Tuvalu,2010,weighted_mean,1.59
+TUV,Tuvalu,2017,simple_mean,8.85
+TUV,Tuvalu,2017,weighted_mean,2.43
+TZA,Tanzania,2010,simple_mean,13.07
+TZA,Tanzania,2010,weighted_mean,8.97
+TZA,Tanzania,2011,simple_mean,12.81
+TZA,Tanzania,2011,weighted_mean,7.6
+TZA,Tanzania,2012,simple_mean,13.22
+TZA,Tanzania,2012,weighted_mean,9.03
+TZA,Tanzania,2013,simple_mean,13.2
+TZA,Tanzania,2013,weighted_mean,8.37
+TZA,Tanzania,2014,simple_mean,13.14
+TZA,Tanzania,2014,weighted_mean,8.33
+TZA,Tanzania,2015,simple_mean,11.92
+TZA,Tanzania,2015,weighted_mean,7.28
+TZA,Tanzania,2016,simple_mean,12.17
+TZA,Tanzania,2016,weighted_mean,8.62
+TZA,Tanzania,2018,simple_mean,12.26
+TZA,Tanzania,2018,weighted_mean,8.55
+TZA,Tanzania,2019,simple_mean,12.15
+TZA,Tanzania,2019,weighted_mean,8.37
+TZA,Tanzania,2020,simple_mean,12.23
+TZA,Tanzania,2020,weighted_mean,8.94
+TZA,Tanzania,2021,simple_mean,12.03
+TZA,Tanzania,2021,weighted_mean,8.67
+TZA,Tanzania,2022,simple_mean,12.76
+TZA,Tanzania,2022,weighted_mean,8.64
+UGA,Uganda,2010,simple_mean,12.44
+UGA,Uganda,2010,weighted_mean,9.18
+UGA,Uganda,2011,simple_mean,12.04
+UGA,Uganda,2011,weighted_mean,8.44
+UGA,Uganda,2012,simple_mean,12.23
+UGA,Uganda,2012,weighted_mean,8.9
+UGA,Uganda,2013,simple_mean,12.02
+UGA,Uganda,2013,weighted_mean,8.5
+UGA,Uganda,2014,simple_mean,12.16
+UGA,Uganda,2014,weighted_mean,8.64
+UGA,Uganda,2015,simple_mean,11.68
+UGA,Uganda,2015,weighted_mean,7.88
+UGA,Uganda,2016,simple_mean,11.71
+UGA,Uganda,2016,weighted_mean,7.33
+UGA,Uganda,2018,simple_mean,12.15
+UGA,Uganda,2018,weighted_mean,8.01
+UGA,Uganda,2019,simple_mean,12.41
+UGA,Uganda,2019,weighted_mean,8.05
+UGA,Uganda,2020,simple_mean,13.24
+UGA,Uganda,2020,weighted_mean,8.09
+UGA,Uganda,2021,simple_mean,14.66
+UGA,Uganda,2021,weighted_mean,8.67
+UGA,Uganda,2022,simple_mean,15.12
+UGA,Uganda,2022,weighted_mean,7.86
+UKR,Ukraine,2010,simple_mean,4.5
+UKR,Ukraine,2010,weighted_mean,2.9
+UKR,Ukraine,2011,simple_mean,4.11
+UKR,Ukraine,2011,weighted_mean,1.9
+UKR,Ukraine,2012,simple_mean,4.16
+UKR,Ukraine,2012,weighted_mean,2.05
+UKR,Ukraine,2013,simple_mean,4.71
+UKR,Ukraine,2013,weighted_mean,2.78
+UKR,Ukraine,2014,simple_mean,4.28
+UKR,Ukraine,2014,weighted_mean,2.06
+UKR,Ukraine,2015,simple_mean,4.08
+UKR,Ukraine,2015,weighted_mean,1.93
+UKR,Ukraine,2016,simple_mean,4.48
+UKR,Ukraine,2016,weighted_mean,2.46
+UKR,Ukraine,2017,simple_mean,2.59
+UKR,Ukraine,2017,weighted_mean,1.9
+UKR,Ukraine,2018,simple_mean,2.3
+UKR,Ukraine,2018,weighted_mean,1.56
+UKR,Ukraine,2019,simple_mean,4.31
+UKR,Ukraine,2019,weighted_mean,5.33
+UKR,Ukraine,2020,simple_mean,2.16
+UKR,Ukraine,2020,weighted_mean,1.67
+UKR,Ukraine,2021,simple_mean,2.16
+UKR,Ukraine,2021,weighted_mean,1.71
+UKR,Ukraine,2022,simple_mean,2.09
+UKR,Ukraine,2022,weighted_mean,1.86
+URY,Uruguay,2010,simple_mean,9.63
+URY,Uruguay,2010,weighted_mean,4.21
+URY,Uruguay,2011,simple_mean,9.8
+URY,Uruguay,2011,weighted_mean,4.47
+URY,Uruguay,2012,simple_mean,9.76
+URY,Uruguay,2012,weighted_mean,4.2
+URY,Uruguay,2013,simple_mean,9.84
+URY,Uruguay,2013,weighted_mean,4.69
+URY,Uruguay,2014,simple_mean,9.81
+URY,Uruguay,2014,weighted_mean,4.68
+URY,Uruguay,2015,simple_mean,9.81
+URY,Uruguay,2015,weighted_mean,4.79
+URY,Uruguay,2016,simple_mean,9.94
+URY,Uruguay,2016,weighted_mean,5.7
+URY,Uruguay,2017,simple_mean,10.02
+URY,Uruguay,2017,weighted_mean,6.3
+URY,Uruguay,2018,simple_mean,9.97
+URY,Uruguay,2018,weighted_mean,5.35
+URY,Uruguay,2019,simple_mean,9.94
+URY,Uruguay,2019,weighted_mean,5.33
+URY,Uruguay,2020,simple_mean,9.93
+URY,Uruguay,2020,weighted_mean,5.29
+URY,Uruguay,2021,simple_mean,9.88
+URY,Uruguay,2021,weighted_mean,5.25
+URY,Uruguay,2022,simple_mean,9.9
+URY,Uruguay,2022,weighted_mean,4.85
+USA,United States,2010,simple_mean,2.96
+USA,United States,2010,weighted_mean,1.66
+USA,United States,2011,simple_mean,3.03
+USA,United States,2011,weighted_mean,1.67
+USA,United States,2012,simple_mean,2.99
+USA,United States,2012,weighted_mean,1.67
+USA,United States,2013,simple_mean,2.87
+USA,United States,2013,weighted_mean,1.67
+USA,United States,2014,simple_mean,2.93
+USA,United States,2014,weighted_mean,1.69
+USA,United States,2015,simple_mean,2.8
+USA,United States,2015,weighted_mean,1.69
+USA,United States,2016,simple_mean,2.76
+USA,United States,2016,weighted_mean,1.65
+USA,United States,2017,simple_mean,3.36
+USA,United States,2017,weighted_mean,1.66
+USA,United States,2018,simple_mean,3.25
+USA,United States,2018,weighted_mean,1.59
+USA,United States,2019,simple_mean,8.7
+USA,United States,2019,weighted_mean,13.78
+USA,United States,2020,simple_mean,2.87
+USA,United States,2020,weighted_mean,1.52
+USA,United States,2021,simple_mean,2.79
+USA,United States,2021,weighted_mean,1.47
+USA,United States,2022,simple_mean,2.72
+USA,United States,2022,weighted_mean,1.49
+UZB,Uzbekistan,2012,simple_mean,12.25
+UZB,Uzbekistan,2012,weighted_mean,7.21
+UZB,Uzbekistan,2014,simple_mean,12.34
+UZB,Uzbekistan,2014,weighted_mean,6.83
+UZB,Uzbekistan,2015,simple_mean,13.66
+UZB,Uzbekistan,2015,weighted_mean,8.73
+UZB,Uzbekistan,2020,simple_mean,6.21
+UZB,Uzbekistan,2020,weighted_mean,2.63
+UZB,Uzbekistan,2021,simple_mean,6.66
+UZB,Uzbekistan,2021,weighted_mean,2.56
+VCT,St. Vincent and the Grenadines,2010,simple_mean,13.03
+VCT,St. Vincent and the Grenadines,2010,weighted_mean,10.8
+VCT,St. Vincent and the Grenadines,2011,simple_mean,12.96
+VCT,St. Vincent and the Grenadines,2011,weighted_mean,10.25
+VCT,St. Vincent and the Grenadines,2012,simple_mean,10.71
+VCT,St. Vincent and the Grenadines,2012,weighted_mean,7.55
+VCT,St. Vincent and the Grenadines,2013,simple_mean,10.71
+VCT,St. Vincent and the Grenadines,2013,weighted_mean,7.55
+VCT,St. Vincent and the Grenadines,2015,simple_mean,10.19
+VCT,St. Vincent and the Grenadines,2015,weighted_mean,7.15
+VCT,St. Vincent and the Grenadines,2016,simple_mean,9.8
+VCT,St. Vincent and the Grenadines,2016,weighted_mean,9.19
+VCT,St. Vincent and the Grenadines,2017,simple_mean,9.38
+VCT,St. Vincent and the Grenadines,2017,weighted_mean,8.93
+VCT,St. Vincent and the Grenadines,2018,simple_mean,9.17
+VCT,St. Vincent and the Grenadines,2018,weighted_mean,8.92
+VCT,St. Vincent and the Grenadines,2019,simple_mean,8.98
+VCT,St. Vincent and the Grenadines,2019,weighted_mean,8.84
+VCT,St. Vincent and the Grenadines,2020,simple_mean,9.23
+VCT,St. Vincent and the Grenadines,2020,weighted_mean,8.97
+VCT,St. Vincent and the Grenadines,2021,simple_mean,9.78
+VCT,St. Vincent and the Grenadines,2021,weighted_mean,9.06
+VCT,St. Vincent and the Grenadines,2022,simple_mean,9.72
+VCT,St. Vincent and the Grenadines,2022,weighted_mean,9.17
+VEN,"Venezuela, RB",2010,simple_mean,13.07
+VEN,"Venezuela, RB",2010,weighted_mean,9.96
+VEN,"Venezuela, RB",2011,simple_mean,11.83
+VEN,"Venezuela, RB",2011,weighted_mean,8.59
+VEN,"Venezuela, RB",2012,simple_mean,11.84
+VEN,"Venezuela, RB",2012,weighted_mean,8.59
+VEN,"Venezuela, RB",2013,simple_mean,11.65
+VEN,"Venezuela, RB",2013,weighted_mean,8.42
+VEN,"Venezuela, RB",2014,simple_mean,11.03
+VEN,"Venezuela, RB",2014,weighted_mean,9.67
+VEN,"Venezuela, RB",2015,simple_mean,11.82
+VEN,"Venezuela, RB",2015,weighted_mean,10.67
+VEN,"Venezuela, RB",2016,simple_mean,11.2
+VEN,"Venezuela, RB",2016,weighted_mean,10.04
+VEN,"Venezuela, RB",2017,simple_mean,11.88
+VEN,"Venezuela, RB",2017,weighted_mean,10.99
+VEN,"Venezuela, RB",2018,simple_mean,10.94
+VEN,"Venezuela, RB",2018,weighted_mean,8.87
+VEN,"Venezuela, RB",2019,simple_mean,11.9
+VEN,"Venezuela, RB",2019,weighted_mean,10.19
+VEN,"Venezuela, RB",2020,simple_mean,14.44
+VEN,"Venezuela, RB",2020,weighted_mean,14.06
+VEN,"Venezuela, RB",2021,simple_mean,13.05
+VEN,"Venezuela, RB",2021,weighted_mean,13.61
+VEN,"Venezuela, RB",2022,simple_mean,12.74
+VEN,"Venezuela, RB",2022,weighted_mean,12.84
+VNM,Viet Nam,2010,simple_mean,7.29
+VNM,Viet Nam,2010,weighted_mean,5.02
+VNM,Viet Nam,2012,simple_mean,7.12
+VNM,Viet Nam,2012,weighted_mean,3.65
+VNM,Viet Nam,2013,simple_mean,6.7
+VNM,Viet Nam,2013,weighted_mean,3.54
+VNM,Viet Nam,2014,simple_mean,6.63
+VNM,Viet Nam,2014,weighted_mean,3.43
+VNM,Viet Nam,2015,simple_mean,6.18
+VNM,Viet Nam,2015,weighted_mean,3.14
+VNM,Viet Nam,2016,simple_mean,6.4
+VNM,Viet Nam,2016,weighted_mean,2.86
+VNM,Viet Nam,2017,simple_mean,6.51
+VNM,Viet Nam,2017,weighted_mean,2.69
+VNM,Viet Nam,2018,simple_mean,6.65
+VNM,Viet Nam,2018,weighted_mean,4.39
+VNM,Viet Nam,2019,simple_mean,5.68
+VNM,Viet Nam,2019,weighted_mean,1.66
+VNM,Viet Nam,2020,simple_mean,5.56
+VNM,Viet Nam,2020,weighted_mean,1.34
+VNM,Viet Nam,2021,simple_mean,4.22
+VNM,Viet Nam,2021,weighted_mean,1.17
+VNM,Viet Nam,2022,simple_mean,3.71
+VNM,Viet Nam,2022,weighted_mean,1.07
+VUT,Vanuatu,2012,simple_mean,12.03
+VUT,Vanuatu,2012,weighted_mean,5.53
+VUT,Vanuatu,2015,simple_mean,9.05
+VUT,Vanuatu,2015,weighted_mean,4.84
+VUT,Vanuatu,2016,simple_mean,8.91
+VUT,Vanuatu,2016,weighted_mean,7.85
+VUT,Vanuatu,2017,simple_mean,10.14
+VUT,Vanuatu,2017,weighted_mean,8.34
+VUT,Vanuatu,2020,simple_mean,11.84
+VUT,Vanuatu,2020,weighted_mean,12.66
+VUT,Vanuatu,2021,simple_mean,10.84
+VUT,Vanuatu,2021,weighted_mean,11.08
+VUT,Vanuatu,2022,simple_mean,11.47
+VUT,Vanuatu,2022,weighted_mean,11.48
+WSM,Samoa,2011,simple_mean,12.71
+WSM,Samoa,2011,weighted_mean,9.85
+WSM,Samoa,2012,simple_mean,11.86
+WSM,Samoa,2012,weighted_mean,9.86
+WSM,Samoa,2013,simple_mean,11.79
+WSM,Samoa,2013,weighted_mean,9.71
+WSM,Samoa,2014,simple_mean,12.8
+WSM,Samoa,2014,weighted_mean,9.98
+WSM,Samoa,2015,simple_mean,13.06
+WSM,Samoa,2015,weighted_mean,10.28
+WSM,Samoa,2016,simple_mean,12.2
+WSM,Samoa,2016,weighted_mean,10.58
+WSM,Samoa,2017,simple_mean,12.22
+WSM,Samoa,2017,weighted_mean,10.19
+WSM,Samoa,2018,simple_mean,12.93
+WSM,Samoa,2018,weighted_mean,10.85
+WSM,Samoa,2020,simple_mean,11.92
+WSM,Samoa,2020,weighted_mean,10.38
+YEM,"Yemen, Rep.",2011,simple_mean,5.29
+YEM,"Yemen, Rep.",2011,weighted_mean,3.84
+YEM,"Yemen, Rep.",2012,simple_mean,5.24
+YEM,"Yemen, Rep.",2012,weighted_mean,4.3
+YEM,"Yemen, Rep.",2013,simple_mean,5.24
+YEM,"Yemen, Rep.",2013,weighted_mean,4.09
+YEM,"Yemen, Rep.",2015,simple_mean,5.52
+YEM,"Yemen, Rep.",2015,weighted_mean,5.14
+YEM,"Yemen, Rep.",2016,simple_mean,5.47
+YEM,"Yemen, Rep.",2016,weighted_mean,4.35
+YEM,"Yemen, Rep.",2017,simple_mean,5.76
+YEM,"Yemen, Rep.",2017,weighted_mean,5.03
+ZAF,South Africa,2010,simple_mean,7.31
+ZAF,South Africa,2010,weighted_mean,4.59
+ZAF,South Africa,2011,simple_mean,7.11
+ZAF,South Africa,2011,weighted_mean,4.39
+ZAF,South Africa,2012,simple_mean,7.12
+ZAF,South Africa,2012,weighted_mean,4.22
+ZAF,South Africa,2013,simple_mean,6.4
+ZAF,South Africa,2013,weighted_mean,4.15
+ZAF,South Africa,2014,simple_mean,6.31
+ZAF,South Africa,2014,weighted_mean,3.87
+ZAF,South Africa,2015,simple_mean,6.35
+ZAF,South Africa,2015,weighted_mean,4.38
+ZAF,South Africa,2016,simple_mean,6.48
+ZAF,South Africa,2016,weighted_mean,4.51
+ZAF,South Africa,2017,simple_mean,6.67
+ZAF,South Africa,2017,weighted_mean,4.61
+ZAF,South Africa,2018,simple_mean,6.76
+ZAF,South Africa,2018,weighted_mean,4.32
+ZAF,South Africa,2019,simple_mean,8.37
+ZAF,South Africa,2019,weighted_mean,5.37
+ZAF,South Africa,2020,simple_mean,7.11
+ZAF,South Africa,2020,weighted_mean,4.4
+ZAF,South Africa,2021,simple_mean,7.16
+ZAF,South Africa,2021,weighted_mean,4.46
+ZAF,South Africa,2022,simple_mean,7.31
+ZAF,South Africa,2022,weighted_mean,4.66
+ZMB,Zambia,2010,simple_mean,11.19
+ZMB,Zambia,2010,weighted_mean,3.29
+ZMB,Zambia,2011,simple_mean,10.46
+ZMB,Zambia,2011,weighted_mean,3.45
+ZMB,Zambia,2012,simple_mean,11.12
+ZMB,Zambia,2012,weighted_mean,3.55
+ZMB,Zambia,2013,simple_mean,10.3
+ZMB,Zambia,2013,weighted_mean,3.35
+ZMB,Zambia,2015,simple_mean,10.64
+ZMB,Zambia,2015,weighted_mean,3.95
+ZMB,Zambia,2016,simple_mean,14.72
+ZMB,Zambia,2016,weighted_mean,6.22
+ZMB,Zambia,2018,simple_mean,10.8
+ZMB,Zambia,2018,weighted_mean,3.39
+ZMB,Zambia,2020,simple_mean,11.65
+ZMB,Zambia,2020,weighted_mean,4.82
+ZMB,Zambia,2021,simple_mean,11.66
+ZMB,Zambia,2021,weighted_mean,4.81
+ZMB,Zambia,2022,simple_mean,11.5
+ZMB,Zambia,2022,weighted_mean,4.08
+ZWE,Zimbabwe,2010,simple_mean,16.97
+ZWE,Zimbabwe,2010,weighted_mean,16.6
+ZWE,Zimbabwe,2011,simple_mean,11.92
+ZWE,Zimbabwe,2011,weighted_mean,5.82
+ZWE,Zimbabwe,2012,simple_mean,17.47
+ZWE,Zimbabwe,2012,weighted_mean,14.76
+ZWE,Zimbabwe,2015,simple_mean,13.29
+ZWE,Zimbabwe,2015,weighted_mean,5.72
+ZWE,Zimbabwe,2016,simple_mean,9.56
+ZWE,Zimbabwe,2016,weighted_mean,4.99
+ZWE,Zimbabwe,2021,simple_mean,18.44
+ZWE,Zimbabwe,2021,weighted_mean,11.37

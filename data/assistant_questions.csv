@@ -1,0 +1,58 @@
+# Hand-written questions for the research assistant (tariffstudy ask), 34 answerable and 14 not.
+# expect: the sources that answer the question, separated by ";" (FR <document number> or 10-K <ticker>),
+#   or "refuse" when no document in the corpus answers it. Every document that states the fact is listed:
+#   the phrase was searched for in all 31 cached texts and each match read by hand, because later
+#   notices restate earlier ones.
+# answer_contains: a phrase a returned passage must contain (case-insensitive) to count as a hit.
+# split: the coverage threshold and the ranking rule were chosen on the dev scores only. Test scores were
+#   printed next to them while choosing, so the test half is a check not used for the choice, not a
+#   sealed hold-out.
+qid,split,question,expect,answer_contains
+Q01,dev,What tariff rate did Proclamation 9705 set on imports of steel?,FR 2018-05478;FR 2025-02833,25 percent ad valorem tariff
+Q02,test,What tariff did the March 2018 proclamation put on aluminum imports?,FR 2018-05477;FR 2025-02832,10 percent ad valorem tariff
+Q03,dev,What capacity utilization did the Commerce Secretary say domestic steel producers needed for long-term viability?,FR 2018-05478,80 percent of existing domestic production capacity
+Q04,test,What was the estimated annual trade value of the products on USTR's April 2018 Section 301 list?,FR 2018-07119;FR 2018-13248;FR 2018-15090;FR 2018-20610,$50 billion
+Q05,dev,From what date did the 25 percent Section 301 duties on the first list of Chinese products apply?,FR 2018-13248;FR 2018-15090,"July 6, 2018"
+Q06,test,How many tariff subheadings were on the proposed list of Chinese products worth $200 billion?,FR 2018-15090;FR 2018-20610,"6,031"
+Q07,dev,What additional duty did USTR propose in July 2018 on $200 billion of Chinese imports?,FR 2018-15090,10 percent ad valorem duty
+Q08,test,On what date did the duty on the September 2018 tranche increase to 25 percent?,FR 2019-09681,"May 10, 2019"
+Q09,dev,Which list 4 duties were delayed until December 15 2019?,FR 2019-17865,"December 15, 2019"
+Q10,test,How many tariff subheadings did tranche 1 of the Section 301 action cover?,FR 2018-13248;FR 2018-15090;FR 2018-20610;FR 2019-17865,818 tariff subheadings
+Q11,dev,What additional duty did the February 2025 order impose on products of Canada?,FR 2025-02406,25 percent ad valorem rate of duty
+Q12,test,What rate of duty applies to Canadian energy resources under the February 2025 order?,FR 2025-02406,10 percent ad valorem rate of duty
+Q13,dev,What additional duty was imposed on all products of the PRC in February 2025?,FR 2025-02408,10 percent ad valorem rate of duty
+Q14,test,Which drugs do Mexican drug trafficking organizations traffic according to the February 2025 order on Mexico?,FR 2025-02407,fentanyl
+Q15,dev,To what rate was the Section 232 tariff on aluminum raised in February 2025?,FR 2025-02832,to 25 percent ad valorem
+Q16,test,How did steel imports from countries with alternative agreements change between 2018 and 2024?,FR 2025-02833,82 percent in 2024
+Q17,dev,What tariff applies to imported automobiles and automobile parts under the 2025 Section 232 proclamation?,FR 2025-05930,25 percent tariff
+Q18,test,At what rate does the additional ad valorem duty on imports from all trading partners start under the reciprocal tariff order?,FR 2025-06063,start at 10 percent
+Q19,dev,What tariff does the United States impose on passenger vehicle imports compared with the European Union India and China?,FR 2025-06063,2.5 percent
+Q20,test,For how long were the individual reciprocal duties suspended in April 2025?,FR 2025-06462,90 days
+Q21,dev,What tariff did China announce on US goods on April 9 2025?,FR 2025-06462,84 percent
+Q22,test,What rate replaced 84% for products of China in heading 9903.01.63?,FR 2025-06462,125%
+Q23,dev,How much did tariffs reduce General Motors EBIT-adjusted in 2025?,10-K GM,$3.1 billion
+Q24,test,What were Ford's gross tariff costs in 2025?,10-K F,about $3 billion
+Q25,dev,What was the total cost of new tariffs incurred by Harley-Davidson in 2025?,10-K HOG,$67 million
+Q26,test,What tariffs did the EU put on Harley-Davidson motorcycles in response to the 2018 steel and aluminum tariffs?,10-K HOG,rebalancing tariffs of 25%
+Q27,dev,What share of Nike footwear was manufactured in Vietnam?,10-K NKE,52%
+Q28,test,Where are Apple's outsourcing partners located?,10-K AAPL,China mainland
+Q29,dev,What Section 232 tariff applied to aluminum imports from Canada after June 4 2025 according to Alcoa?,10-K AA,50 percent
+Q30,test,What impact from tariffs does Caterpillar expect in 2026?,10-K CAT,$2.6 billion
+Q31,dev,What was the direct impact of incremental tariffs on Deere in 2025?,10-K DE,approximately $600
+Q32,test,What share of the major appliances Whirlpool sells in the U.S. are produced in the U.S.?,10-K WHR,approximately 80%
+Q33,dev,What does Nucor say about the reinstatement of the Section 232 steel tariffs in 2025?,10-K NUE,fully reinstated
+Q34,test,How large are Tyson's exports relative to its business?,10-K TSN,less than 10%
+Q35,dev,What is the capital of France?,refuse,
+Q36,test,Who won the 2018 FIFA World Cup?,refuse,
+Q37,dev,What is a good recipe for chocolate chip cookies?,refuse,
+Q38,test,What will the S&P 500 return next year?,refuse,
+Q39,dev,What tariff did the EU impose on American bourbon whiskey in 2018?,refuse,
+Q40,test,How much did tariffs cost Tesla in 2025?,refuse,
+Q41,dev,How many employees does Microsoft have?,refuse,
+Q42,test,What is the population of Canada?,refuse,
+Q43,dev,How do I renew a US passport?,refuse,
+Q44,test,What is the boiling point of water at sea level?,refuse,
+Q45,dev,What did the WTO panel rule in December 2022 about the Section 232 steel tariffs?,refuse,
+Q46,test,What tariff does Japan charge on imported rice?,refuse,
+Q47,dev,What was Walmart's net income in fiscal 2025?,refuse,
+Q48,test,What interest rate did the Federal Reserve set in March 2025?,refuse,

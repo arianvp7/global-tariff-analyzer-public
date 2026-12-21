@@ -1,0 +1,121 @@
+{
+ "datasets": {
+  "announced_rates": {
+   "derived": false,
+   "description": "Added tariff rate (percentage points) quoted verbatim from the Federal Register document.",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 6,
+   "source": "Federal Register (GPO) and USTR press releases",
+   "source_url": "https://www.federalregister.gov/"
+  },
+  "companies": {
+   "derived": false,
+   "description": "15 companies: SEC 10-K revenue by geography and tariff sentences quoted from the 10-K.",
+   "kind": "observed",
+   "latest_date": "2026-07-15",
+   "licence": "public-domain",
+   "rows": 15,
+   "source": "SEC EDGAR filings and XBRL frames",
+   "source_url": "https://www.sec.gov/edgar"
+  },
+  "dollar_index": {
+   "derived": false,
+   "description": "Nominal broad trade-weighted US dollar index (H.10, Jan 2006 = 100, daily, from 2017).",
+   "kind": "observed",
+   "latest_date": "2026-12-11",
+   "licence": "public-domain",
+   "rows": 2481,
+   "source": "Federal Reserve Board, H.10 release: Nominal Broad Dollar Index (JRXWTFB_N.B), federalreserve.gov",
+   "source_url": "https://www.federalreserve.gov/releases/h10/"
+  },
+  "dollar_moves": {
+   "derived": false,
+   "description": "Dollar index change over each event window (day -1 close to day +1).",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 12,
+   "source": "Federal Reserve Board, H.10 release: Nominal Broad Dollar Index (JRXWTFB_N.B), federalreserve.gov",
+   "source_url": "https://www.federalreserve.gov/releases/h10/"
+  },
+  "events": {
+   "derived": false,
+   "description": "Dated US tariff announcements with the official Federal Register / USTR source of each date.",
+   "kind": "observed",
+   "latest_date": "2025-04-09",
+   "licence": "public-domain",
+   "rows": 12,
+   "source": "Federal Register (GPO) and USTR press releases",
+   "source_url": "https://www.federalregister.gov/"
+  },
+  "hs_chapters": {
+   "derived": false,
+   "description": "HS 2-digit chapter codes and titles used for product-category filters.",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 97,
+   "source": "Harmonized System chapter titles (WCO nomenclature as published by UN Comtrade)",
+   "source_url": "https://comtradeplus.un.org/"
+  },
+  "partner_actions": {
+   "derived": false,
+   "description": "Events that name each partner, and all-partner events (from the event scopes).",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 9,
+   "source": "Federal Register (GPO) and USTR press releases",
+   "source_url": "https://www.federalregister.gov/"
+  },
+  "passages": {
+   "derived": false,
+   "description": "Verbatim paragraphs (one passage per paragraph piece) used by the cited-passage search.",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 15166,
+   "source": "Federal Register full text and SEC 10-K filings",
+   "source_url": "https://www.federalregister.gov/"
+  },
+  "wdi_tariff_rates": {
+   "derived": false,
+   "description": "Applied tariff rate, all products (%), simple and trade-weighted mean, every economy, 2010 onward (World Bank staff estimates from WITS/TRAINS and WTO data; CC BY 4.0).",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "open",
+   "rows": 3858,
+   "source": "The World Bank: World Development Indicators, tariff rate, applied, all products (CC BY 4.0)",
+   "source_url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS"
+  },
+  "world.geojson": {
+   "derived": false,
+   "description": "Country boundaries (rounded).",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": null,
+   "source": "Natural Earth 1:110m countries",
+   "source_url": "https://www.naturalearthdata.com/"
+  }
+ },
+ "generated_at": "2026-12-21T05:04:22+00:00",
+ "notice": "Observed = historical data. Estimate = historical statistical estimate with uncertainty. Scenario = hypothetical what-if. Nothing here is a forecast.",
+ "profile": "public",
+ "withheld": {
+  "company_industry_cars": "derived from Ken French returns (the library forbids redistribution)",
+  "event_summaries": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "group_paths": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "industry_cars": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "partner_import_shares": "From UN Comtrade (public preview API): its source does not permit redistribution, so it is left out of the public build.",
+  "placebo": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "scenario_exposure": "From UN Comtrade (public preview API): its source does not permit redistribution, so it is left out of the public build.",
+  "scenario_sensitivity": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "slopes": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "spread": "From Kenneth R. French Data Library (49 industry portfolios, Fama-French factors): its source does not permit redistribution, so it is left out of the public build.",
+  "tariff_rates_by_chapter": "From World Bank WITS / UNCTAD TRAINS: redistribution permission is not confirmed, so it is left out of the public build.",
+  "tariff_rates_by_year": "From World Bank WITS / UNCTAD TRAINS: redistribution permission is not confirmed, so it is left out of the public build."
+ }
+}

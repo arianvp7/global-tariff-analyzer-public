@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Global Tariff Analyzer</title>
+  <meta name="description" content="US tariff announcements, trade exposure and historical industry stock reactions: observed data, statistical estimates and hypothetical scenarios, each labelled.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <button class="menu-btn" id="menuBtn" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+    <a class="brand" href="#/overview"><span class="logo" aria-hidden="true">◆</span> Global Tariff Analyzer</a>
+    <span class="fresh" id="freshness" aria-live="polite"></span>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch colour theme">◐</button>
+  </header>
+  <nav class="side" id="nav" aria-label="Main">
+    <a href="#/overview" data-route="overview">Overview</a>
+    <a href="#/map" data-route="map">Global map</a>
+    <a href="#/timeline" data-route="timeline">Timeline</a>
+    <a href="#/industries" data-route="industries">Industry impact</a>
+    <a href="#/companies" data-route="companies">Company exposure</a>
+    <a href="#/whatif" data-route="whatif">What-if simulator</a>
+    <a href="#/research" data-route="research">Source search</a>
+    <a href="#/methodology" data-route="methodology">Methodology &amp; data</a>
+  </nav>
+  <main id="main" tabindex="-1" aria-live="polite">
+    <div class="state loading" role="status">Loading data…</div>
+  </main>
+  <div class="tooltip" id="tip" role="tooltip" hidden></div>
+  <footer class="foot">
+    Historical data and statistical estimates; nothing here is a forecast or investment advice.
+    A project directed by Arian Vatanparast, built with AI assistance (Claude Code) · <a href="#/methodology">Sources &amp; licences</a>
+  </footer>
+  <script src="vendor/d3.v7.9.0.min.js"></script>
+  <script type="module" src="js/app.mjs"></script>
+</body>
+</html>

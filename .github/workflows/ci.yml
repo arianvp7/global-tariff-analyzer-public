@@ -1,0 +1,43 @@
+name: ci
+# Public repository checks. Free GitHub-hosted runners only; no secrets are used.
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]" || python -m pip install -e . pytest
+      - name: Licence register (every data file has a source whose terms allow redistribution)
+        run: python scripts/licence_check.py >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
+      - name: Secret and personal-data scan
+        run: python scripts/security_scan.py >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
+      - name: Python tests (tests that need restricted data skip with a reason)
+        run: pytest -q -rs
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: JavaScript unit tests
+        run: node --test web/tests/*.test.mjs
+      - name: Browser tests (Playwright, public build)
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 -d web &
+          sleep 2
+          node web/e2e/smoke.mjs http://127.0.0.1:8765/ --public
