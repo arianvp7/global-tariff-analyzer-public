@@ -73,7 +73,7 @@ itself is excluded from the public repository.
 
 | Suite | Private development repository | Public export |
 |---|---|---|
-| Python | 627 passed, 23 skipped, 0 failed | 329 passed, 194 skipped (each with a reason: restricted data or a private-study document), 0 failed |
+| Python | 627 passed, 23 skipped, 0 failed | 332 passed, 191 skipped (each with a reason: restricted data or a private-study document), 0 failed (GitHub Actions) |
 | JavaScript unit | 8/8 | 7 passed, 1 skipped (the golden what-if comparison needs the full build) |
 | Browser (Playwright) | full build 28/28, public build 26/26 | public build 26/26, plus the anonymous check of the live site |
 | Licence register check | passes (restricted files allowed only because of the private marker) | passes strictly |

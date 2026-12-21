@@ -59,7 +59,7 @@ hypothetical scenario."
   threshold.
 - **Testing:** private repository: 650 pytest tests (627 pass, 23 skip), 8 JS unit tests including a golden test that
   the JS what-if equals the Python one on all 29 industries, and Playwright browser tests of every page on desktop and
-  mobile (28 for the full build, 26 for the public build). Public repository: 329 pass and 194 skip, each skip stating
+  mobile (28 for the full build, 26 for the public build). Public repository (GitHub Actions): 332 pass and 191 skip, each skip stating
   that it needs restricted data or a private-study document.
 - **Security:** static site, strict CSP, escaped output, no secrets, dependency audit, licence gate in the export.
 - **Licensing work (a good interview story):** three sources had unclear terms. Reading the providers' own pages
