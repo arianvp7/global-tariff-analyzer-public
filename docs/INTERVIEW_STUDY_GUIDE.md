@@ -1,95 +1,135 @@
 # Interview study guide: Global Tariff Analyzer
 
-## Two versions: know which one you are describing
+Use this guide to explain the project accurately in an interview. Each section gives the facts to know and the wording
+to use. Check the live site before quoting a number: https://arianvp7.github.io/global-tariff-analyzer-public/
 
-- **Public website and repository** (`arianvp7/global-tariff-analyzer-public`, GitHub Pages): announcement timeline
-  with Federal Register sources, a world map of applied tariff rates (World Bank, CC BY 4.0), the Federal Reserve
-  Board dollar index, 15 companies' 10-K exposure, and source search. It contains only data that may be republished.
-- **Private full study** (`global-tariff-analyzer`, private): adds the industry event study, exposure spread,
-  placebo test and what-if simulator. These are computed from Ken French returns, which may not be redistributed.
-  You can show them on your own laptop, but not on the public site.
+## 1. Two versions: know which one you are describing
 
-## The 30-second pitch
+| | Public website and repository | Private full study |
+|---|---|---|
+| Where | `arianvp7/global-tariff-analyzer-public`, GitHub Pages | `arianvp7/global-tariff-analyzer` (private) |
+| Data | only sources whose terms allow republishing: Federal Register, USTR, SEC EDGAR, Federal Reserve Board, World Bank WDI (CC BY 4.0), BLS price indexes, Natural Earth | adds Ken French daily industry returns, UN Comtrade trade shares and WITS tariff rates, which may not be redistributed |
+| Industry impact | abnormal change in BLS **producer and import prices** after each announcement | abnormal **stock returns** (CAR) of 49 industries |
+| Company view | 10-K exposure + the BLS price index of the company's industry | 10-K exposure + the industry's CAR |
+| What-if | price response to a hypothetical China tariff, from 6 past China actions | CAR response scaled by China import exposure |
+| Also | world tariff map, timeline, dollar index, source search, methodology | exposure spread, placebo test, regression |
 
-"I directed an AI-assisted build of a tariff research dashboard on top of an event study I had commissioned the same way. It takes the 12 dated US tariff announcements since
-2018 from the Federal Register, measures how 49 US industries' stocks reacted in the two trading days after each one, and
-checks whether industries that import more from China reacted differently. The full version has industry and company views and a
-what-if simulator. The public site shows what may legally be republished: a world tariff map, an announcement
-timeline with official sources, company 10-K exposure, and a search over the official documents that only quotes them. Every number is labelled as observed data, an estimate with uncertainty, or a
-hypothetical scenario."
+You can show the private version on your own laptop, but not publish it.
 
-## Business value
+## 2. The 30-second pitch
 
-- **Who would use it:** corporate strategy and sourcing teams, equity and credit analysts, trade-policy researchers.
-- **Questions it answers:** Which industries are most exposed to a partner's imports? How did comparable industries
-  react to past announcements, and with how much uncertainty? What does a proposed tariff imply, at most, for an
-  industry like mine? What did the official notice actually say?
-- **Why the labelling matters:** decision makers over-trust point estimates. Showing intervals, placebo bands and
-  "not a forecast" labels is the difference between research and a guess dressed up as one.
+"I directed an AI-assisted build of a public tariff research dashboard. It takes the 12 dated US tariff announcements
+since 2018 from the Federal Register and asks what happened next: how producer and import prices moved in 39 BLS
+price indexes, with confidence intervals, and what a hypothetical new tariff on China would imply if it worked like
+past ones. It also maps applied tariff rates worldwide, quotes what 15 companies say about tariffs in their 10-Ks,
+and has a search that only quotes official documents. The part I'm proudest of is the data discipline: I checked
+every source's licence and rebuilt the features whose data couldn't legally be republished, and every number is
+labelled as observed data, a historical estimate, or a hypothetical scenario."
 
-## Statistical methodology (be ready to explain)
+## 3. Business value
 
-1. **Event study.** For each industry *i* and event, fit the market model R_i = α + β·R_m + ε on trading days −250 to
-   −30. The abnormal return is the actual return minus α̂ + β̂·R_m; the CAR sums it over days 0 and +1. Its standard
-   error is the prediction variance of the summed abnormal returns: the residual variance over the two days plus the
-   estimation error of α̂ and β̂ (`eventstudy.abnormal_linear`), giving a t-statistic and a 95% interval.
-2. **Exposure.** An industry's China import share = imports from China ÷ imports from the world, mapping HS chapters
-   to industries with a hand-written crosswalk (some chapters are split by weights).
-3. **Spread.** Average CAR of high-exposure minus low-exposure industries, with a bootstrap interval. Caveat: industries
-   on the same day share news, so the bootstrap's independence assumption makes the interval too narrow.
-4. **Placebo test.** The same spread on many random non-event days; if the real spread sits inside the placebo 95% band,
-   it is not distinguishable from ordinary days.
-5. **Regression.** CAR on exposure per event (OLS, HC1 robust SE) and pooled.
-6. **What-if.** For each past China action, slope ÷ added rate = CAR per tariff point per unit of exposure. Six such
-   values give a mean and a prediction interval (mean ± t₀.₉₇₅,ₙ₋₁·sd·√(1 + 1/n)). A proposal's range for an industry is
-   exposure × rate × that interval. It is linear, assumes the next action resembles past ones, and warns when the rate
-   is outside 10–25 points or the partner is not China.
-7. **Honest result to quote:** most individual industry CARs are not significant; in the interval chart only a few
-   events (for example E11, the April 2025 reciprocal-tariff order) show a spread whose interval excludes zero. Check
-   the live numbers on the Overview page before quoting.
+- **Users:** sourcing and procurement teams, corporate strategy, equity and credit analysts, trade-policy researchers.
+- **Questions it answers:** Did prices in my industry move after past tariff announcements, and how sure can we be?
+  What did the official notice actually say? How exposed does a company say it is? What range of price response is
+  consistent with past China actions for a given rate?
+- **Why the labelling matters:** decision makers over-trust point estimates. Intervals, "not a forecast" labels and
+  extrapolation warnings separate research from a guess.
 
-## Technical implementation
+## 4. Methodology of the public price study (`src/tariffstudy/pricestudy.py`)
 
-- **Python:** pandas, statsmodels, scipy, DuckDB (warehouse checked against the pandas results to 1e-10).
-- **Export:** `scripts/export_web.py` turns the pipeline's outputs into JSON, one dataset per file, each tagged with
-  kind, licence and source; three licence profiles from the same code.
-- **Front end:** vanilla ES modules, no build step; D3 for the Equal Earth map, zoom, interval charts and line charts;
-  hash routing; dark/light theme; accessibility (skip link, ARIA, keyboard-selectable countries); CSV/JSON downloads.
-- **Source search (not generative AI):** BM25 implemented in JavaScript over 15,166 passages, ranked in the browser; refuses below a score
-  threshold.
-- **Testing:** private repository: 650 pytest tests (627 pass, 23 skip), 8 JS unit tests including a golden test that
-  the JS what-if equals the Python one on all 29 industries, and Playwright browser tests of every page on desktop and
-  mobile (28 for the full build, 26 for the public build). Public repository (GitHub Actions): 332 pass and 191 skip, each skip stating
-  that it needs restricted data or a private-study document.
-- **Security:** static site, strict CSP, escaped output, no secrets, dependency audit, licence gate in the export.
-- **Licensing work (a good interview story):** three sources had unclear terms. Reading the providers' own pages
-  showed that Ken French forbids redistribution, and that FRED's terms restrict its copy while the Federal Reserve
-  Board's own site is public domain. WITS stayed unconfirmed. So the public build swaps in the Board's series and the
-  World Bank WDI tariff indicators (CC BY 4.0), excludes the rest, and is published from a clean export with a fresh
-  git history, because the private repository's history contains the restricted files.
+1. **Data.** 39 monthly BLS series, 2016–2025: 32 industry producer price indexes (NAICS), 1 commodity index
+   (soybeans), and 6 import price indexes (all imports and imports from China, Canada, Mexico, Japan and the EU).
+2. **Normal trend.** Monthly log changes. The estimation window is the 24 months before the announcement month; its
+   mean change m and standard deviation sd describe "normal".
+3. **Abnormal change.** For a window of k = 3 or 6 months: abnormal = actual log change over k months − k·m.
+4. **Uncertainty.** se = sd·√(k + k²/24): the first term is the noise of k new months, the second the error in the
+   estimated trend. A 95% interval uses the t distribution with 23 degrees of freedom.
+5. **What-if.** For the six past China actions with a quoted added rate (E02, E03, E04, E05, E06, E08: 25, 25, 10, 10,
+   15 and 10 points), abnormal change ÷ rate = sensitivity per tariff point. Their mean and a prediction interval,
+   mean ± t·sd·√(1 + 1/n), are multiplied by the rate you enter. Outside 10–25 points the page warns that this is an
+   extrapolation.
+6. **Verification.** Five unit tests check the formulas against hand calculations; a JavaScript test checks that the
+   browser's what-if equals the Python one for every industry.
 
-## Likely questions
+**Results you can quote (3-month window, check the site first):**
+- Iron and steel mills PPI after the February 2025 steel and aluminum restoration (E09): +17.6%, 95% interval +3.4%
+  to +31.8%. After the auto tariffs (E10): +23.7% (+9.6% to +37.8%).
+- Alumina and aluminum PPI after the March 2018 Section 232 proclamations (E01): +5.4% (+1.8% to +8.9%).
+- Import prices from China after E10: −1.7% (−2.3% to −1.0%). That is consistent with exporters absorbing part of
+  the tariff, but the data cannot prove it.
+- Overall: 76 of 468 index-event pairs have a 95% interval that excludes zero at 3 months (89 at 6 months). About 23
+  would do so by chance alone, so treat single results with care.
 
-- *Why an event study instead of a regression on prices?* It isolates the announcement's effect from market-wide moves
-  and gives a clean, testable question: was the return on these days unusual for this industry?
-- *How do you know the effect is real?* Intervals, the placebo comparison, and robustness to other models/windows in
-  the study code. Several events were anticipated, which biases CARs toward zero; they are flagged.
-- *Why not use an LLM for the assistant?* $0 budget and no fabricated citations: retrieval returns the source's own
-  words with a link. Free options were compared in docs/AI_INTEGRATION.md: hosted free tiers would expose a key in
-  a static site; in-browser models are private but large. The recommended next step is in-browser semantic search,
-  which still only quotes the sources.
-- *Biggest limitation?* Twelve events, industry-level data, and tariff-rate data that miss Section 232/301 duties.
+## 5. Methodology of the private stock-return study (only if asked)
 
-## Who did what (be accurate when you talk about it)
+Market-model event study: R_i = α + β·R_m + ε fitted on trading days −250 to −30, CAR over days 0 and +1 with a
+prediction-variance standard error; exposure = China import share via an HS-to-industry crosswalk; high-minus-low
+exposure spread with a bootstrap interval; a placebo test on random non-event days; regression of CAR on exposure.
+Most individual industry CARs are not significant.
 
-- **Original study (tariff-event-study):** developed with AI assistance (Claude Code) under Arian Vatanparast's
-  direction; work was split into GitHub issues, done on branches, and merged from his account. Its own
-  `docs/AUTHORSHIP.md` says the git history cannot show who typed each change and credits no file to him as its author.
-  Say: "I directed and reviewed an AI-assisted build", not "I wrote every line".
-- **This repository's new parts** (export script, web app, JS tests, browser tests, licence resolution, open-data
-  fetcher, public export, deployment workflows, these docs): written by an AI coding assistant (Claude Code) on
-  2026-12-21 at Arian's request, reviewed through automated tests and screenshots. Arian has
-  not yet reviewed the code himself. An attempt to delegate the build to Codex produced only stubs and was discarded.
-- **What Arian can credibly claim:** choosing the project and its questions, insisting on data integrity, licence and
-  labelling rules, directing the work, and being able to explain the methodology above. Study this guide and the
-  Methods page until you can explain every step without notes.
+## 6. Technical implementation
+
+- **Python:** pandas, statsmodels, scipy, DuckDB. `scripts/export_web.py` writes one JSON file per dataset, each tagged
+  with its kind (observed / estimate / scenario), licence and source. A licence profile decides what may be written.
+- **Front end:** plain ES modules, no build step, vendored D3 (Equal Earth map, interval charts, line charts), hash
+  routing, dark/light theme, accessibility (skip link, ARIA, keyboard navigation), CSV/JSON downloads.
+- **Source search (not generative AI):** keyword retrieval over 15,166 passages from 16 Federal Register documents
+  and 15 10-Ks, running in the browser. Version 1 (BM25) always showed something: on 120 hand-written questions it
+  answered 48 of 59 answerable questions but declined 0 of 50 that it could not answer. Version 2 shows a passage
+  only if it contains at least 50% of the question's rarity-weighted words. It searches only a company's own 10-K
+  when the question names that company, and it lists the words it found nowhere. Result: 53 of 59 answered, 36 of
+  50 declined. The threshold was tuned on the 24 development questions only, to avoid fitting it to the test set.
+- **Testing:**
+  - Private repository: 655 pytest tests (635 pass, 20 skip); 11 JavaScript unit tests, including golden tests
+    against the Python code and a search-quality regression test; Playwright tests of every page on desktop and mobile.
+  - Public repository: the same suite in GitHub Actions. Tests that need restricted data are skipped with a stated
+    reason, never counted as passed.
+- **Security:** static site, strict Content Security Policy, all data escaped, no cookies, accounts, API keys or
+  third-party requests. CI runs a secret and personal-data scan, a dependency audit and a licence gate.
+- **Deployment:** GitHub Pages ($0). The deploy workflow refuses any build whose manifest is not "public". The public
+  repository is a clean export with a fresh git history, because the private history contains restricted files.
+
+## 7. The licensing story (a strong behavioural answer)
+
+Five sources had unclear or restrictive terms. Reading each provider's own terms showed:
+
+- **Ken French data:** redistribution is forbidden in any form.
+- **FRED's copy of the dollar index:** FRED's terms restrict it, but the Federal Reserve Board's own copy is public
+  domain.
+- **WITS:** could not be confirmed.
+- **UN Comtrade:** forbids redistribution.
+- **US Census API:** needs a key and has no explicit reuse statement.
+
+So the public build:
+
+- uses the Board's dollar-index series;
+- uses World Bank WDI tariff rates (CC BY 4.0) instead of WITS;
+- uses BLS price indexes (public domain) for industry impact.
+
+It excludes everything else, and the code enforces this. The trade-off to state plainly: the public site measures
+price effects, not stock-market reactions, because that is what the legal data support.
+
+## 8. Likely questions
+
+- *Why monthly prices instead of daily stock returns?* Licensing. Daily industry returns with redistribution
+  permission were not available, but BLS price indexes are public domain. Prices also answer a business question
+  directly: did input costs move?
+- *How do you know an effect is the tariff?* You don't, fully. Monthly windows include other news, so this is
+  evidence consistent with a tariff effect, not proof. Intervals, the 24-month baseline and the count of results
+  expected by chance are on the page.
+- *Why not an LLM assistant?* The budget was $0, and an LLM can produce fabricated citations. A hosted free tier would
+  expose an API key in a static site. The search quotes sources verbatim and declines when the evidence is weak. The
+  next step evaluated is in-browser semantic search, which still only quotes (`docs/AI_INTEGRATION.md`).
+- *Biggest limitations?* There are 12 events, and the what-if rests on 6 of them. Industry-level data say nothing
+  about a specific firm. WDI tariff rates miss Section 232/301 duties.
+
+## 9. Who did what (be accurate)
+
+- **Original study (tariff-event-study):** built with AI assistance (Claude Code) under Arian Vatanparast's direction.
+  Its `docs/AUTHORSHIP.md` credits no file to him as author.
+- **This project's new parts:** the export, web app, BLS price study, search v2, tests, licence work, public export
+  and deployment. An AI coding assistant (Claude Code) wrote them in December 2026 at Arian's direction, and they
+  were checked with automated tests and screenshots. Arian has not reviewed the code line by line.
+- **What Arian can credibly claim:** choosing the project and its questions, setting the data-integrity, licensing and
+  labelling rules, directing and checking the work, and explaining the methodology above. Say "I directed and
+  reviewed an AI-assisted build", never "I wrote the code".

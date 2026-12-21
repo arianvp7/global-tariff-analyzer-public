@@ -62,6 +62,13 @@ Sources used in the public build:
 | Natural Earth | public domain |
 | Federal Reserve Board H.10 | public domain (cite the Board) |
 | World Bank WDI | CC BY 4.0 (cited on every panel) |
+| U.S. Bureau of Labor Statistics (PPI, import price indexes) | public domain: "You are free to use our public domain material without specific permission" (bls.gov/opub/copyright-information.htm, read 2026-12-21); cite BLS. The API terms ask for the access date and the statement "BLS.gov cannot vouch for the data or analyses derived from these data", both in the extract header and on the pages; values are not modified |
+
+**Restored with public data (2026-12-21).** The industry impact page, the company price panel and the what-if
+simulator now run on the BLS indexes with an independent calculation (`src/tariffstudy/pricestudy.py`). No Ken
+French, FRED, WITS or Comtrade value or estimate is in the public build; `scripts/make_public_export.py` refuses to
+run otherwise, and `scripts/licence_check.py` passes on the export (no file of a source marked no is tracked there). The US Census trade API was considered
+for partner trade shares and not used: it now requires a registered key, and no explicit reuse statement was found.
 
 Not used anywhere in the site: Yahoo Finance (its terms forbid redistribution).
 
@@ -73,15 +80,20 @@ itself is excluded from the public repository.
 
 | Suite | Private development repository | Public export |
 |---|---|---|
-| Python | 627 passed, 23 skipped, 0 failed | 332 passed, 191 skipped (each with a reason: restricted data or a private-study document), 0 failed (GitHub Actions) |
-| JavaScript unit | 8/8 | 7 passed, 1 skipped (the golden what-if comparison needs the full build) |
-| Browser (Playwright) | full build 28/28, public build 26/26 | public build 26/26, plus the anonymous check of the live site |
+| Python | 635 passed, 20 skipped, 0 failed | see the public repository's GitHub Actions run (tests that need restricted data or a private-study document are skipped with the reason) |
+| JavaScript unit | 11/11 (full build); 10 passed, 1 skipped (public build: the stock-model golden test needs the full build) | 10 passed, 1 skipped |
+| Browser (Playwright) | full build 30/30, public build 34/34 (desktop and mobile, including a no-horizontal-scroll check on every page) | public build 34/34, plus the anonymous check of the live site |
+| Search quality (`web/tests/eval_search.mjs`) | 53/59 answerable answered, 36/50 unanswerable declined | same |
 | Licence register check | passes (restricted files allowed only because of the private marker) | passes strictly |
 
 ## 7. Remaining limitations
 
-- The public site has no industry-impact or what-if results. No daily industry return series with confirmed
+- The public industry, company and what-if pages measure **prices** (monthly BLS indexes), not stock returns. Monthly
+  changes mix the tariff with everything else in the same months; most 95% intervals include zero, and the what-if
+  rests on six past China actions, so its prediction ranges are wide. No daily industry return series with confirmed
   redistribution permission was found.
+- Company-to-industry links are a manual SIC-based choice per company (Best Buy is a retailer linked to the
+  manufacturing index of what it sells, noted on the page).
 - Rebuilding `web/data` from a fresh public clone needs the restricted downloads. That full path has not been tested
   end to end.
 - WDI tariff data end in 2022 for most economies, and they do not include Section 232/301 or IEEPA duties.

@@ -45,6 +45,27 @@ WDI = ("The World Bank: World Development Indicators, tariff rate, applied, all 
 COMTRADE = ("UN Comtrade (public preview API)", "https://comtradeplus.un.org/")
 SEC = ("SEC EDGAR filings and XBRL frames", "https://www.sec.gov/edgar")
 NE = ("Natural Earth 1:110m countries", "https://www.naturalearthdata.com/")
+BLS = ("U.S. Bureau of Labor Statistics: Producer Price Indexes and Import Price Indexes (public domain)",
+       "https://www.bls.gov/ppi/")
+# Each company's closest BLS industry index, chosen by hand from its SIC code (sec_companies.csv). Best Buy is a
+# retailer: linked to the index of the goods it mostly sells, and labelled so.
+COMPANY_PRICE_SERIES = {
+    "AAPL": ("PCU334111334111", "SIC 3571 electronic computers"),
+    "BBY": ("PCU334---334---", "retailer (SIC 5731); index of the electronics it sells, not of its own prices"),
+    "NKE": ("PCU316210316210", "SIC 3021 rubber and plastics footwear"),
+    "HAS": ("PCU339---339---", "SIC 3944 games and toys (in NAICS 339)"),
+    "MAT": ("PCU339---339---", "SIC 3942 dolls and stuffed toys (in NAICS 339)"),
+    "WHR": ("PCU33522-33522-", "SIC 3630 household appliances"),
+    "NUE": ("PCU331110331110", "SIC 3312 steel works"),
+    "AA": ("PCU3313--3313--", "SIC 3334 primary aluminum"),
+    "F": ("PCU336110336110", "SIC 3711 motor vehicles"),
+    "GM": ("PCU336110336110", "SIC 3711 motor vehicles"),
+    "HOG": ("PCU336991336991", "SIC 3751 motorcycles"),
+    "CAT": ("PCU333120333120", "SIC 3531 construction machinery"),
+    "DE": ("PCU333111333111", "SIC 3523 farm machinery"),
+    "BA": ("PCU336411336411", "SIC 3721 aircraft"),
+    "TSN": ("PCU311615311615", "SIC 2015 poultry processing"),
+}
 ALLOWED = {"public": {"public-domain", "open"}, "public+unclear": {"public-domain", "open", "unclear"},
            "full": {"public-domain", "open", "unclear", "no-redistribution"}}
 
@@ -130,11 +151,13 @@ def main(argv=None) -> int:
     srcs, passages = [], []
     for src, text in corpus:
         srcs.append({"id": src.source_id, "kind": src.kind, "title": src.title, "citation": src.citation,
-                     "date": src.date, "url": src.url})
+                     "date": src.date, "url": src.url, "header": src.header})
         for p in assistant.passages(src.source_id, text):
             passages.append({"s": src.source_id, "t": text[p.start:p.end]})
     lic = "public-domain"
-    x.put("passages", {"sources": srcs, "rows": passages}, kind="observed", licence=lic,
+    x.put("passages", {"sources": srcs, "rows": passages, "company_names": assistant.COMPANY_NAMES,
+                       "rule": {"min_coverage": assistant.MIN_COVERAGE, "header_weight": assistant.HEADER_WEIGHT,
+                                "min_terms": assistant.MIN_TERMS, "candidates": assistant.CANDIDATES, "top_k": assistant.TOP_K}}, kind="observed", licence=lic,
           source=("Federal Register full text and SEC 10-K filings", "https://www.federalregister.gov/"),
           description="Verbatim paragraphs (one passage per paragraph piece) used by the cited-passage search.")
 
@@ -240,6 +263,52 @@ def main(argv=None) -> int:
                           "2010 onward (World Bank staff estimates from WITS/TRAINS and WTO data; CC BY 4.0).")
     else:
         x.skipped["wdi_tariff_rates"] = "data/extract/wdi_tariff_rates.csv missing: run scripts/fetch_open_data.py"
+
+    # --- public-domain replacement analyses: BLS price event study (src/tariffstudy/pricestudy.py) ----------
+    from tariffstudy import pricestudy
+    bls_file = paths.EXTRACT / "bls_price_indexes.csv"
+    if bls_file.exists():
+        bls = pd.read_csv(bls_file, skiprows=1)
+        cat = bls.drop_duplicates("series_id")[["series_id", "label", "group"]]
+        ser = {sid: pricestudy.monthly(g) for sid, g in bls.groupby("series_id")}
+        bls_rows = bls.assign(date=bls.year.astype(str) + "-" + bls.month.map("{:02d}".format))
+        x.put("price_series", {"series": rows(cat), "rows": rows(bls_rows[["series_id", "date", "value"]])},
+              kind="observed", licence="public-domain", source=BLS, date_keys=(),
+              description="Monthly price indexes (not seasonally adjusted): PPI by industry and import prices by origin.")
+        x.meta["price_series"]["latest_date"] = str(bls_rows.date.max())
+        eff = []
+        for e in evs:
+            mo = pd.Period(e.announce_date, "M")
+            for sid, idx in ser.items():
+                for k in (3, 6):
+                    f = pricestudy.effect(idx, mo, k=k, n=24)
+                    if f is None:
+                        continue
+                    eff.append({"series_id": sid, "event_id": e.event_id, "event_month": str(mo), "window_months": k,
+                                "abnormal": f.abnormal, "actual": f.actual, "expected": f.expected, "se": f.se,
+                                "t": f.t, "ci_low": f.ci_low, "ci_high": f.ci_high, "n_est": f.n_est})
+        x.put("price_effects", eff, kind="estimate", licence="public-domain", derived=True, source=BLS,
+              description="Abnormal log price change in the k months from the announcement month, versus the index's "
+                          "own drift over the previous 24 months, with a 95% interval (pricestudy.effect).")
+        rate_of = {r_.event_id: float(r_.added_rate_pp) for r_ in rates.itertuples()}
+        sc = []
+        for sid in cat[cat.group != "origin"].series_id:
+            for k in (3, 6):
+                got = {d["event_id"]: d["abnormal"] for d in eff if d["series_id"] == sid and d["window_months"] == k}
+                sv = pricestudy.sensitivities(got, rate_of)
+                if sv:
+                    sc.append({"series_id": sid, "window_months": k, "n": sv.n, "mean": sv.mean, "sd": sv.sd,
+                               "multiplier": sv.multiplier, "per_event": [{"event_id": a, "per_point": b} for a, b in sv.per_event]})
+        x.put("price_scenario", {"rows": sc, "rates": [{"event_id": k_, "added_rate_pp": v} for k_, v in sorted(rate_of.items())],
+                                 "rate_min": min(rate_of.values()), "rate_max": max(rate_of.values())},
+              kind="scenario-input", licence="public-domain", derived=True, source=BLS,
+              description="Abnormal price change per tariff point over the past China actions with a quoted added rate; "
+                          "95% prediction range for one more action (pricestudy.sensitivities).")
+        x.put("company_price_links", [{"ticker": t_, "series_id": s_, "basis": b_} for t_, (s_, b_) in COMPANY_PRICE_SERIES.items()],
+              kind="observed", licence="public-domain", source=BLS,
+              description="Each company's closest BLS industry price index, chosen by hand from its SIC code.")
+    else:
+        x.skipped["price_effects"] = "data/extract/bls_price_indexes.csv missing: run scripts/fetch_open_data.py"
 
     # --- what-if inputs: sensitivity (estimate) and Comtrade-derived exposure shares ------------
     try:

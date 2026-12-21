@@ -20,6 +20,16 @@
    "source": "SEC EDGAR filings and XBRL frames",
    "source_url": "https://www.sec.gov/edgar"
   },
+  "company_price_links": {
+   "derived": false,
+   "description": "Each company's closest BLS industry price index, chosen by hand from its SIC code.",
+   "kind": "observed",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 15,
+   "source": "U.S. Bureau of Labor Statistics: Producer Price Indexes and Import Price Indexes (public domain)",
+   "source_url": "https://www.bls.gov/ppi/"
+  },
   "dollar_index": {
    "derived": false,
    "description": "Nominal broad trade-weighted US dollar index (H.10, Jan 2006 = 100, daily, from 2017).",
@@ -80,6 +90,36 @@
    "source": "Federal Register full text and SEC 10-K filings",
    "source_url": "https://www.federalregister.gov/"
   },
+  "price_effects": {
+   "derived": true,
+   "description": "Abnormal log price change in the k months from the announcement month, versus the index's own drift over the previous 24 months, with a 95% interval (pricestudy.effect).",
+   "kind": "estimate",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 936,
+   "source": "U.S. Bureau of Labor Statistics: Producer Price Indexes and Import Price Indexes (public domain)",
+   "source_url": "https://www.bls.gov/ppi/"
+  },
+  "price_scenario": {
+   "derived": true,
+   "description": "Abnormal price change per tariff point over the past China actions with a quoted added rate; 95% prediction range for one more action (pricestudy.sensitivities).",
+   "kind": "scenario-input",
+   "latest_date": null,
+   "licence": "public-domain",
+   "rows": 66,
+   "source": "U.S. Bureau of Labor Statistics: Producer Price Indexes and Import Price Indexes (public domain)",
+   "source_url": "https://www.bls.gov/ppi/"
+  },
+  "price_series": {
+   "derived": false,
+   "description": "Monthly price indexes (not seasonally adjusted): PPI by industry and import prices by origin.",
+   "kind": "observed",
+   "latest_date": "2025-12",
+   "licence": "public-domain",
+   "rows": 4674,
+   "source": "U.S. Bureau of Labor Statistics: Producer Price Indexes and Import Price Indexes (public domain)",
+   "source_url": "https://www.bls.gov/ppi/"
+  },
   "wdi_tariff_rates": {
    "derived": false,
    "description": "Applied tariff rate, all products (%), simple and trade-weighted mean, every economy, 2010 onward (World Bank staff estimates from WITS/TRAINS and WTO data; CC BY 4.0).",
@@ -101,7 +141,7 @@
    "source_url": "https://www.naturalearthdata.com/"
   }
  },
- "generated_at": "2026-12-21T05:04:22+00:00",
+ "generated_at": "2026-12-21T06:43:12+00:00",
  "notice": "Observed = historical data. Estimate = historical statistical estimate with uncertainty. Scenario = hypothetical what-if. Nothing here is a forecast.",
  "profile": "public",
  "withheld": {

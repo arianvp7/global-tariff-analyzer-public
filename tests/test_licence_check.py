@@ -39,7 +39,7 @@ def test_verdicts_as_read_from_the_terms_on_2026_12_05(sources):
     # content in a database given to others. The Board's own site (fed_h10) and WDI (CC BY 4.0) replace them publicly.
     assert v == {"french": "no", "federal_register": "yes", "ustr_dates": "yes", "comtrade": "no",
                  "wits_trains": "unclear", "fred": "no", "naturalearth": "yes", "sec_edgar": "yes",
-                 "sec_fsn": "yes", "yahoo": "no", "project": "yes", "fed_h10": "yes", "wdi": "yes"}
+                 "sec_fsn": "yes", "yahoo": "no", "project": "yes", "fed_h10": "yes", "wdi": "yes", "bls": "yes"}
     by = {s.source_id: s for s in sources}
     assert by["yahoo"].terms_url == "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html"
     assert "2(h)" in by["yahoo"].licence

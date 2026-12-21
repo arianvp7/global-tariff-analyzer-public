@@ -13,6 +13,13 @@
    Replaces the WITS/TRAINS extract for the year-level rates (WITS/TRAINS itself has no confirmed
    redistribution permission).
 
+3. U.S. Bureau of Labor Statistics: Producer Price Indexes by industry (NAICS) and Import Price Indexes by
+   locality of origin, monthly, 2016-2025, from the public API v1 (no key; at most 25 series and 10 years a call).
+   Terms: https://www.bls.gov/opub/copyright-information.htm says BLS material is in the public domain and may be
+   used without permission, citing BLS as the source. The API terms ask for the access date and the disclaimer
+   "BLS.gov cannot vouch for the data or analyses derived from these data." Both are written into the file header.
+   Replaces, for the public build, the inputs of the industry, company and what-if analyses (Ken French returns).
+
 Usage: python scripts/fetch_open_data.py   (writes data/extract/fed_h10_broad_dollar.csv and
 data/extract/wdi_tariff_rates.csv; both files are small and redistributable)."""
 from __future__ import annotations
@@ -90,11 +97,86 @@ def wdi(today: date) -> int:
     return len(out)
 
 
+# (series id, label, group). Labels are NAICS / BLS titles typed here; group "industry" = PPI by NAICS industry,
+# "commodity" = PPI commodity index, "origin" = import price index by locality of origin.
+BLS_SERIES = [
+    ("PCU311---311---", "Food manufacturing", "industry"),
+    ("PCU312---312---", "Beverage and tobacco product manufacturing", "industry"),
+    ("PCU313---313---", "Textile mills", "industry"),
+    ("PCU315---315---", "Apparel manufacturing", "industry"),
+    ("PCU321---321---", "Wood product manufacturing", "industry"),
+    ("PCU322---322---", "Paper manufacturing", "industry"),
+    ("PCU325---325---", "Chemical manufacturing", "industry"),
+    ("PCU326---326---", "Plastics and rubber products manufacturing", "industry"),
+    ("PCU327---327---", "Nonmetallic mineral product manufacturing", "industry"),
+    ("PCU331---331---", "Primary metal manufacturing", "industry"),
+    ("PCU332---332---", "Fabricated metal product manufacturing", "industry"),
+    ("PCU333---333---", "Machinery manufacturing", "industry"),
+    ("PCU334---334---", "Computer and electronic product manufacturing", "industry"),
+    ("PCU335---335---", "Electrical equipment, appliance and component manufacturing", "industry"),
+    ("PCU336---336---", "Transportation equipment manufacturing", "industry"),
+    ("PCU337---337---", "Furniture and related product manufacturing", "industry"),
+    ("PCU339---339---", "Miscellaneous manufacturing", "industry"),
+    ("PCU331110331110", "Iron and steel mills and ferroalloy manufacturing", "industry"),
+    ("PCU3313--3313--", "Alumina and aluminum production and processing", "industry"),
+    ("PCU336110336110", "Automobile and light duty motor vehicle manufacturing", "industry"),
+    ("PCU3363--3363--", "Motor vehicle parts manufacturing", "industry"),
+    ("PCU33522-33522-", "Major household appliance manufacturing", "industry"),
+    ("PCU333111333111", "Farm machinery and equipment manufacturing", "industry"),
+    ("PCU333120333120", "Construction machinery manufacturing", "industry"),
+    ("PCU336411336411", "Aircraft manufacturing", "industry"),
+    ("PCU336991336991", "Motorcycle, bicycle and parts manufacturing", "industry"),
+    ("PCU334111334111", "Electronic computer manufacturing", "industry"),
+    ("PCU311615311615", "Poultry processing", "industry"),
+    ("PCU316210316210", "Footwear manufacturing", "industry"),
+    ("PCU326211326211", "Tire manufacturing (except retreading)", "industry"),
+    ("PCU334413334413", "Semiconductor and related device manufacturing", "industry"),
+    ("PCU339920339920", "Sporting and athletic goods manufacturing", "industry"),
+    ("WPU01830131", "Soybeans (farm products)", "commodity"),
+    ("EIUIR", "All imports", "origin"),
+    ("EIUCOCHNTOT", "Imports from China", "origin"),
+    ("EIUCOCANTOT", "Imports from Canada", "origin"),
+    ("EIUCOMEXTOT", "Imports from Mexico", "origin"),
+    ("EIUCOJPNTOT", "Imports from Japan", "origin"),
+    ("EIUCOEECTOT", "Imports from the European Union", "origin"),
+]
+BLS_URL = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+
+
+def bls(today: date) -> int:
+    ids = [s[0] for s in BLS_SERIES]
+    meta = {s[0]: s for s in BLS_SERIES}
+    out = []
+    for i in range(0, len(ids), 25):
+        body = json.dumps({"seriesid": ids[i:i + 25], "startyear": "2016", "endyear": "2025"}).encode()
+        req = urllib.request.Request(BLS_URL, data=body, headers={**UA, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            d = json.load(r)
+        if d.get("status") != "REQUEST_SUCCEEDED":
+            raise SystemExit(f"BLS API: {d.get('status')} {d.get('message')}")
+        for s in d["Results"]["series"]:
+            rows = [x for x in s["data"] if x["period"].startswith("M") and x["period"] != "M13" and x["value"] not in ("-", "")]
+            if len(rows) < 60:
+                raise SystemExit(f"BLS {s['seriesID']}: only {len(rows)} months; refusing to write")
+            sid, label, group = meta[s["seriesID"]]
+            out += [[sid, label, group, int(x["year"]), int(x["period"][1:]), float(x["value"])] for x in rows]
+    out.sort()
+    with open(EXTRACT / "bls_price_indexes.csv", "w", newline="") as f:
+        f.write("U.S. Bureau of Labor Statistics, Producer Price Indexes and Import/Export Price Indexes (not seasonally "
+                f"adjusted), retrieved from api.bls.gov on {today}. Public domain (bls.gov/opub/copyright-information.htm). "
+                "BLS.gov cannot vouch for the data or analyses derived from these data.\n")
+        w = csv.writer(f)
+        w.writerow(["series_id", "label", "group", "year", "month", "value"])
+        w.writerows(out)
+    return len(out)
+
+
 def main() -> int:
     today = date.today()
     EXTRACT.mkdir(parents=True, exist_ok=True)
     print(f"fed_h10_broad_dollar.csv: {fed(today)} rows")
     print(f"wdi_tariff_rates.csv: {wdi(today)} rows")
+    print(f"bls_price_indexes.csv: {bls(today)} rows")
     return 0
 
 

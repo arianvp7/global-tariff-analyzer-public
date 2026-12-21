@@ -21,7 +21,7 @@ for (const vp of [{ width: 1366, height: 900, label: 'desktop' }, { width: 390, 
   await check(`${L}: overview renders headline, KPIs and charts`, async () => {
     await go('overview'); expect(await page.locator('main h1').count() === 1, 'no h1');
     expect(await page.locator('.kpi').count() >= 4, 'KPIs missing');
-    expect(await page.locator('#spreadChart svg, main .state').count() >= 1, 'no spread chart or explicit empty state');
+    expect(await page.locator('#spreadChart svg').count() >= 1 || (await page.locator('main').innerText()).includes('In this public build'), 'no spread chart or public-build summary');
   });
   await check(`${L}: map draws countries, layer switch and country search open details`, async () => {
     await go('map'); const n = await page.locator('#mapBox path.country').count(); expect(n > 150, `only ${n} countries`);
@@ -58,8 +58,37 @@ for (const vp of [{ width: 1366, height: 900, label: 'desktop' }, { width: 390, 
     expect(await page.locator('.tl-item a[href^="https://www.federalregister.gov"]').count() >= 1, 'no FR link');
   });
   if (PUBLIC) {
-    await check(`${L}: restricted pages explain what is withheld`, async () => {
-      for (const r of ['industries', 'whatif']) { await go(r); expect((await page.locator('main').innerText()).includes('not included in this build'), `${r} has no withheld notice`); }
+    await check(`${L}: industry impact (BLS prices) shows a table, a CI chart, filters and the index chart`, async () => {
+      await go('industries'); expect((await page.locator('main h1').innerText()).includes('prices'), 'not the price version');
+      expect(await page.locator('#pTbl tbody tr').count() >= 20, 'too few industries');
+      expect(await page.locator('#pChart circle').count() >= 20, 'CI chart missing');
+      await page.selectOption('#pgrp', 'origin'); expect(await page.locator('#pTbl tbody tr').count() >= 5, 'origin group empty');
+      await page.selectOption('#pser', 'PCU331110331110'); expect(await page.locator('#pTbl tbody tr').count() >= 10, 'per-index view missing events');
+      expect(await page.locator('#pLine svg path').count() >= 1, 'index chart missing');
+      const [dl] = await Promise.all([page.waitForEvent('download'), page.click('[data-dl="price_effects"][data-fmt="csv"]')]);
+      expect(/\.csv$/.test(dl.suggestedFilename()), 'bad filename');
+    });
+    await check(`${L}: what-if (BLS prices) gives a labelled scenario and warns on extrapolation`, async () => {
+      await go('whatif'); expect((await page.locator('main').innerText()).includes('not a forecast'), 'no disclaimer');
+      expect(await page.locator('#wiTbl tbody tr').count() >= 20, 'no scenario rows');
+      await page.fill('#wr', '60'); await page.click('#wgo');
+      expect((await page.locator('#wiWarn').innerText()).includes('extrapolation'), 'no extrapolation warning');
+      await page.fill('#wr', '0'); await page.click('#wgo');
+      expect((await page.locator('#wiWarn').innerText()).includes('above 0'), 'no error on zero rate');
+    });
+    await check(`${L}: company page links each company to its industry's BLS prices`, async () => {
+      await go('companies'); await page.selectOption('#co', { index: 6 });
+      expect(await page.locator('#coPrices tbody tr').count() >= 10, 'no industry price rows');
+      expect((await page.locator('#coPrices').innerText()).includes('Iron and steel'), 'Nucor not linked to steel');
+    });
+    await check(`${L}: source search answers, scopes to a named company, and declines off-topic questions`, async () => {
+      await go('research'); await page.waitForSelector('#rBody .badges', { timeout: 30000 });
+      await page.fill('#rq', 'What tariff rate did Proclamation 9705 set on imports of steel?'); await page.click('#rgo');
+      expect((await page.locator('#rBody').innerText()).toLowerCase().includes('25 percent'), 'steel rate not found');
+      await page.fill('#rq', 'Nike tariffs on footwear'); await page.click('#rgo');
+      expect((await page.locator('#rBody').innerText()).includes('only the 10-K of NKE'), 'not scoped to Nike');
+      await page.fill('#rq', 'What is the best recipe for chocolate chip cookies?'); await page.click('#rgo');
+      expect((await page.locator('#rBody').innerText()).includes('No supported answer'), 'did not decline');
     });
   } else {
   await check(`${L}: industry impact table + CI chart, industry filter`, async () => {
@@ -75,11 +104,17 @@ for (const vp of [{ width: 1366, height: 900, label: 'desktop' }, { width: 390, 
   });
   }
   await check(`${L}: research returns cited passages and refuses nonsense`, async () => {
-    await go('research'); await page.waitForSelector('#rBody .badges', { timeout: 30000 });
+    await go('overview'); await go('research'); await page.waitForSelector('#rBody .badges', { timeout: 30000 });
     await page.fill('#rq', 'additional duty on products of China'); await page.click('#rgo');
     expect(await page.locator('.hit').count() >= 1, 'no hits'); expect(await page.locator('.hit a[href^="https://"]').count() >= 1, 'no citation link');
     await page.fill('#rq', 'zebra quokka xylophone'); await page.click('#rgo');
     expect((await page.locator('#rBody').innerText()).includes('No supported answer'), 'did not refuse');
+  });
+  await check(`${L}: no page is wider than the screen`, async () => {
+    for (const r of ['overview', 'map', 'timeline', 'industries', 'companies', 'whatif', 'research', 'methodology']) {
+      await go(r); const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      expect(over <= 1, `${r} overflows by ${over}px`);
+    }
   });
   await check(`${L}: methodology lists every dataset with licence`, async () => {
     await go('methodology'); expect(await page.locator('main table tbody tr').count() >= 5, 'dataset table short');

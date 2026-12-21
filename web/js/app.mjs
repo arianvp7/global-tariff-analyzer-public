@@ -1,5 +1,8 @@
 // Global Tariff Analyzer: static single-page app. Every number comes from web/data/*.json (scripts/export_web.py).
-import { pct, pp, num, signif, toCSV, filterRows, buildIndex, search, exposureFor, project, latestDate, KIND_LABEL, terms } from './lib.mjs';
+import { pct, pp, num, signif, toCSV, filterRows, buildIndex, search, exposureFor, project, latestDate, KIND_LABEL, terms, priceProject, priceWarnings, searchCoverage } from './lib.mjs';
+// Coverage threshold for the browser search, chosen on the dev questions only (web/tests/eval_search.mjs); the JS
+// stemmer differs from the study's Porter stemmer, so the study's 0.62 was re-tuned here. Header weight as in the study.
+const SEARCH_MIN_COVERAGE = 0.5;
 
 const d3 = window.d3;
 const $main = document.getElementById('main');
@@ -78,13 +81,16 @@ const pages = {
     } else {
       const [wdiM, co, ps] = [manifest.datasets.wdi_tariff_rates, manifest.datasets.companies, manifest.datasets.passages];
       html += `<div class="card span-8"><h2>In this public build</h2><p class="sub">Only data whose terms allow republishing are included.
-        Industry stock-market reactions and the what-if simulator need Ken French returns, which may not be redistributed, so they are left out here.</p>
+        The stock-return event study needs Ken French returns, which may not be redistributed; here the industry, company and what-if pages use
+        public-domain BLS price indexes and their own, separately documented calculation instead.</p>
         <ul class="plain">
         ${wdiM ? `<li><a href="#/map">Global map</a>: applied tariff rates of every economy with World Bank data (${esc(String(wdiM.rows))} country-year values, CC BY 4.0).</li>` : ''}
+        ${manifest.datasets.price_effects ? `<li><a href="#/industries">Industry impact</a>: how producer prices of 32 industry indexes and import prices from 5 partners moved after each announcement (BLS, public domain).</li>
+        <li><a href="#/whatif">What-if simulator</a>: industry price response to a hypothetical added tariff on China, scaled from past actions, with a 95% prediction range.</li>` : ''}
         <li><a href="#/timeline">Timeline</a>: ${events.length} announcements with their Federal Register documents, quoted rates and the Federal Reserve Board dollar index.</li>
         ${co ? `<li><a href="#/companies">Company exposure</a>: ${esc(String(co.rows))} companies' revenue by geography and tariff language from their 10-K filings (SEC).</li>` : ''}
         ${ps ? `<li><a href="#/research">Source search</a>: verbatim, cited passages from the Federal Register notices and the 10-K filings (keyword search, not generative AI).</li>` : ''}
-        </ul>${withheld('spread', 'The exposure-spread estimate (derived from Ken French returns)')}</div>`;
+        </ul><p class="muted">Not in this build: the stock-return event study and exposure spread (Ken French returns) and partner trade shares (UN Comtrade). See <a href="#/methodology">Methodology &amp; data</a>.</p></div>`;
     }
     if (summ) {
       html += `<div class="card span-4"><h2>Market on announcement days</h2>${badges(summ.meta)}<div class="tbl"><table><thead><tr><th>Event</th><th class="n">Market</th><th class="n">Median CAR</th><th class="n">Sig. −/+</th></tr></thead><tbody>
@@ -236,7 +242,7 @@ const pages = {
 
   async industries() {
     const [cars, ev] = await Promise.all([load('industry_cars'), load('events')]);
-    if (!cars) { $main.innerHTML = `<h1>Industry impact</h1>${withheld('industry_cars', 'Industry abnormal returns (derived from Ken French returns, which may not be redistributed)')}`; return; }
+    if (!cars) return pricesIndustries(ev);
     const L = Object.fromEntries(ev.data.map((e) => [e.event_id, e]));
     const inds = [...new Map(cars.data.map((r) => [r.industry, r.industry_name])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
     $main.innerHTML = `<h1>Industry impact</h1><p class="sub">Cumulative abnormal return (CAR) over days 0 to +1 for each of the 49 Fama-French industries:
@@ -260,20 +266,28 @@ const pages = {
   },
 
   async companies() {
-    const [co, cc, ev] = await Promise.all([load('companies'), load('company_industry_cars'), load('events')]);
+    const [co, cc, ev, links, peff, pser] = await Promise.all([load('companies'), load('company_industry_cars'), load('events'), load('company_price_links'), load('price_effects'), load('price_series')]);
     const L = Object.fromEntries(ev.data.map((e) => [e.event_id, e]));
     $main.innerHTML = `<h1>Company exposure</h1><p class="sub">Fifteen US companies chosen for visible tariff exposure. Revenue geography and tariff language come from each company's latest 10-K on SEC EDGAR.
-      The CAR column is the company's <b>industry portfolio</b>, not its own stock.</p>${badges(co.meta)}
+      ${cc ? "The CAR column is the company's <b>industry portfolio</b>, not its own stock." : "The price panel shows its <b>industry's producer prices</b> (BLS), not the company's own prices or stock."}</p>${badges(co.meta)}
       <div class="controls"><label>Company<select id="co">${co.data.map((c, i) => `<option value="${i}">${esc(c.ticker)} · ${esc(c.name)}</option>`).join('')}</select></label></div><div id="coBody"></div>`;
     const render = () => {
       const c = co.data[Number(document.getElementById('co').value)];
       const cars = (cc?.data || []).filter((r) => r.ticker === c.ticker);
+      const link = (links?.data || []).find((l) => l.ticker === c.ticker);
+      const pe = link && peff ? peff.data.filter((r) => r.series_id === link.series_id && r.window_months === 3) : [];
+      const sname = link && pser ? (pser.data.series.find((x) => x.series_id === link.series_id)?.label || link.series_id) : '';
+      tables.set('company_prices', pe.map((r) => ({ ticker: c.ticker, ...r })));
+      const priceCard = link && peff ? `<div class="card" id="coPrices"><h3>Prices in its industry after each announcement (BLS producer price index)</h3>${badges(peff.meta)}
+        <p class="muted">Index: <b>${esc(sname)}</b> (${esc(link.series_id)}); matched by hand: ${esc(link.basis)}. Abnormal change over the announcement month and the next two, versus the index's own trend over the previous 24 months.
+        These are industry prices, not the company's own prices or its stock.</p>
+        <div class="tbl"><table><thead><tr><th>Event</th><th class="n">Abnormal price change</th><th class="n">95% interval</th></tr></thead><tbody>${pe.map((r) => `<tr><td>${esc(r.event_id)} <span class="muted">${esc(L[r.event_id]?.date)} ${esc((L[r.event_id]?.label || '').slice(0, 60))}</span></td><td class="n ${signif(r.ci_low, r.ci_high) ? cls(r.abnormal) : 'muted'}">${pct(r.abnormal)}</td><td class="n">${pct(r.ci_low)} to ${pct(r.ci_high)}</td></tr>`).join('')}</tbody></table></div>${dlButtons('company_prices')}</div>` : '';
       tables.set('company', [{ ticker: c.ticker, name: c.name, industry: c.industry_name, us_share: c.us_share, filing_url: c.filing_url }, ...c.geo.map((g) => ({ ticker: c.ticker, member: g.member, share: g.share }))]);
       document.getElementById('coBody').innerHTML = `<div class="grid"><div class="card span-6"><h2>${esc(c.name)} (${esc(c.ticker)})</h2>
         <p class="muted">${esc(c.why)} · SIC ${esc(c.sic)} ${esc(c.sic_description)} · industry: ${esc(c.industry_name)} · <a href="${safeUrl(c.filing_url)}" target="_blank" rel="noopener noreferrer">10-K filed ${esc(c.filing_date)}</a></p>
         <h3>Revenue by geography (10-K)</h3><div id="geoChart"></div>${c.geo.length ? '' : '<div class="state">The 10-K does not break revenue down by country.</div>'}</div>
         <div class="card span-6"><h3>Tariff language in the 10-K (${c.tariff_sentences} sentences mention tariffs)</h3>${c.quotes.length ? c.quotes.map((q) => `<div class="hit"><span class="badge">${esc(q.kind)}</span><blockquote>${esc(q.text)}</blockquote></div>`).join('') : '<div class="state">No tariff sentence quoted.</div>'}</div>
-        <div class="card"><h3>Industry portfolio CAR around each announcement</h3>${cc ? badges(cc.meta) + `<div class="tbl"><table><thead><tr><th>Event</th><th class="n">Industry CAR</th><th class="n">95% CI</th></tr></thead><tbody>${cars.map((r) => `<tr><td>${esc(r.event_id)} <span class="muted">${esc(L[r.event_id]?.date)} ${esc((L[r.event_id]?.label || '').slice(0, 60))}</span></td><td class="n ${signif(r.ci_low, r.ci_high) ? cls(r.car) : 'muted'}">${pct(r.car)}</td><td class="n">${pct(r.ci_low)} to ${pct(r.ci_high)}</td></tr>`).join('')}</tbody></table></div>` : withheld('company_industry_cars', 'Industry CARs (derived from Ken French returns)')}${dlButtons('company')}</div></div>`;
+        <div class="card"><h3>Industry portfolio CAR around each announcement</h3>${cc ? badges(cc.meta) + `<div class="tbl"><table><thead><tr><th>Event</th><th class="n">Industry CAR</th><th class="n">95% CI</th></tr></thead><tbody>${cars.map((r) => `<tr><td>${esc(r.event_id)} <span class="muted">${esc(L[r.event_id]?.date)} ${esc((L[r.event_id]?.label || '').slice(0, 60))}</span></td><td class="n ${signif(r.ci_low, r.ci_high) ? cls(r.car) : 'muted'}">${pct(r.car)}</td><td class="n">${pct(r.ci_low)} to ${pct(r.ci_high)}</td></tr>`).join('')}</tbody></table></div>` : priceCard ? '' : withheld('company_industry_cars', 'Industry CARs (derived from Ken French returns)')}${dlButtons('company')}</div>${priceCard}</div>`;
       if (c.geo.length) barChart('#geoChart', c.geo.map((g) => ({ k: g.member, v: g.share })), pct);
     };
     document.getElementById('co').addEventListener('change', render); render();
@@ -284,12 +298,12 @@ const pages = {
     $main.innerHTML = `<h1>What-if simulator</h1><div class="note"><b>Hypothetical scenario — not a forecast.</b> It scales how industry returns reacted to past
       US–China tariff announcements by each industry's import exposure to the partner and products you choose. The range is a 95% prediction range for one more announcement
       like the past ones; it says nothing about prices beyond two trading days or about any single stock.</div><div id="wiBody"></div>`;
-    if (!sens || !expo) { document.getElementById('wiBody').innerHTML = withheld(sens ? 'scenario_exposure' : 'scenario_sensitivity', 'The simulator inputs (trade exposure from UN Comtrade and sensitivities from Ken French returns)'); return; }
+    if (!sens || !expo) return pricesWhatif();
     const S = { ...sens.data };
     const partnersList = [...new Map(expo.data.rows.map((r) => [r.partner_code, r.iso3])).entries()];
     const chs = chapters.data;
     document.getElementById('wiBody').innerHTML = `${badges(sens.meta)}${badges(expo.meta)}<div class="grid"><div class="card span-4"><h2>Proposal</h2>
-      <div class="controls" style="flex-direction:column;align-items:stretch">
+      <div class="controls" style="flex-direction:column;flex-wrap:nowrap;align-items:stretch">
       <label>Partner<select id="wp">${partnersList.map(([c, i]) => `<option value="${c}" ${c === S.china_code ? 'selected' : ''}>${esc(i)}</option>`).join('')}</select></label>
       <label>Product categories (HS chapters; none = all)<select id="wc" multiple size="8">${chs.map((c) => `<option value="${esc(c.hs_chapter)}">${esc(c.hs_chapter)} · ${esc(String(c.description).slice(0, 50))}</option>`).join('')}</select></label>
       <label>Added tariff (percentage points)<input id="wr" type="number" min="0.5" max="200" step="0.5" value="25"></label>
@@ -313,7 +327,9 @@ const pages = {
 
   async research() {
     $main.innerHTML = `<h1>Source search</h1><p class="sub"><b>Source-based search, not generative AI.</b> Nothing is written by a model. Answers are verbatim paragraphs from the
-      16 Federal Register documents and 15 company 10-K filings, ranked by BM25, each with its citation. If nothing relevant is found, it says so instead of guessing.</p>
+      16 Federal Register documents and 15 company 10-K filings, each with its citation. A passage must contain enough of the question's important words
+      (weighted by how rare they are) to be shown, otherwise the search says it has no supported answer. On 120 hand-written test questions it answers 53 of 59
+      answerable ones and declines 36 of 50 it cannot answer (<a href="#/methodology">details</a>).</p>
       <div class="controls"><label style="flex:1;min-width:240px">Question<input id="rq" placeholder="What duty applies to Chinese products on list 3?" style="width:100%"></label>
       <label>Sources<select id="rs"><option value="">All</option><option value="FR">Federal Register</option><option value="10-K">10-K filings</option></select></label>
       <button class="btn primary" id="rgo">Search</button></div>
@@ -326,12 +342,15 @@ const pages = {
     document.getElementById('rBody').innerHTML = `${badges(ps.meta)}<div class="muted">${ps.data.rows.length.toLocaleString()} passages from ${ps.data.sources.length} documents indexed in your browser.</div>`;
     const go = () => {
       const q = document.getElementById('rq').value, src = document.getElementById('rs').value;
-      const r = search(idx, ps.data.rows, q, { sourceFilter: src ? (id) => (src === 'FR' ? id.startsWith('FR ') : !id.startsWith('FR ')) : null });
+      const rule = ps.data.rule || {};
+      const r = searchCoverage(idx, ps.data.rows, q, { sources: ps.data.sources, companyNames: ps.data.company_names || {}, minCoverage: SEARCH_MIN_COVERAGE,
+        headerWeight: rule.header_weight ?? 0.5, minTerms: rule.min_terms ?? 2, candidates: rule.candidates ?? 200, k: rule.top_k ?? 5,
+        sourceFilter: src ? (id) => (src === 'FR' ? id.startsWith('FR ') : !id.startsWith('FR ')) : null });
       const hl = (t) => { let h = esc(t); for (const w of new Set(r.terms)) h = h.replace(new RegExp(`\\b(${w.replace(/[^a-z0-9]/g, '')}[a-z]*)`, 'gi'), '<mark>$1</mark>'); return h; };
       document.getElementById('rBody').innerHTML = !r.terms.length ? '<div class="state">Type a question with at least one content word.</div>'
-        : !r.hits.length ? `<div class="state">No supported answer: no passage in the corpus matches “${esc(q)}” well enough.</div>`
-        : r.hits.map((h) => { const p = ps.data.rows[h.i], s = S[p.s] || {}; return `<div class="hit"><div><b>${esc(s.title || p.s)}</b> <span class="muted">· ${esc(s.citation || s.kind)} · score ${num(h.score)}</span></div><blockquote>${hl(p.t)}</blockquote><a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">Open the source document</a></div>`; }).join('');
-      tables.set('research', r.hits.map((h) => ({ source: ps.data.rows[h.i].s, score: h.score, passage: ps.data.rows[h.i].t })));
+        : !r.hits.length ? `<div class="state">No supported answer: no passage in the corpus matches “${esc(q)}” well enough.<br><span class="muted">The best passage covered ${pct(r.best, 0)} of the question's weighted terms (needs ${pct(SEARCH_MIN_COVERAGE, 0)}).${r.missing.length ? ` Not found anywhere: ${esc(r.missing.join(', '))}.` : ''}</span></div>`
+        : (r.tickers.length ? `<div class="muted">Searching only the 10-K of ${esc(r.tickers.join(', '))}.</div>` : '') + r.hits.map((h) => { const p = ps.data.rows[h.i], s = S[p.s] || {}; return `<div class="hit"><div><b>${esc(s.title || p.s)}</b> <span class="muted">· ${esc(s.citation || s.kind)} · covers ${pct(h.coverage, 0)} of the question (${esc(h.matched.join(', '))})</span></div><blockquote>${hl(p.t)}</blockquote><a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">Open the source document</a></div>`; }).join('');
+      tables.set('research', r.hits.map((h) => ({ source: ps.data.rows[h.i].s, coverage: h.coverage, bm25: h.bm25, passage: ps.data.rows[h.i].t })));
     };
     document.getElementById('rgo').addEventListener('click', go);
     document.getElementById('rq').addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
@@ -348,7 +367,16 @@ const pages = {
       <dt>Abnormal return (AR)</dt><dd>Industry return minus what its market model (α + β·market), estimated on trading days −250 to −30, predicts.</dd>
       <dt>CAR</dt><dd>Sum of ARs over the event window, here days 0 to +1 around the announcement date.</dd>
       <dt>Exposure</dt><dd>Share of an industry's US imports that come from a partner (UN Comtrade, mapped from HS chapters to industries by a hand-written crosswalk).</dd>
-      <dt>Spread</dt><dd>Average CAR of high-exposure industries minus low-exposure industries, with a bootstrap interval; compared with the same spread on random placebo days.</dd></dl></div>
+      <dt>Spread</dt><dd>Average CAR of high-exposure industries minus low-exposure industries, with a bootstrap interval; compared with the same spread on random placebo days.</dd>
+      ${manifest.datasets.price_effects ? `<dt>Abnormal price change (public build)</dt><dd>A BLS price index's log change from the month before an announcement to the end of a 3- or 6-month window,
+        minus its own average monthly change over the previous 24 months times the window length. 95% interval from the spread of those 24 changes:
+        se = sd·√(k + k²/24). Code: <code>src/tariffstudy/pricestudy.py</code>, unit-tested against hand calculations.</dd>
+      <dt>Price what-if (public build)</dt><dd>Abnormal price change per tariff point over the past China actions with a quoted added rate; a new rate R gives R × mean, with the 95%
+        prediction range R × (mean ± t·sd·√(1 + 1/n)). The JavaScript version is tested to equal the Python one.</dd>` : ''}
+      <dt>Source search</dt><dd>Keyword retrieval, not generative AI. Each candidate passage is scored by coverage: the share of the question's words it contains, weighted by
+        rarity (BM25 idf; words in a Federal Register document's title count half). Below 50% coverage the search declines. The threshold was chosen on 24 development questions only;
+        on all 120 hand-written questions it answers 53 of 59 answerable ones and declines 36 of 50 unanswerable ones (the earlier pure-BM25 search: 48 and 0).
+        A question naming one of the 15 companies searches only that company's 10-K.</dd></dl></div>
       <div class="card span-6"><h2>Method and limitations</h2><ul>
       <li>Daily value-weighted returns of the 49 Fama-French industries; market model with the Fama-French market factor; robustness with other models and windows in the study code.</li>
       <li>Announcement dates come from the Federal Register signing date or the USTR press release, each linked on the timeline.</li>
@@ -366,6 +394,78 @@ const pages = {
 };
 
 // ---------- charts ----------
+// ---------- public-build analyses on BLS price indexes (tariffstudy/pricestudy.py) ----------
+const METHOD_NOTE = `Abnormal change = the index's log change from the month before the announcement to the end of the window, minus its own
+  average monthly change over the previous 24 months times the window length. The 95% interval uses the spread of those 24 monthly changes.
+  Indexes are not seasonally adjusted; windows of nearby announcements overlap (Feb–Apr 2025 especially); an index covers many products not named in a tariff action.`;
+async function pricesIndustries(ev) {
+  const [eff, ser] = await Promise.all([load('price_effects'), load('price_series')]);
+  if (!eff || !ser) { $main.innerHTML = `<h1>Industry impact</h1>${withheld('price_effects', 'The BLS price analysis')}`; return; }
+  const L = Object.fromEntries(ev.data.map((e) => [e.event_id, e]));
+  const S = Object.fromEntries(ser.data.series.map((x) => [x.series_id, x]));
+  const groups = { industry: 'Producer prices by industry (PPI)', commodity: 'Producer prices by industry (PPI)', origin: 'Import prices by country of origin' };
+  $main.innerHTML = `<h1>Industry impact: prices after each announcement</h1><p class="sub">How US producer prices by industry, and the prices of imports from each partner,
+    moved in the months after each announcement compared with their own recent trend. <b>Historical estimates</b> with 95% intervals, from public-domain
+    BLS price indexes. They describe prices, not stock returns, and are not predictions.</p>${badges(eff.meta)}
+    <details class="note"><summary>How it is calculated</summary>${METHOD_NOTE} Code: <code>src/tariffstudy/pricestudy.py</code>.</details>
+    <div class="controls"><label>Event<select id="pev">${ev.data.map((e) => `<option value="${e.event_id}">${e.event_id} · ${e.date} · ${esc(e.label.slice(0, 60))}</option>`).join('')}</select></label>
+    <label>Index<select id="pser"><option value="">All indexes</option>${ser.data.series.map((x) => `<option value="${esc(x.series_id)}">${esc(x.label)}</option>`).join('')}</select></label>
+    <label>Group<select id="pgrp"><option value="ppi">Producer prices (industries)</option><option value="origin">Import prices by origin</option></select></label>
+    <label>Window<select id="pwin"><option value="3">3 months</option><option value="6">6 months</option></select></label>
+    <label>Sort<select id="psort"><option value="ab">Change (low to high)</option><option value="-ab">Change (high to low)</option><option value="name">Name</option></select></label>
+    <label><span><input type="checkbox" id="psig"> Interval excludes zero only</span></label></div>
+    <div class="grid"><div class="card span-6"><div id="pChart"></div></div><div class="card span-6"><div class="tbl" id="pTbl"></div>${dlButtons('price_effects')}</div>
+    <div class="card"><h3 id="pLineTitle">Index level</h3><div id="pLine"></div><p class="muted">Monthly index (BLS, not seasonally adjusted). Dots: announcement months.</p></div></div>`;
+  const render = () => {
+    const evId = document.getElementById('pev').value, sid = document.getElementById('pser').value, grp = document.getElementById('pgrp').value;
+    const k = Number(document.getElementById('pwin').value), sort = document.getElementById('psort').value, sig = document.getElementById('psig').checked;
+    let rows = eff.data.filter((r) => r.window_months === k && (sid ? r.series_id === sid : r.event_id === evId && ((S[r.series_id]?.group === 'origin') === (grp === 'origin'))));
+    if (sig) rows = rows.filter((r) => signif(r.ci_low, r.ci_high));
+    const name = (r) => (sid ? `${r.event_id} ${L[r.event_id]?.date}` : S[r.series_id]?.label || r.series_id);
+    rows = [...rows].sort(sort === 'name' ? (a, b) => name(a).localeCompare(name(b)) : sort === '-ab' ? (a, b) => b.abnormal - a.abnormal : (a, b) => a.abnormal - b.abnormal);
+    tables.set('price_effects', rows.map((r) => ({ ...r, label: S[r.series_id]?.label })));
+    document.getElementById('pTbl').innerHTML = rows.length ? `<table><thead><tr><th>${sid ? 'Event' : 'Index'}</th><th class="n">Abnormal change</th><th class="n">95% interval</th><th class="n">t</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${esc(name(r))}</td><td class="n ${signif(r.ci_low, r.ci_high) ? cls(r.abnormal) : 'muted'}">${pct(r.abnormal)}</td><td class="n">${pct(r.ci_low)} to ${pct(r.ci_high)}</td><td class="n">${num(r.t)}</td></tr>`).join('')}</tbody></table>` : '<div class="state">No rows match.</div>';
+    ciChart('#pChart', rows.slice(0, 60), { y: name, v: 'abnormal', lo: 'ci_low', hi: 'ci_high' });
+    document.getElementById('pev').disabled = !!sid; document.getElementById('pgrp').disabled = !!sid;
+    const lineId = sid || (rows[0]?.series_id); const pts = ser.data.rows.filter((r) => r.series_id === lineId);
+    document.getElementById('pLineTitle').textContent = `Index level: ${S[lineId]?.label || ''}`;
+    lineChart('#pLine', pts.map((r) => ({ x: new Date(r.date + '-01'), y: r.value })), ev.data.map((e) => new Date(e.date.slice(0, 7) + '-01')));
+  };
+  ['pev', 'pser', 'pgrp', 'pwin', 'psort', 'psig'].forEach((id) => document.getElementById(id).addEventListener('change', render)); render();
+}
+
+async function pricesWhatif() {
+  const [sc, ser] = await Promise.all([load('price_scenario'), load('price_series')]);
+  $main.innerHTML = `<h1>What-if simulator</h1><div class="note"><b>Hypothetical scenario — not a forecast.</b> It scales how each industry's producer prices moved after
+    past US tariff actions on China that quoted an added rate, per point of tariff, to the rate you enter. The range is a 95% prediction range for one more action like
+    the past ones. It is linear in the rate and says nothing about any single product or company.</div><div id="wiBody"></div>`;
+  if (!sc || !ser) { document.getElementById('wiBody').innerHTML = withheld('price_scenario', 'The simulator inputs'); return; }
+  const S = Object.fromEntries(ser.data.series.map((x) => [x.series_id, x]));
+  const R = sc.data;
+  document.getElementById('wiBody').innerHTML = `${badges(sc.meta)}<div class="grid"><div class="card span-4"><h2>Proposal</h2>
+    <div class="controls" style="flex-direction:column;flex-wrap:nowrap;align-items:stretch">
+    <label>Added tariff on imports from China (percentage points)<input id="wr" type="number" min="0.5" max="200" step="0.5" value="25"></label>
+    <label>Window<select id="wwin"><option value="3">3 months</option><option value="6">6 months</option></select></label>
+    <label>Industry<select id="wind"><option value="">All industries</option>${[...new Set(R.rows.map((r) => r.series_id))].map((id) => `<option value="${esc(id)}">${esc(S[id]?.label || id)}</option>`).join('')}</select></label>
+    <button class="btn primary" id="wgo">Run scenario</button></div>
+    <p class="muted">Based on ${R.rates.length} past China actions with a quoted added rate: ${R.rates.map((r) => `${esc(r.event_id)} (+${r.added_rate_pp})`).join(', ')}.
+    Rates are quoted from the Federal Register (Timeline page). ${METHOD_NOTE}</p></div>
+    <div class="card span-8"><div id="wiWarn"></div><div id="wiChart"></div><div class="tbl" id="wiTbl"></div>${dlButtons('scenario')}</div></div>`;
+  const run = () => {
+    const rate = Number(document.getElementById('wr').value), k = Number(document.getElementById('wwin').value), only = document.getElementById('wind').value;
+    let out;
+    try { out = R.rows.filter((r) => r.window_months === k && (!only || r.series_id === only)).map((r) => ({ series_id: r.series_id, label: S[r.series_id]?.label || r.series_id, n: r.n, ...priceProject(r, rate) })); }
+    catch (e) { document.getElementById('wiWarn').innerHTML = `<div class="state error">${esc(e.message)}</div>`; return; }
+    out.sort((a, b) => b.central - a.central);
+    tables.set('scenario', out.map((r) => ({ ...r, rate_pp: rate, window_months: k })));
+    document.getElementById('wiWarn').innerHTML = priceWarnings(rate, R.rate_min, R.rate_max).map((w) => `<div class="note">${esc(w)}</div>`).join('') +
+      '<div class="note">Most ranges include zero: past actions did not move most industry price indexes by a detectable amount.</div>';
+    ciChart('#wiChart', out.slice(0, 20), { y: (r) => r.label, v: 'central', lo: 'low', hi: 'high', color: 'var(--scn)' });
+    document.getElementById('wiTbl').innerHTML = `<table><thead><tr><th>Industry price index</th><th class="n">Central</th><th class="n">95% prediction range</th><th class="n">Events</th></tr></thead><tbody>${out.map((r) => `<tr><td>${esc(r.label)}</td><td class="n">${pct(r.central, 2)}</td><td class="n">${pct(r.low, 2)} to ${pct(r.high, 2)}</td><td class="n">${r.n}</td></tr>`).join('')}</tbody></table>`;
+  };
+  document.getElementById('wgo').addEventListener('click', run); run();
+}
+
 function ciChart(sel, rows, { y, v, lo, hi, title, color }) {
   const el = document.querySelector(sel); if (!el) return; el.innerHTML = '';
   if (!rows.length) { el.innerHTML = '<div class="state">Nothing to chart.</div>'; return; }

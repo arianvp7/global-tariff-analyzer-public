@@ -35,6 +35,7 @@ only in the private development repository; the public repository is a separate 
 | Written in this project | crosswalk, scenario rates, question sets, manifest, register, synthetic fixture | yes (MIT) | [LICENSE](../LICENSE) |
 | Federal Reserve Board, H.10 (direct, not FRED) | Nominal Broad Dollar Index, daily from 2017 (`data/extract/fed_h10_broad_dollar.csv`) | yes (public domain) | https://www.federalreserve.gov/disclaimer.htm |
 | World Bank WDI tariff indicators | applied tariff rate, all products, simple and weighted mean, every economy, 2010 on (`data/extract/wdi_tariff_rates.csv`) | yes (CC BY 4.0) | https://datacatalog.worldbank.org/public-licenses#cc-by |
+| U.S. Bureau of Labor Statistics | 32 industry producer price indexes, 1 commodity PPI and 6 import price indexes by origin, monthly 2016–2025 (`data/extract/bls_price_indexes.csv`, header carries the access date and the BLS disclaimer) | yes (public domain; cite BLS) | https://www.bls.gov/opub/copyright-information.htm |
 
 ## Removed from the working tree
 

@@ -88,3 +88,5 @@ dl.defs dt { font-weight: 700; margin-top: 10px; } dl.defs dd { margin: 2px 0 0;
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 ul.plain{margin:6px 0 14px;padding-left:18px;line-height:1.7}
+.controls label { min-width: 0; } .controls select, .controls input { max-width: 100%; min-width: 0; }
+.badges { flex-wrap: wrap; } .badge { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
